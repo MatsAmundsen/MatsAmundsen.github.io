@@ -1,0 +1,365 @@
+var e=`<p class="brok-lead">Vekstfart forteller hvor fort noe endrer seg: hvor mange grader i minuttet en ovn blir varmere, eller hvor mange kroner i året et beløp vokser. Her lærer du forskjellen på gjennomsnittlig og momentan vekstfart og hvordan du finner begge. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#vf-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#vf-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#vf-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#vf-regler" class="brok-nav-card"><span>4</span>Sekant og tangent</a>
+  <a href="#vf-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#vf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#vf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#vf-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#vf-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#vf-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#vf-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="vf-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å regne ut gjennomsnittlig vekstfart i et intervall og gi svaret med riktig enhet</li>
+    <li>å forklare at gjennomsnittlig vekstfart er stigningstallet til en sekant</li>
+    <li>å forklare at momentan vekstfart er stigningstallet til tangenten i ett punkt</li>
+    <li>å anslå momentan vekstfart med et lite intervall, grafisk eller digitalt</li>
+    <li>å bruke en tangent til å anslå funksjonsverdier nær punktet</li>
+    <li>å tolke vekstfart i praktiske sammenhenger</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="vf-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Stigningstall og topunktsformelen. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Å regne ut funksjonsverdier og forenkle uttrykk. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a> og <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Andregradsfunksjoner og eksponentialfunksjoner. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a> og <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="vf-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: gjennomsnittlig vekstfart</h5>
+  <p>Den <strong>gjennomsnittlige vekstfarten</strong> til $f$ fra $x_1$ til $x_2$ er endringen i $y$ delt på endringen i $x$:</p>
+  <div class="brok-math">$\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$</div>
+  <p>Den sier hvor mye $y$ endrer seg per enhet $x$ i snitt. Enheten er enheten til $y$ delt på enheten til $x$, for eksempel km per time eller kroner per år. Den kalles også gjennomsnittsfart.</p>
+  <h5>Steg 2: sekanten</h5>
+  <p>En <strong>sekant</strong> er en rett linje gjennom to punkter på grafen. Den gjennomsnittlige vekstfarten er stigningstallet til sekanten gjennom $(x_1,f(x_1))$ og $(x_2,f(x_2))$. Det er topunktsformelen fra 4B brukt på to punkter på en krum graf.</p>
+  <h5>Steg 3: momentan vekstfart</h5>
+  <p>La det andre punktet gli nærmere og nærmere det første. Da nærmer sekanten seg <strong>tangenten</strong>, linja som berører grafen i punktet og er like bratt som grafen der. Den <strong>momentane vekstfarten</strong> i et punkt er stigningstallet til tangenten i punktet. Den sier hvor fort $f$ endrer seg akkurat der.</p>
+  <figure class="fm-figur" id="fig-4G-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-labelledby="t-4G-1-sekant-tangent d-4G-1-sekant-tangent" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-4G-1-sekant-tangent">Sekanter mot tangent til x² i x = 1</title>
+<desc id="d-4G-1-sekant-tangent">Grafen til f(x) = x² med tre sekanter fra punktet (1, 1) til punktene (3, 9), (2, 4) og (1,5; 2,25), og tangenten i x = 1. Sekantene har stigningstall 4, 3 og 2,5. Når det andre punktet kommer nærmere (1, 1), nærmer sekanten seg tangenten, som har stigningstall 2. Akseskalaene er ikke like: x-aksen er strukket.</desc>
+<line x1="10" y1="370" x2="437" y2="370" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M445 370 L435 374.5 L435 365.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="70" y1="387" x2="70" y2="31.2" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M70 23.2 L74.5 33.2 L65.5 33.2 Z" fill="var(--fig-ink,#222)"/>
+<line x1="170" y1="367" x2="170" y2="373" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="170" y="391" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<line x1="270" y1="367" x2="270" y2="373" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="270" y="391" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="370" y1="367" x2="370" y2="373" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="370" y="391" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="67" y1="336" x2="73" y2="336" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="59" y="341.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">1</text>
+<line x1="67" y1="302" x2="73" y2="302" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="59" y="307.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">2</text>
+<line x1="67" y1="268" x2="73" y2="268" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="59" y="273.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">3</text>
+<line x1="67" y1="234" x2="73" y2="234" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="59" y="239.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">4</text>
+<line x1="67" y1="200" x2="73" y2="200" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="59" y="205.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">5</text>
+<line x1="67" y1="166" x2="73" y2="166" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="59" y="171.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">6</text>
+<line x1="67" y1="132" x2="73" y2="132" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="59" y="137.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">7</text>
+<line x1="67" y1="98" x2="73" y2="98" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="59" y="103.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">8</text>
+<line x1="67" y1="64" x2="73" y2="64" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="59" y="69.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">9</text>
+<text x="443" y="357" font-size="19" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="80" y="32.2" font-size="19" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<path d="M145 370 L395 30" fill="none" stroke="#D55E00" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136.67 370 L295 208.5" fill="none" stroke="#009E73" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135 365.75 L245 272.25" fill="none" stroke="#CC79A7" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125 366.6 L400 179.6" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2.5" stroke-dasharray="7 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 359.71 L15.87 360.04 L16.74 360.35 L17.61 360.67 L18.48 360.97 L19.35 361.28 L20.21 361.57 L21.08 361.86 L21.95 362.15 L22.82 362.43 L23.69 362.71 L24.56 362.98 L25.43 363.25 L26.3 363.51 L27.17 363.76 L28.04 364.01 L28.9 364.26 L29.77 364.5 L30.64 364.73 L31.51 364.96 L32.38 365.19 L33.25 365.41 L34.12 365.62 L34.99 365.83 L35.86 366.04 L36.73 366.24 L37.6 366.43 L38.46 366.62 L39.33 366.8 L40.2 366.98 L41.07 367.15 L41.94 367.32 L42.81 367.49 L43.68 367.64 L44.55 367.8 L45.42 367.95 L46.29 368.09 L47.15 368.23 L48.02 368.36 L48.89 368.49 L49.76 368.61 L50.63 368.72 L51.5 368.84 L52.37 368.94 L53.24 369.04 L54.11 369.14 L54.98 369.23 L55.85 369.32 L56.71 369.4 L57.58 369.48 L58.45 369.55 L59.32 369.61 L60.19 369.67 L61.06 369.73 L61.93 369.78 L62.8 369.82 L63.67 369.86 L64.54 369.9 L65.4 369.93 L66.27 369.95 L67.14 369.97 L68.01 369.99 L68.88 370 L69.75 370 L70.62 370 L71.49 369.99 L72.36 369.98 L73.23 369.96 L74.1 369.94 L74.96 369.92 L75.83 369.88 L76.7 369.85 L77.57 369.81 L78.44 369.76 L79.31 369.71 L80.18 369.65 L81.05 369.59 L81.92 369.52 L82.79 369.44 L83.65 369.37 L84.52 369.28 L85.39 369.19 L86.26 369.1 L87.13 369 L88 368.9 L88.87 368.79 L89.74 368.68 L90.61 368.56 L91.48 368.43 L92.35 368.3 L93.21 368.17 L94.08 368.03 L94.95 367.88 L95.82 367.73 L96.69 367.58 L97.56 367.42 L98.43 367.25 L99.3 367.08 L100.17 366.91 L101.04 366.73 L101.9 366.54 L102.77 366.35 L103.64 366.15 L104.51 365.95 L105.38 365.74 L106.25 365.53 L107.12 365.32 L107.99 365.09 L108.86 364.87 L109.73 364.63 L110.6 364.4 L111.46 364.15 L112.33 363.91 L113.2 363.65 L114.07 363.4 L114.94 363.13 L115.81 362.87 L116.68 362.59 L117.55 362.31 L118.42 362.03 L119.29 361.74 L120.15 361.45 L121.02 361.15 L121.89 360.84 L122.76 360.54 L123.63 360.22 L124.5 359.9 L125.37 359.58 L126.24 359.25 L127.11 358.91 L127.98 358.57 L128.85 358.23 L129.71 357.88 L130.58 357.52 L131.45 357.16 L132.32 356.79 L133.19 356.42 L134.06 356.05 L134.93 355.67 L135.8 355.28 L136.67 354.89 L137.54 354.49 L138.4 354.09 L139.27 353.68 L140.14 353.27 L141.01 352.85 L141.88 352.43 L142.75 352.01 L143.62 351.57 L144.49 351.14 L145.36 350.69 L146.23 350.24 L147.1 349.79 L147.96 349.33 L148.83 348.87 L149.7 348.4 L150.57 347.93 L151.44 347.45 L152.31 346.97 L153.18 346.48 L154.05 345.98 L154.92 345.48 L155.79 344.98 L156.65 344.47 L157.52 343.95 L158.39 343.43 L159.26 342.91 L160.13 342.38 L161 341.84 L161.87 341.3 L162.74 340.76 L163.61 340.21 L164.48 339.65 L165.35 339.09 L166.21 338.53 L167.08 337.95 L167.95 337.38 L168.82 336.8 L169.69 336.21 L170.56 335.62 L171.43 335.02 L172.3 334.42 L173.17 333.81 L174.04 333.2 L174.9 332.58 L175.77 331.96 L176.64 331.33 L177.51 330.7 L178.38 330.06 L179.25 329.42 L180.12 328.77 L180.99 328.12 L181.86 327.46 L182.73 326.8 L183.6 326.13 L184.46 325.45 L185.33 324.77 L186.2 324.09 L187.07 323.4 L187.94 322.71 L188.81 322.01 L189.68 321.3 L190.55 320.59 L191.42 319.88 L192.29 319.16 L193.15 318.43 L194.02 317.7 L194.89 316.97 L195.76 316.23 L196.63 315.48 L197.5 314.73 L198.37 313.97 L199.24 313.21 L200.11 312.45 L200.98 311.67 L201.85 310.9 L202.71 310.12 L203.58 309.33 L204.45 308.54 L205.32 307.74 L206.19 306.94 L207.06 306.13 L207.93 305.32 L208.8 304.5 L209.67 303.68 L210.54 302.85 L211.4 302.02 L212.27 301.18 L213.14 300.33 L214.01 299.49 L214.88 298.63 L215.75 297.77 L216.62 296.91 L217.49 296.04 L218.36 295.17 L219.23 294.29 L220.1 293.4 L220.96 292.51 L221.83 291.62 L222.7 290.72 L223.57 289.81 L224.44 288.9 L225.31 287.99 L226.18 287.07 L227.05 286.14 L227.92 285.21 L228.79 284.28 L229.65 283.34 L230.52 282.39 L231.39 281.44 L232.26 280.48 L233.13 279.52 L234 278.55 L234.87 277.58 L235.74 276.61 L236.61 275.62 L237.48 274.64 L238.35 273.64 L239.21 272.65 L240.08 271.64 L240.95 270.64 L241.82 269.62 L242.69 268.61 L243.56 267.58 L244.43 266.55 L245.3 265.52 L246.17 264.48 L247.04 263.44 L247.9 262.39 L248.77 261.34 L249.64 260.28 L250.51 259.21 L251.38 258.14 L252.25 257.07 L253.12 255.99 L253.99 254.9 L254.86 253.81 L255.73 252.72 L256.6 251.62 L257.46 250.51 L258.33 249.4 L259.2 248.29 L260.07 247.17 L260.94 246.04 L261.81 244.91 L262.68 243.77 L263.55 242.63 L264.42 241.49 L265.29 240.34 L266.15 239.18 L267.02 238.02 L267.89 236.85 L268.76 235.68 L269.63 234.5 L270.5 233.32 L271.37 232.13 L272.24 230.94 L273.11 229.74 L273.98 228.54 L274.85 227.33 L275.71 226.12 L276.58 224.9 L277.45 223.68 L278.32 222.45 L279.19 221.21 L280.06 219.97 L280.93 218.73 L281.8 217.48 L282.67 216.23 L283.54 214.97 L284.4 213.7 L285.27 212.43 L286.14 211.16 L287.01 209.88 L287.88 208.59 L288.75 207.3 L289.62 206.01 L290.49 204.71 L291.36 203.4 L292.23 202.09 L293.1 200.78 L293.96 199.46 L294.83 198.13 L295.7 196.8 L296.57 195.46 L297.44 194.12 L298.31 192.77 L299.18 191.42 L300.05 190.07 L300.92 188.7 L301.79 187.34 L302.65 185.96 L303.52 184.59 L304.39 183.2 L305.26 181.82 L306.13 180.42 L307 179.03 L307.87 177.62 L308.74 176.21 L309.61 174.8 L310.48 173.38 L311.35 171.96 L312.21 170.53 L313.08 169.1 L313.95 167.66 L314.82 166.21 L315.69 164.76 L316.56 163.31 L317.43 161.85 L318.3 160.38 L319.17 158.91 L320.04 157.44 L320.9 155.96 L321.77 154.47 L322.64 152.98 L323.51 151.49 L324.38 149.99 L325.25 148.48 L326.12 146.97 L326.99 145.45 L327.86 143.93 L328.73 142.41 L329.6 140.88 L330.46 139.34 L331.33 137.8 L332.2 136.25 L333.07 134.7 L333.94 133.14 L334.81 131.58 L335.68 130.01 L336.55 128.44 L337.42 126.86 L338.29 125.28 L339.15 123.69 L340.02 122.1 L340.89 120.5 L341.76 118.89 L342.63 117.29 L343.5 115.67 L344.37 114.05 L345.24 112.43 L346.11 110.8 L346.98 109.17 L347.85 107.53 L348.71 105.88 L349.58 104.23 L350.45 102.58 L351.32 100.92 L352.19 99.25 L353.06 97.58 L353.93 95.91 L354.8 94.23 L355.67 92.54 L356.54 90.85 L357.4 89.15 L358.27 87.45 L359.14 85.75 L360.01 84.04 L360.88 82.32 L361.75 80.6 L362.62 78.87 L363.49 77.14 L364.36 75.4 L365.23 73.66 L366.1 71.91 L366.96 70.16 L367.83 68.4 L368.7 66.64 L369.57 64.87 L370.44 63.1 L371.31 61.32 L372.18 59.54 L373.05 57.75 L373.92 55.96 L374.79 54.16 L375.65 52.36 L376.52 50.55 L377.39 48.73 L378.26 46.91 L379.13 45.09" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="370" cy="64" r="4.5" fill="#D55E00"/>
+<circle cx="270" cy="234" r="4.5" fill="#009E73"/>
+<circle cx="220" cy="293.5" r="4.5" fill="#CC79A7"/>
+<circle cx="170" cy="336" r="4.5" fill="var(--fig-ink,#222)"/>
+<text x="100" y="40.2" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">sekant til punktet:</text>
+<line x1="100" y1="61.2" x2="124" y2="61.2" stroke="#D55E00" stroke-width="3" stroke-linecap="butt"/>
+<text x="131" y="66.2" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(3, 9): <tspan font-style="italic">a</tspan> = 4</text>
+<line x1="100" y1="87.2" x2="124" y2="87.2" stroke="#009E73" stroke-width="3" stroke-linecap="butt"/>
+<text x="131" y="92.2" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(2, 4): <tspan font-style="italic">a</tspan> = 3</text>
+<line x1="100" y1="113.2" x2="124" y2="113.2" stroke="#CC79A7" stroke-width="3" stroke-linecap="butt"/>
+<text x="131" y="118.2" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(1,5; 2,25): <tspan font-style="italic">a</tspan> = 2,5</text>
+<line x1="100" y1="139.2" x2="124" y2="139.2" stroke="var(--fig-ink,#222)" stroke-width="2.5" stroke-dasharray="6 3" stroke-linecap="butt"/>
+<text x="131" y="144.2" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">tangent: <tspan font-style="italic">a</tspan> = 2</text>
+</svg>
+    <figcaption>Sekanter som nærmer seg tangenten.</figcaption>
+  </figure>
+  <h5>Steg 4: tre måter å finne momentan vekstfart</h5>
+  <ul class="brok-list">
+    <li>Grafisk: tegn tangenten, les av to punkter på den og regn ut stigningstallet.</li>
+    <li>Med et lite intervall: regn ut gjennomsnittlig vekstfart fra $x$ til $x+0{,}01$ eller over et lite intervall rundt $x$.</li>
+    <li>Digitalt: la GeoGebra tegne tangenten og regne ut stigningstallet. I 4H lærer du å regne det ut eksakt.</li>
+  </ul>
+  <div class="brok-utdyp">
+  <h5>Utdyping: enheter, og sekanter som krymper</h5>
+  <p>Vekstfart har alltid enheten «$y$-enhet per $x$-enhet». Er $f(t)$ temperaturen i grader etter $t$ minutter, måles vekstfarten i grader per minutt. Svaret på en oppgave om vekstfart er ikke ferdig før du har skrevet enheten og sagt hva tallet betyr.</p>
+  <p>Den momentane vekstfarten i $x=a$ kan du finne tilnærmet ved å regne gjennomsnittlig vekstfart i stadig mindre intervaller $[a,a+h]$. For $f(x)=x^2$ i $x=3$:</p>
+  <div class="brok-table-wrap"><table class="brok-table"><thead><tr><th>$h$</th><th>$1$</th><th>$0{,}1$</th><th>$0{,}01$</th><th>$0{,}001$</th></tr></thead><tbody><tr><td>$\\dfrac{f(3+h)-f(3)}{h}$</td><td>$7$</td><td>$6{,}1$</td><td>$6{,}01$</td><td>$6{,}001$</td></tr></tbody></table></div>
+  <p>Tallene nærmer seg $6$. Den momentane vekstfarten i $x=3$ er $6$. Det er stigningstallet til tangenten i punktet $(3,9)$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="vf-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Sekant, tangent og de to vekstfartene</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Gjennomsnittlig vekstfart</strong>
+    <p>$\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$, stigningstallet til sekanten. Enhet: enhet for $y$ per enhet for $x$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Momentan vekstfart</strong>
+    <p>Stigningstallet til tangenten i punktet. I et toppunkt eller bunnpunkt er tangenten vannrett, og den momentane vekstfarten er $0$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th></th><th>Gjennomsnittlig</th><th>Momentan</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Gjelder</td><td>Et intervall</td><td>Ett punkt</td></tr>
+        <tr><td>Linje</td><td>Sekant</td><td>Tangent</td></tr>
+        <tr><td>Finnes ved</td><td>Formelen over</td><td>Tangent, lite intervall eller digitalt</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="vf-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor nærmer sekanten seg tangenten?</h5>
+  <p>Se på $f(x)=x^2$ og punktet der $x=1$. Gjennomsnittlig vekstfart fra $1$ til $1+h$ er</p>
+  <div class="brok-math">$\\dfrac{(1+h)^2-1^2}{h}=\\dfrac{2h+h^2}{h}=2+h$</div>
+  <p>for $h\\neq 0$. Når intervallet blir kortere, blir $h$ mindre. Da kommer $2+h$ nærmere og nærmere $2$. Tangenten i $(1,1)$ har derfor stigningstall $2$. Vi kan ikke sette $h=0$ direkte, for da får vi null i nevneren. Det er derfor vi lar $h$ bli liten i stedet.</p>
+  <h5>Hvorfor er vekstfarten $0$ i et toppunkt?</h5>
+  <p>Like før toppen stiger grafen, og like etter synker den. I selve toppunktet ligger tangenten vannrett. En vannrett linje har stigningstall $0$.</p>
+</section>
+
+<section class="brok-section" id="vf-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Finn gjennomsnittlig vekstfart til $f(x)=x^2-2x$ i intervallet $[1,4]$.</p>
+    <p><em>Tenk slik:</em> Regn ut funksjonsverdiene i endepunktene først.</p>
+    <div class="brok-math">$f(1)=-1\\qquad f(4)=8$</div>
+    <div class="brok-math">$\\dfrac{f(4)-f(1)}{4-1}=\\dfrac{8-(-1)}{3}=3$</div>
+    <p>I snitt øker $f$ med $3$ for hver enhet $x$ øker. Sekanten gjennom $(1,-1)$ og $(4,8)$ har stigningstall $3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> På en sykkeltur er strekningen målt hver time.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$t$ (timer)</th><th>$0$</th><th>$1$</th><th>$2$</th><th>$3$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$s$ (km)</td><td>$0$</td><td>$18$</td><td>$30$</td><td>$45$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><em>Tenk slik:</em> Vekstfarten har enheten km per time.</p>
+    <div class="brok-math">$\\dfrac{45-0}{3-0}=15\\qquad \\dfrac{30-18}{2-1}=12$</div>
+    <p>Hele turen gikk i snitt $15$ km/h. Den andre timen gikk saktere, $12$ km/h.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Anslå den momentane vekstfarten til $g(x)=x^3$ i $x=1$.</p>
+    <p><em>Tenk slik:</em> Bruk stadig mindre intervaller som starter i $x=1$.</p>
+    <div class="brok-math">$\\dfrac{1{,}1^3-1}{0{,}1}=3{,}31\\qquad \\dfrac{1{,}01^3-1}{0{,}01}=3{,}0301$</div>
+    <p>Tallene nærmer seg $3$. Den momentane vekstfarten i $x=1$ er omtrent $3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> En tangent til grafen til $f$ i punktet $(1,2)$ går også gjennom $(3,8)$. Hva er den momentane vekstfarten i $x=1$, og hva er likningen for tangenten?</p>
+    <p><em>Tenk slik:</em> Tangenten er en rett linje. Bruk topunktsformelen.</p>
+    <div class="brok-math">$a=\\dfrac{8-2}{3-1}=3\\qquad y=3(x-1)+2=3x-1$</div>
+    <p>Den momentane vekstfarten i $x=1$ er $3$, og tangenten er $y=3x-1$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Vi vet at $f(2)=5$ og at den momentane vekstfarten i $x=2$ er $4$. Anslå $f(2{,}1)$.</p>
+    <p><em>Tenk slik:</em> Nær punktet ligger en glatt graf nesten oppå tangenten.</p>
+    <div class="brok-math">$y=4(x-2)+5\\qquad 4\\cdot 0{,}1+5=5{,}4$</div>
+    <p>Et anslag er $f(2{,}1)\\approx 5{,}4$. Anslaget er best når vi er nær $x=2$, og det blir som regel dårligere jo lenger bort vi går. Med bare $f(2)$ og den momentane vekstfarten i $x=2$ kan vi ikke vite hvor god tilnærmingen er.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Finn gjennomsnittlig vekstfart til $p(x)=-(x-2)^2+4$ i $[0,4]$.</p>
+    <p><em>Tenk slik:</em> Regn ut endepunktene.</p>
+    <div class="brok-math">$p(0)=0\\qquad p(4)=0\\qquad \\dfrac{0-0}{4-0}=0$</div>
+    <p>Gjennomsnittet er $0$, selv om funksjonen stiger opp til toppunktet $(2,4)$ og synker etterpå. Snittet sier bare noe om endepunktene.</p>
+  </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Temperaturen i en kopp te er $T(t)=20+70\\cdot 0{,}9^t$ grader etter $t$ minutter. Finn den gjennomsnittlige vekstfarten de første $5$ minuttene, og tolk svaret.</p>
+    <p><em>Tenk slik:</em> Regn ut $T(0)$ og $T(5)$, og del endringen på $5$.</p>
+    <div class="brok-math">$T(0)=90,\\qquad T(5)=20+70\\cdot 0{,}9^5\\approx 61{,}3$</div>
+    <div class="brok-math">$\\dfrac{61{,}3-90}{5-0}\\approx -5{,}7$</div>
+    <p>Teen ble i gjennomsnitt omtrent $5{,}7$ grader kaldere per minutt de første fem minuttene. Minustegnet betyr at temperaturen synker.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Bruk sekanter med $h=0{,}1$ og $h=0{,}01$ til å anslå den momentane vekstfarten til $f(x)=x^3$ i $x=2$.</p>
+    <p><em>Tenk slik:</em> Regn ut $\\dfrac{f(2+h)-f(2)}{h}$ for hver $h$.</p>
+    <div class="brok-math">$h=0{,}1:\\ \\dfrac{2{,}1^3-8}{0{,}1}=\\dfrac{9{,}261-8}{0{,}1}=12{,}61$</div>
+    <div class="brok-math">$h=0{,}01:\\ \\dfrac{2{,}01^3-8}{0{,}01}=12{,}0601$</div>
+    <p>Tallene nærmer seg $12$. Den momentane vekstfarten i $x=2$ er $12$. I 4H ser du at derivasjonsregelen gir det samme: $3\\cdot 2^2=12$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="vf-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: ulik rekkefølge i teller og nevner.</strong></p>
+    <div class="brok-math">$\\dfrac{f(x_2)-f(x_1)}{x_1-x_2} \\neq \\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$</div>
+    <p>Hvis du trekker fra i motsatt rekkefølge i nevneren, får du feil fortegn. I eksempel 1 gir $\\dfrac{8-(-1)}{1-4}=-3$ i stedet for $3$. Start med samme punkt både oppe og nede.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å dele på $x_2$ i stedet for $x_2-x_1$.</strong></p>
+    <p>I eksempel 2 er intervallet fra $t=1$ til $t=2$ én time langt. Å dele $12$ km på $2$ gir $6$ km/h, som er feil.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å blande funksjonsverdi og vekstfart.</strong></p>
+    <p>$f(2)=5$ sier hvor høyt grafen ligger. Vekstfarten $4$ sier hvor bratt den er. To grafer kan ha samme verdi og helt ulik vekstfart i samme punkt.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å tro at gjennomsnittet gjelder overalt.</strong></p>
+    <p>Gjennomsnittlig vekstfart $0$ betyr bare at $f(x_1)=f(x_2)$. Funksjonen kan ha steget og sunket imellom, slik som i eksempel 6.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme enheten.</strong></p>
+    <p>Svaret $15$ i eksempel 2 betyr ingenting alene. Skriv $15$ km/h.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Hvis grafen stiger på hele intervallet, skal gjennomsnittlig vekstfart være positiv. Hvis den synker på hele intervallet, skal den være negativ. Stiger grafen i en del og synker i en annen, kan svaret bli hva som helst, også $0$ (eksempel 6).
+  </div>
+</section>
+
+<section class="brok-section" id="vf-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Momentan vekstfart finner du raskt digitalt.</p>
+  <ul class="brok-list">
+    <li>Skriv <code>f(x)=x^3</code> og så <code>t=Tangent(1,f)</code>. Da tegnes tangenten i $x=1$.</li>
+    <li><code>Stigning(t)</code> gir stigningstallet til tangenten, her $3$.</li>
+    <li>En sekant tegner du med <code>Linje((1,f(1)),(1.1,f(1.1)))</code>. Flytt det andre punktet nærmere og se at sekanten nærmer seg tangenten.</li>
+    <li>I CAS kan du skrive <code>(f(4)-f(1))/(4-1)</code> for gjennomsnittlig vekstfart.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet regner ut gjennomsnittlig vekstfart over et lite intervall, som i eksempel 3.</p>
+  <pre><code>def g(x):
+    return x**3
+
+h = 0.01
+print(round((g(1 + h) - g(1)) / h, 4))   # 3.0301</code></pre>
+  <p>Prøv med <code>h = 0.0001</code> og se at svaret kommer enda nærmere $3$.</p>
+</section>
+
+<section class="brok-section" id="vf-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er gjennomsnittlig vekstfart til $f(x)=2x+5$ i $[1,10]$?</span></summary>
+    <div class="brok-sjekk-svar">$2$. For en lineær funksjon er vekstfarten lik stigningstallet overalt.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">En bil har kjørt $120$ km etter $2$ timer og $300$ km etter $5$ timer. Hva er gjennomsnittsfarten mellom disse tidspunktene?</span></summary>
+    <div class="brok-sjekk-svar">$\\dfrac{300-120}{5-2}=60$ km/t.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er forskjellen på en sekant og en tangent?</span></summary>
+    <div class="brok-sjekk-svar">En sekant går gjennom to punkter på grafen. En tangent berører grafen i ett punkt og har samme retning som grafen der.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er den momentane vekstfarten i et toppunkt?</span></summary>
+    <div class="brok-sjekk-svar">$0$. Tangenten er vannrett.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="vf-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4G">4G Vekstfart</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.44">Oppgave 4.44</a></td><td>Forklar de to vekstfartene og hvordan de regnes ut</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.45">Oppgave 4.45</a></td><td>Sekanter og tangenter til en parabel</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.46">Oppgave 4.46</a></td><td>Bruk en tangent til å anslå en funksjonsverdi</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.47">Oppgave 4.47</a></td><td>Temperaturen i en industriovn</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.48">Oppgave 4.48</a></td><td>Tangenter til en tredjegradsfunksjon</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.49">Oppgave 4.49</a></td><td>Lag en funksjon med gitte vekstfarter</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4G.7">Ekstraøving 1 (4G.7)</a></td><td>Fra stort til lite intervall</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4G.8">Ekstraøving 2 (4G.8)</a></td><td>Vekstfart fra en tabell</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4G.9">Ekstraøving 3 (4G.9)</a></td><td>Ballkast og vekstfart nær toppen</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4G.10">Ekstraøving 4 (4G.10)</a></td><td>Vekstfart for et bankinnskudd</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 4G har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4H">4H Derivasjon og ekstremalpunkt</a>.</p>
+</section>
+
+<section class="brok-section" id="vf-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Gjennomsnittlig vekstfart</td><td>$\\dfrac{8-(-1)}{4-1}=3$</td><td>Stigningstallet til sekanten</td></tr>
+        <tr><td>Momentan vekstfart</td><td>Tangent i punktet</td><td>Lite intervall gir et anslag</td></tr>
+        <tr><td>Anslå en verdi</td><td>$f(2{,}1)\\approx 5{,}4$</td><td>Bruk tangenten nær punktet</td></tr>
+        <tr><td>Toppunkt og bunnpunkt</td><td>Vannrett tangent</td><td>Momentan vekstfart $0$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Gjennomsnitt gjelder et intervall, momentan gjelder ett punkt.</li>
+    <li>Samme rekkefølge i teller og nevner.</li>
+    <li>Ta alltid med enheten.</li>
+  </ul>
+</section>
+`;export{e as default};

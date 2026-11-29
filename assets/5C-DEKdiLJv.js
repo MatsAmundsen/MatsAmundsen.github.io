@@ -1,0 +1,300 @@
+var e=`<p class="brok-lead">Med tre ukjente trenger du tre likninger. Ideen er den samme som i 5A: fjern én ukjent om gangen til du står igjen med én likning med én ukjent. Her lærer du flere måter å gjøre det på, og hvordan du holder orden underveis. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#tre-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#tre-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#tre-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#tre-regler" class="brok-nav-card"><span>4</span>Strategi</a>
+  <a href="#tre-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#tre-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#tre-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#tre-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#tre-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#tre-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#tre-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="tre-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare hva som er en løsning av et likningssett med tre ukjente</li>
+    <li>å løse et sett der likningene er «trappet», ved å starte nedenfra</li>
+    <li>å bruke innsetting når en ukjent er uttrykt ved en annen</li>
+    <li>å eliminere samme ukjent fra to par av likninger</li>
+    <li>å bruke trikset med å legge sammen alle likningene</li>
+    <li>å se når settet ikke har nøyaktig én løsning</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="tre-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Innsetting og addisjon med to ukjente. Se <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</li>
+    <li>Å sette opp likninger fra en tekst. Se <a href="/oppgaver/kap5/5B">5B Modellering med likningssett</a>.</li>
+    <li>Å trekke sammen og sette inn i uttrykk. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="tre-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: hva er en løsning?</h5>
+  <p>En løsning er tre tall $(x,y,z)$ som passer i alle tre likningene samtidig. Vanligvis trenger du tre likninger som sier noe nytt hver, for å finne tre ukjente.</p>
+  <h5>Steg 2: trappet sett</h5>
+  <p>Hvis den siste likningen er $z=4$, den nest siste har bare $y$ og $z$, og den første har alle tre, starter du nedenfra. Sett $z$ inn i den midterste og finn $y$. Sett så $y$ og $z$ inn i den første.</p>
+  <h5>Steg 3: innsetting</h5>
+  <p>Hvis en ukjent er uttrykt ved en annen, som $a=2b$ eller $c=b+4$, setter du uttrykkene inn i den tredje likningen. Da får du én likning med én ukjent.</p>
+  <h5>Steg 4: eliminasjon</h5>
+  <p>Velg én ukjent du vil fjerne, for eksempel $z$. Kombiner likning (1) og (2) slik at $z$ faller bort. Kombiner så (1) og (3), eller (2) og (3), slik at $z$ faller bort igjen. Nå har du to likninger med to ukjente, som i 5A. Det viktige er at du fjerner <em>samme</em> ukjent begge gangene.</p>
+  <h5>Steg 5: legg sammen alt</h5>
+  <p>Hvis settet er symmetrisk, som $a+b=9$, $b+c=11$ og $a+c=12$, kan du legge sammen alle tre. Da får du $2(a+b+c)$ på venstre side. Dermed blir summen $a+b+c$ kjent. Hver ukjent finner du så ved å trekke fra én av de opprinnelige likningene.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: nummerer likningene og skriv hva du gjør</h5>
+  <p>Med tre likninger er det lett å miste oversikten. Gi likningene nummer (1), (2) og (3), og skriv hva du gjør ved hver ny likning, for eksempel «(1) + (2)» eller «(2) − 2 · (3)». Gi de nye likningene nye nummer, (4) og (5). Da kan du og andre følge regningen og finne feil.</p>
+  <p>Planen er alltid den samme:</p>
+  <ol class="brok-list">
+    <li>Velg én ukjent som skal bort, gjerne den som er enklest å fjerne.</li>
+    <li>Fjern den fra to <em>ulike</em> par av likninger. Da får du (4) og (5) med to ukjente.</li>
+    <li>Løs (4) og (5) som i 5A.</li>
+    <li>Sett inn i en av de opprinnelige likningene og finn den siste ukjente.</li>
+    <li>Kontroller i alle tre likningene.</li>
+  </ol>
+  </div>
+</section>
+
+<section class="brok-section" id="tre-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Strategi for tre ukjente</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Løsning med tre ukjente</strong>
+    <p>Tre tall $(x,y,z)$ som passer i alle tre likningene. Fjern én ukjent om gangen. Sjekk i alle tre likningene til slutt.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Settet ser slik ut</th><th>Metode</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Siste likning gir én ukjent direkte</td><td>Start nedenfra</td></tr>
+        <tr><td>Ukjente er uttrykt ved hverandre</td><td>Innsetting</td></tr>
+        <tr><td>Alle tre ukjente i alle likningene</td><td>Eliminer samme ukjent to ganger</td></tr>
+        <tr><td>Symmetrisk, hver ukjent like mange ganger</td><td>Legg sammen alle tre</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="tre-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor må vi fjerne samme ukjent to ganger?</h5>
+  <p>Hvis du fjerner $z$ fra ett par og $y$ fra et annet, får du én likning med $x$ og $y$ og én med $x$ og $z$. Da er det fortsatt tre ukjente, og du har ikke kommet nærmere. Hvis du fjerner $z$ begge gangene, står du igjen med to likninger med $x$ og $y$. Det kan du løse.</p>
+  <h5>Hvorfor trenger vi tre likninger som sier noe nytt hver?</h5>
+  <p>Med to likninger og tre ukjente får du som regel uendelig mange løsninger. Én ukjent kan velges fritt, og de to andre regnes ut. Er den ene likningen bare et multiplum av den andre, kan to ukjente velges fritt. Strider de mot hverandre, som $x+y+z=1$ og $x+y+z=2$, finnes det ingen løsning. En tredje likning hjelper bare hvis den sier noe nytt. Er den en sum eller et multiplum av de to første, sier den ikke noe nytt. Strider den mot dem, finnes det heller ingen løsning.</p>
+</section>
+
+<section class="brok-section" id="tre-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Løs $x+y+z=10$, $y+z=7$ og $z=4$.</p>
+    <p><em>Tenk slik:</em> Settet er trappet. Start nedenfra.</p>
+    <div class="brok-math">$z=4\\qquad y+4=7\\ \\Rightarrow\\ y=3\\qquad x+3+4=10\\ \\Rightarrow\\ x=3$</div>
+    <p>Løsningen er $(3,3,4)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Løs $a+b+c=20$, $a=2b$ og $c=b+4$.</p>
+    <p><em>Tenk slik:</em> $a$ og $c$ er uttrykt ved $b$. Sett dem inn i den første.</p>
+    <div class="brok-math">$2b+b+(b+4)=20\\ \\Rightarrow\\ 4b=16\\ \\Rightarrow\\ b=4$</div>
+    <p>Da er $a=8$ og $c=8$. Sjekk: $8+4+8=20$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Løs settet</p>
+    <ul class="brok-list">
+      <li>(1) $x+y+z=4$</li>
+      <li>(2) $x-y+2z=9$</li>
+      <li>(3) $2x+y-z=0$</li>
+    </ul>
+    <p><em>Tenk slik:</em> Fjern $z$ to ganger.</p>
+    <p>(1) + (3) gir $3x+2y=4$. To ganger (3) pluss (2) gir $4x+2y-2z+x-y+2z=0+9$, altså $5x+y=9$.</p>
+    <p>Fra $5x+y=9$ er $y=9-5x$. Innsetting i $3x+2y=4$ gir $3x+18-10x=4$, altså $-7x=-14$ og $x=2$. Da er $y=-1$. Fra (1) er $z=4-2+1=3$.</p>
+    <p>Sjekk: $2-1+3=4$, $2+1+6=9$ og $4-1-3=0$. Løsningen er $(2,-1,3)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Løs $a+b=9$, $b+c=11$ og $a+c=12$.</p>
+    <p><em>Tenk slik:</em> Hver ukjent står to ganger. Legg sammen alle tre.</p>
+    <div class="brok-math">$2a+2b+2c=32\\ \\Rightarrow\\ a+b+c=16$</div>
+    <p>Da er $c=16-9=7$, $a=16-11=5$ og $b=16-12=4$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> En kino solgte $50$ billetter: voksen til $120$ kr, barn til $60$ kr og honnør til $80$ kr. Inntekten var $4400$ kr, og det ble solgt dobbelt så mange barnebilletter som honnørbilletter. Hvor mange av hver?</p>
+    <p><em>Tenk slik:</em> Tre ukjente, tre opplysninger.</p>
+    <div class="brok-math">$v+b+h=50\\qquad 120v+60b+80h=4400\\qquad b=2h$</div>
+    <p>Med $b=2h$ blir den første $v=50-3h$. Innsetting i den andre gir $6000-360h+120h+80h=4400$, altså $160h=1600$ og $h=10$. Da er $b=20$ og $v=20$. Sjekk: $2400+1200+800=4400$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Har settet $x+y+z=3$, $2x+2y+2z=6$ og $x-y=0$ nøyaktig én løsning?</p>
+    <p><em>Tenk slik:</em> Er noen av likningene like?</p>
+    <p>Den andre er den første ganget med $2$. Det er bare to ulike opplysninger. For eksempel passer både $(1,1,1)$ og $(0,0,3)$, så settet har uendelig mange løsninger.</p>
+  </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs settet (1) $x+y+z=6$, (2) $2x-y+z=3$, (3) $x+2y-z=2$.</p>
+    <p><em>Tenk slik:</em> $z$ har tallet $1$ eller $-1$ foran seg i alle likningene. Fjern $z$.</p>
+    <div class="brok-math">(1) + (3): $2x+3y=8 \\quad (4)$</div>
+    <div class="brok-math">(2) + (3): $3x+y=5 \\quad (5)$</div>
+    <div class="brok-math">(5) gir $y=5-3x$. Inn i (4): $2x+15-9x=8 \\Rightarrow x=1,\\ y=2$</div>
+    <div class="brok-math">(1): $1+2+z=6 \\Rightarrow z=3$</div>
+    <p>Kontroll: (1) $1+2+3=6$, (2) $2-2+3=3$, (3) $1+4-3=2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En andregradsfunksjon $f(x)=ax^2+bx+c$ går gjennom $(-1,8)$, $(1,2)$ og $(2,5)$. Finn $a$, $b$ og $c$.</p>
+    <p><em>Tenk slik:</em> Hvert punkt gir én likning. Sett inn $x$ og $y$.</p>
+    <div class="brok-math">(1) $a-b+c=8 \\qquad$ (2) $a+b+c=2 \\qquad$ (3) $4a+2b+c=5$</div>
+    <div class="brok-math">(2) − (1): $2b=-6 \\Rightarrow b=-3$</div>
+    <div class="brok-math">(3) − (2): $3a+b=3 \\Rightarrow 3a=6 \\Rightarrow a=2$</div>
+    <div class="brok-math">(2): $2-3+c=2 \\Rightarrow c=3$</div>
+    <p>$f(x)=2x^2-3x+3$. Denne typen oppgave er temaet i 5D.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="tre-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å fjerne ulike ukjente fra de to parene.</strong></p>
+    <p>Fjern samme ukjent fra begge parene, ellers har du fortsatt tre ukjente, se «Hvorfor».</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å bruke samme par to ganger.</strong></p>
+    <p>(1) + (3) og (3) + (1) er samme likning. Bruk et nytt par, ellers mangler du en opplysning.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: fortegnsfeil når du trekker fra.</strong></p>
+    <div class="brok-math">$(x+y+z)-(x-y+2z) \\neq 2y+z$</div>
+    <p>Riktig er $2y-z$. Prøv med $y=0$ og $z=1$. Venstre side er $-1$, men $2y+z=1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å kontrollere bare i én likning.</strong></p>
+    <p>Svaret skal passe i alle tre. I eksempel 3 passer $(3,0,1)$ i (1), men ikke i (2), fordi $3-0+2=5$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme den siste ukjente.</strong></p>
+    <p>Når du har $x$ og $y$, må du gå tilbake til en av de opprinnelige likningene og finne $z$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Nummerer likningene og skriv hvilke du kombinerer, for eksempel «(1) + (3)».
+  </div>
+</section>
+
+<section class="brok-section" id="tre-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> CAS løser sett med tre ukjente direkte.</p>
+  <ul class="brok-list">
+    <li><code>Løs({x+y+z=4, x-y+2z=9, 2x+y-z=0},{x,y,z})</code> gir $x=2$, $y=-1$ og $z=3$.</li>
+    <li>Hvis du får en løsning med en fri parameter, har settet uendelig mange løsninger. Hvis du får en tom liste, har det ingen.</li>
+  </ul>
+  <p><strong>Python.</strong> Når du vet at svaret er små hele tall, kan du prøve alle kombinasjoner. Programmet finner løsningen av eksempel 3.</p>
+  <pre><code>for x in range(-5, 6):
+    for y in range(-5, 6):
+        z = 4 - x - y
+        if x - y + 2*z == 9 and 2*x + y - z == 0:
+            print(x, y, z)   # 2 -1 3</code></pre>
+  <p>Programmet bruker (1) til å regne ut $z$, og prøver de to andre likningene.</p>
+</section>
+
+<section class="brok-section" id="tre-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvor mange likninger trenger du vanligvis for å finne tre ukjente?</span></summary>
+    <div class="brok-sjekk-svar">Tre, som hver sier noe nytt.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvorfor må du fjerne den samme ukjente fra begge parene?</span></summary>
+    <div class="brok-sjekk-svar">Ellers får du to likninger med ulike par av ukjente, og da står du igjen med tre ukjente.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Løs $x=2$, $x+y=5$, $x+y+z=9$.</span></summary>
+    <div class="brok-sjekk-svar">$x=2$, $y=3$, $z=4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er summen $a+b+c$ når $a+b=7$, $b+c=9$ og $a+c=8$?</span></summary>
+    <div class="brok-sjekk-svar">Legg sammen alle tre: $2(a+b+c)=24$, så $a+b+c=12$.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="tre-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.16">Oppgave 5.16</a></td><td>Innsetting når $x$ og $z$ er uttrykt ved $y$</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.17">Oppgave 5.17</a></td><td>Fruktpriser: legg sammen alle tre</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.18">Oppgave 5.18</a></td><td>Tre ukjente med brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.19">Oppgave 5.19</a></td><td>Poeng for tre lag</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.20">Oppgave 5.20</a></td><td>Symmetrisk sett</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.21">Oppgave 5.21</a></td><td>Eliminasjon med tre ukjente</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.22">Oppgave 5.22</a></td><td>Hvorfor trenger vi tre uavhengige likninger?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 5C har 4 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5D">5D Andregradsmodeller og polynomer</a>.</p>
+</section>
+
+<section class="brok-section" id="tre-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Steg</th><th>Eksempel 3</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Velg ukjent å fjerne</td><td>$z$</td></tr>
+        <tr><td>Første par</td><td>(1) + (3): $3x+2y=4$</td></tr>
+        <tr><td>Andre par</td><td>2 · (3) + (2): $5x+y=9$</td></tr>
+        <tr><td>Løs to ukjente</td><td>$x=2$, $y=-1$</td></tr>
+        <tr><td>Finn den siste</td><td>$z=3$, sjekk i alle tre</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Tre ukjente krever tre opplysninger som hver sier noe nytt.</li>
+    <li>Fjern samme ukjent fra to ulike par.</li>
+    <li>Sjekk svaret i alle tre likningene.</li>
+  </ul>
+</section>
+`;export{e as default};
