@@ -1,0 +1,445 @@
+var e=`<p class="brok-lead">En algebraisk brøk er en brøk med bokstaver i telleren eller nevneren, som $\\dfrac{x^2-9}{x-3}$. Reglene er de samme som for vanlige brøker fra 1C, men to ting er nye: Du må faktorisere før du forkorter, og du må holde orden på hvilke verdier som gjør nevneren null. Her samles alt fra 2A til 2D.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#ab-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#ab-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#ab-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#ab-setninger" class="brok-nav-card"><span>4</span>Reglene</a>
+  <a href="#ab-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#ab-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#ab-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#ab-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ab-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#ab-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#ab-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="ab-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å finne verdiene som ikke er tillatt i en algebraisk brøk</li>
+    <li>å forkorte ved å faktorisere teller og nevner først</li>
+    <li>å forklare hvorfor du kan stryke felles faktorer, men ikke ledd</li>
+    <li>å gange og dele algebraiske brøker</li>
+    <li>å legge sammen og trekke fra med minste fellesnevner</li>
+    <li>å forenkle brudne brøker og bruke brøkuttrykk i praktiske situasjoner</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ab-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Brøkregning med tall: forkorte, utvide, fellesnevner, gange og dele. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
+    <li>Felles faktor utenfor parentes. Se <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>.</li>
+    <li>Faktorisering med konjugatsetningen og sum og produkt. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ab-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>En <strong>algebraisk brøk</strong>, også kalt et rasjonalt uttrykk, er en brøk der telleren og nevneren er uttrykk som $x+1$ eller $x^2-4x$. Vi regner med den akkurat som med vanlige brøker, fordi bokstaven står for et tall.</p>
+  <h5>Verdier som ikke er tillatt</h5>
+  <p>Vi kan aldri dele på null. I $\\dfrac{x+1}{x-2}$ er nevneren null når $x=2$, så $x=2$ er ikke tillatt. Vi skriver $x\\neq 2$. Finn slike verdier i den <em>opprinnelige</em> brøken, før du forkorter. Er nevneren et produkt, er den null når en av faktorene er null.</p>
+  <h5>Å forkorte</h5>
+  <p>Du forkorter ved å dele teller og nevner på den samme faktoren. Da må begge være skrevet som produkter, og derfor faktoriserer du først:</p>
+  <div class="brok-math">$\\dfrac{x^2-9}{x-3}=\\dfrac{(x+3)(x-3)}{x-3}=x+3, \\qquad x\\neq 3$</div>
+  <p>Svaret $x+3$ er lik brøken for alle tillatte $x$. For $x=3$ er brøken ikke definert, selv om $x+3$ har verdien $6$. Derfor tar vi med $x\\neq 3$ i svaret.</p>
+  <h5>Å gange og dele</h5>
+  <p>Brøker ganges ved å gange tellerne for seg og nevnerne for seg. Forkort gjerne før du ganger ut, så slipper du store uttrykk:</p>
+  <div class="brok-math">$\\dfrac{x^2-1}{2x}\\cdot\\dfrac{4x}{x+1}=\\dfrac{(x+1)(x-1)\\cdot 4x}{2x\\cdot(x+1)}=2(x-1), \\qquad x\\neq 0,\\ x\\neq -1$</div>
+  <p>Å dele på en brøk er det samme som å gange med den omvendte brøken, der teller og nevner har byttet plass.</p>
+  <h5>Å legge sammen og trekke fra</h5>
+  <p>Brøker kan bare legges sammen når de har samme nevner. Faktoriser nevnerne, og finn den <strong>minste fellesnevneren</strong>. Den inneholder hver faktor så mange ganger som den høyst forekommer i én nevner. Utvid så hver brøk med faktorene den mangler, og legg sammen tellerne:</p>
+  <div class="brok-math">$\\dfrac{3}{2x}+\\dfrac{5}{3x}=\\dfrac{3\\cdot 3}{2x\\cdot 3}+\\dfrac{5\\cdot 2}{3x\\cdot 2}=\\dfrac{9}{6x}+\\dfrac{10}{6x}=\\dfrac{19}{6x}, \\qquad x\\neq 0$</div>
+  <p>Til slutt faktoriserer du telleren og ser om noe kan forkortes. Eksempel 5 viser alle stegene.</p>
+</section>
+
+<section class="brok-section" id="ab-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler og setninger</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Forkorting og utviding</strong>
+    <div class="brok-math">$\\dfrac{a\\cdot k}{b\\cdot k}=\\dfrac{a}{b} \\qquad b\\neq 0,\\ k\\neq 0$</div>
+    <strong>Ganging</strong>
+    <div class="brok-math">$\\dfrac{a}{b}\\cdot\\dfrac{c}{d}=\\dfrac{a\\cdot c}{b\\cdot d} \\qquad b\\neq 0,\\ d\\neq 0$</div>
+    <strong>Deling</strong>
+    <div class="brok-math">$\\dfrac{a}{b}:\\dfrac{c}{d}=\\dfrac{a}{b}\\cdot\\dfrac{d}{c}=\\dfrac{a\\cdot d}{b\\cdot c} \\qquad b\\neq 0,\\ c\\neq 0,\\ d\\neq 0$</div>
+    <strong>Addisjon og subtraksjon</strong>
+    <div class="brok-math">$\\dfrac{a}{c}+\\dfrac{b}{c}=\\dfrac{a+b}{c} \\qquad \\dfrac{a}{c}-\\dfrac{b}{c}=\\dfrac{a-b}{c} \\qquad c\\neq 0$</div>
+    <p>Her kan $a$, $b$, $c$, $d$ og $k$ være tall eller uttrykk. Bare <em>faktorer</em> kan forkortes.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Første steg</th><th>Husk</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Forkorte</td><td>Faktoriser teller og nevner</td><td>Stryk bare felles faktorer</td></tr>
+        <tr><td>Gange</td><td>Faktoriser og forkort på kryss</td><td>Teller ganger teller, nevner ganger nevner</td></tr>
+        <tr><td>Dele</td><td>Snu brøken du deler på</td><td>Telleren i den brøken kan heller ikke være null</td></tr>
+        <tr><td>Legge sammen</td><td>Faktoriser nevnerne</td><td>Minste fellesnevner, parentes rundt tellere med minus foran</td></tr>
+        <tr><td>Alltid</td><td>Finn ikke tillatte verdier i den opprinnelige brøken</td><td>Skriv dem i svaret</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="ab-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor ganger vi teller med teller?</h5>
+  <p>Brøken $\\dfrac{a}{b}$ er tallet $u$ som gir $a$ når det ganges med $b$, altså $u\\cdot b=a$. La $u=\\dfrac{a}{b}$ og $v=\\dfrac{c}{d}$, så $ub=a$ og $vd=c$. Da er</p>
+  <div class="brok-math">$(u\\cdot v)\\cdot(b\\cdot d)=(u\\cdot b)\\cdot(v\\cdot d)=a\\cdot c$</div>
+  <p>Tallet $uv$ ganget med $bd$ gir $ac$. Det betyr nettopp at $uv=\\dfrac{ac}{bd}$. Vi har bare byttet om rekkefølgen på faktorene, og det er lov når vi ganger.</p>
+  <h5>Hvorfor vi kan stryke felles faktorer</h5>
+  <p>Med regelen for ganging kan vi skrive</p>
+  <div class="brok-math">$\\dfrac{a\\cdot k}{b\\cdot k}=\\dfrac{a}{b}\\cdot\\dfrac{k}{k}=\\dfrac{a}{b}\\cdot 1=\\dfrac{a}{b}$</div>
+  <p>Dette krever at $k\\neq 0$, for ellers er $\\dfrac{k}{k}$ ikke definert. Det er derfor $x\\neq 3$ må stå i svaret når vi stryker $x-3$. Leser vi likheten baklengs, får vi utviding. Vi kan gange teller og nevner med samme faktor uten å endre verdien, og det er det vi gjør når vi finner fellesnevner.</p>
+  <h5>Hvorfor vi ikke kan stryke ledd</h5>
+  <p>Regelen over gjelder bare når $k$ er en faktor i <em>hele</em> telleren og <em>hele</em> nevneren. I $\\dfrac{3x+6}{3}$ er $3$ en faktor i leddet $3x$, men ikke i leddet $6$. Faktoriserer vi først, ser vi at $3$ likevel går opp i hele telleren: $\\dfrac{3x+6}{3}=\\dfrac{3(x+2)}{3}=x+2$. Stryker du $3$ bare i det første leddet, får du $x+6$, og ett moteksempel viser at det er galt: $x=1$ gir $3$ på venstre side og $7$ på høyre. Figuren under «Typiske feil» viser forskjellen.</p>
+  <h5>Hvorfor deling er ganging med den omvendte</h5>
+  <p>Når $c\\neq 0$ og $d\\neq 0$, er $\\dfrac{c}{d}\\cdot\\dfrac{d}{c}=\\dfrac{cd}{dc}=1$. Å dele på $\\dfrac{c}{d}$ betyr å finne tallet som gir $\\dfrac{a}{b}$ når det ganges med $\\dfrac{c}{d}$. Tallet $\\dfrac{a}{b}\\cdot\\dfrac{d}{c}$ gjør nettopp det, fordi $\\dfrac{a}{b}\\cdot\\dfrac{d}{c}\\cdot\\dfrac{c}{d}=\\dfrac{a}{b}\\cdot 1$. Her må også $c\\neq 0$, for vi kan ikke dele på en brøk som er null.</p>
+  <h5>Hvorfor vi legger sammen tellerne</h5>
+  <p>Å dele på $c$ er å gange med $\\dfrac{1}{c}$. Den distributive loven gir $\\dfrac{a}{c}+\\dfrac{b}{c}=a\\cdot\\dfrac{1}{c}+b\\cdot\\dfrac{1}{c}=(a+b)\\cdot\\dfrac{1}{c}=\\dfrac{a+b}{c}$. Med ulike nevnere må brøkene derfor først utvides til samme nevner.</p>
+</section>
+
+<section class="brok-section" id="ab-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Forkort $\\dfrac{10x+15}{5}$.</p>
+    <p><em>Tenk slik:</em> $5$ går opp i begge leddene i telleren. Ta den ut som felles faktor før du stryker.</p>
+    <div class="brok-math">$\\dfrac{10x+15}{5}=\\dfrac{5(2x+3)}{5}=2x+3$</div>
+    <p>Nevneren er et tall, så ingen verdier av $x$ er forbudt.</p>
+    <p><strong>Svar:</strong> $2x+3$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Forkort $\\dfrac{x^2-4}{x+2}$.</p>
+    <p><em>Tenk slik:</em> Telleren er en differanse mellom kvadrater. Nevneren er null for $x=-2$.</p>
+    <div class="brok-math">$\\dfrac{x^2-4}{x+2}=\\dfrac{(x+2)(x-2)}{x+2}=x-2, \\qquad x\\neq -2$</div>
+    <p><strong>Svar:</strong> $x-2$ for $x\\neq -2$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Trekk sammen $\\dfrac{3}{2x}+\\dfrac{5}{3x}$.</p>
+    <p><em>Tenk slik:</em> Nevnerne er $2\\cdot x$ og $3\\cdot x$. Minste fellesnevner er $2\\cdot 3\\cdot x=6x$.</p>
+    <div class="brok-math">$\\dfrac{3}{2x}+\\dfrac{5}{3x}=\\dfrac{9}{6x}+\\dfrac{10}{6x}=\\dfrac{19}{6x}$</div>
+    <p><strong>Svar:</strong> $\\dfrac{19}{6x}$ for $x\\neq 0$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Forkort $\\dfrac{x^2+3x}{x^2-9}$.</p>
+    <p><em>Tenk slik:</em> Telleren har felles faktor $x$, og nevneren er en differanse mellom kvadrater. Finn de forbudte verdiene i nevneren før du stryker.</p>
+    <div class="brok-math">$\\dfrac{x^2+3x}{x^2-9}=\\dfrac{x(x+3)}{(x+3)(x-3)}=\\dfrac{x}{x-3}$</div>
+    <p>Nevneren $(x+3)(x-3)$ er null for $x=-3$ og $x=3$. Begge må stå i svaret, selv om faktoren $x+3$ er borte.</p>
+    <p><strong>Svar:</strong> $\\dfrac{x}{x-3}$ for $x\\neq 3$ og $x\\neq -3$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Trekk sammen $\\dfrac{1}{x-3}-\\dfrac{6}{x^2-9}$.</p>
+    <p><em>Tenk slik:</em> Faktoriser nevnerne: $x^2-9=(x-3)(x+3)$. Den første brøken mangler faktoren $x+3$. Trekk sammen tellerne, og se om noe kan forkortes til slutt.</p>
+    <div class="brok-math">$\\dfrac{1}{x-3}-\\dfrac{6}{x^2-9}=\\dfrac{x+3}{(x-3)(x+3)}-\\dfrac{6}{(x-3)(x+3)}=\\dfrac{x+3-6}{(x-3)(x+3)}$</div>
+    <div class="brok-math">$=\\dfrac{x-3}{(x-3)(x+3)}=\\dfrac{1}{x+3}$</div>
+    <p>De forbudte verdiene finner du i de opprinnelige nevnerne: $x\\neq 3$ og $x\\neq -3$.</p>
+    <figure class="fm-figur" id="fig-2E-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 412" role="img" aria-labelledby="t-2E-2 d-2E-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-2E-2">Steg for å trekke sammen algebraiske brøker</title>
+<desc id="d-2E-2">Et flytskjema med seks steg under hverandre til venstre og eksempelet 1/(x − 3) − 6/(x² − 9) regnet ut til høyre. 1 Faktoriser nevnerne: x² − 9 = (x − 3)(x + 3). 2 Finn fellesnevneren: (x − 3)(x + 3). 3 Utvid brøkene: (x + 3)/((x − 3)(x + 3)) − 6/((x − 3)(x + 3)). 4 Regn ut tellerne: (x + 3 − 6)/((x − 3)(x + 3)) = (x − 3)/((x − 3)(x + 3)). 5 Forkort felles faktor: 1/(x + 3). 6 Forbudte verdier finner du i den opprinnelige nevneren: x ≠ 3 og x ≠ −3.</desc>
+<text x="113.83" y="34" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">Trekk sammen</text>
+<text x="262.63" y="23.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="262.63" y="45.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> − 3</text>
+<line x1="239.96" y1="28.6" x2="285.31" y2="28.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="291.31" y="34" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">−</text>
+<text x="337.99" y="23.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<text x="337.99" y="51.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> − 9</tspan></text>
+<line x1="311.32" y1="28.6" x2="364.67" y2="28.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<rect x="8" y="66" width="190" height="44" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.12" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="20" y="94" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">1</text>
+<text x="38" y="94" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Faktoriser nevnerne</text>
+<text x="210" y="94" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan font-size="16" dy="-6.8">2</tspan><tspan dy="6.8"> − 9 = (</tspan><tspan font-style="italic">x</tspan> − 3)(<tspan font-style="italic">x</tspan> + 3)</text>
+<line x1="103" y1="110" x2="103" y2="115" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M103 122 L99.2 114 L106.8 114 Z" fill="var(--fig-ink,#222)"/>
+<rect x="8" y="123" width="190" height="44" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.12" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="20" y="151" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">2</text>
+<text x="38" y="151" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Finn fellesnevneren</text>
+<text x="210" y="151" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(<tspan font-style="italic">x</tspan> − 3)(<tspan font-style="italic">x</tspan> + 3)</text>
+<line x1="103" y1="167" x2="103" y2="172" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M103 179 L99.2 171 L106.8 171 Z" fill="var(--fig-ink,#222)"/>
+<rect x="8" y="180" width="190" height="44" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.12" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="20" y="208" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">3</text>
+<text x="38" y="208" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Utvid brøkene</text>
+<text x="265.34" y="197.8" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 3</text>
+<text x="265.34" y="218.54" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">(<tspan font-style="italic">x</tspan> − 3)(<tspan font-style="italic">x</tspan> + 3)</text>
+<line x1="211.5" y1="202.9" x2="319.18" y2="202.9" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="324.93" y="208" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">−</text>
+<text x="397.75" y="197.8" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<text x="397.75" y="218.54" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">(<tspan font-style="italic">x</tspan> − 3)(<tspan font-style="italic">x</tspan> + 3)</text>
+<line x1="343.91" y1="202.9" x2="451.59" y2="202.9" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="103" y1="224" x2="103" y2="229" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M103 236 L99.2 228 L106.8 228 Z" fill="var(--fig-ink,#222)"/>
+<rect x="8" y="237" width="190" height="44" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.12" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="20" y="265" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">4</text>
+<text x="38" y="265" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Regn ut tellerne</text>
+<text x="265.34" y="254.8" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 3 − 6</text>
+<text x="265.34" y="275.54" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">(<tspan font-style="italic">x</tspan> − 3)(<tspan font-style="italic">x</tspan> + 3)</text>
+<line x1="211.5" y1="259.9" x2="319.18" y2="259.9" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="324.93" y="265" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="397.75" y="254.8" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> − 3</text>
+<text x="397.75" y="275.54" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">(<tspan font-style="italic">x</tspan> − 3)(<tspan font-style="italic">x</tspan> + 3)</text>
+<line x1="343.91" y1="259.9" x2="451.59" y2="259.9" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="103" y1="281" x2="103" y2="286" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M103 293 L99.2 285 L106.8 285 Z" fill="var(--fig-ink,#222)"/>
+<rect x="8" y="294" width="190" height="44" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.12" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="20" y="322" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">5</text>
+<text x="38" y="322" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Forkort</text>
+<text x="265.34" y="311.8" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> − 3</text>
+<text x="265.34" y="332.54" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">(<tspan font-style="italic">x</tspan> − 3)(<tspan font-style="italic">x</tspan> + 3)</text>
+<line x1="211.5" y1="316.9" x2="319.18" y2="316.9" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="324.93" y="322" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="365.46" y="311.8" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="365.46" y="332.54" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 3</text>
+<line x1="343.91" y1="316.9" x2="387.02" y2="316.9" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="244.28" y1="314.8" x2="286.4" y2="299.56" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<line x1="212" y1="335.54" x2="267.34" y2="320.3" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<line x1="103" y1="338" x2="103" y2="343" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M103 350 L99.2 342 L106.8 342 Z" fill="var(--fig-ink,#222)"/>
+<rect x="8" y="351" width="190" height="44" rx="8" fill="#D55E00" fill-opacity="0.12" stroke="#D55E00" stroke-width="1.6"/>
+<text x="20" y="379" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">6</text>
+<text x="38" y="379" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Forbudte verdier</text>
+<text x="210" y="379" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> ≠ 3 og <tspan font-style="italic">x</tspan> ≠ −3</text>
+</svg>
+      <figcaption>Seks steg for å trekke sammen algebraiske brøker, vist med eksempel 5.</figcaption>
+    </figure>
+    <p><strong>Svar:</strong> $\\dfrac{1}{x+3}$ for $x\\neq 3$ og $x\\neq -3$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Regn ut $\\dfrac{x+2}{x}:\\dfrac{x^2-4}{x^2}$.</p>
+    <p><em>Tenk slik:</em> Gang med den omvendte brøken. Faktoriser $x^2-4$, og forkort. Brøken du deler på, kan ikke være null, så også $x^2-4\\neq 0$.</p>
+    <div class="brok-math">$\\dfrac{x+2}{x}:\\dfrac{x^2-4}{x^2}=\\dfrac{x+2}{x}\\cdot\\dfrac{x^2}{(x+2)(x-2)}=\\dfrac{(x+2)\\cdot x\\cdot x}{x\\cdot(x+2)(x-2)}=\\dfrac{x}{x-2}$</div>
+    <p>Ikke tillatt: $x=0$ fra nevnerne og $x=2$ og $x=-2$ fra telleren i brøken vi deler på.</p>
+    <p><strong>Svar:</strong> $\\dfrac{x}{x-2}$ for $x\\neq 0$, $x\\neq 2$ og $x\\neq -2$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Trekk sammen $\\dfrac{2}{x^2-x}+\\dfrac{3}{x^2-1}$.</p>
+    <p><em>Tenk slik:</em> Faktoriser: $x^2-x=x(x-1)$ og $x^2-1=(x-1)(x+1)$. Faktoren $x-1$ står i begge, så den skal bare være med én gang i fellesnevneren $x(x-1)(x+1)$.</p>
+    <div class="brok-math">$\\dfrac{2}{x(x-1)}+\\dfrac{3}{(x-1)(x+1)}=\\dfrac{2(x+1)}{x(x-1)(x+1)}+\\dfrac{3x}{x(x-1)(x+1)}=\\dfrac{2x+2+3x}{x(x-1)(x+1)}=\\dfrac{5x+2}{x(x-1)(x+1)}$</div>
+    <p>Telleren $5x+2$ har ingen felles faktor med nevneren, så brøken kan ikke forkortes.</p>
+    <p><strong>Svar:</strong> $\\dfrac{5x+2}{x(x-1)(x+1)}$ for $x\\neq 0$, $x\\neq 1$ og $x\\neq -1$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Forenkle den brudne brøken $\\dfrac{1-\\dfrac{1}{x}}{x-\\dfrac{1}{x}}$.</p>
+    <p><em>Tenk slik:</em> Skriv telleren og nevneren som én brøk hver. Del så de to brøkene ved å gange med den omvendte.</p>
+    <div class="brok-math">$1-\\dfrac{1}{x}=\\dfrac{x-1}{x} \\qquad x-\\dfrac{1}{x}=\\dfrac{x^2-1}{x}=\\dfrac{(x-1)(x+1)}{x}$</div>
+    <div class="brok-math">$\\dfrac{x-1}{x}\\cdot\\dfrac{x}{(x-1)(x+1)}=\\dfrac{1}{x+1}$</div>
+    <p>Ikke tillatt: $x=0$ fordi $\\dfrac{1}{x}$ inngår, og $x=1$ og $x=-1$ fordi den store nevneren da er null. Kontroll med $x=3$: $\\dfrac{2/3}{8/3}=\\dfrac14$ og $\\dfrac{1}{3+1}=\\dfrac14$.</p>
+    <p><strong>Svar:</strong> $\\dfrac{1}{x+1}$ for $x\\neq 0$, $x\\neq 1$ og $x\\neq -1$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En båt kjører $30$ km opp en elv og $30$ km tilbake. Elva renner med $2$ km/h, og båten har farten $v$ km/h i stille vann. Oppover er farten $v-2$, og nedover er den $v+2$.</p>
+    <p>a) Vis at den samlede tiden i timer er $T=\\dfrac{60v}{v^2-4}$. b) Finn tiden når $v=8$. c) Hvor fort må båten gå for at turen skal ta $5$ timer?</p>
+    <p><em>Tenk slik:</em> Tid er strekning delt på fart. Legg sammen de to tidene med fellesnevneren $(v-2)(v+2)$. Bare $v\\gt 2$ gir mening, ellers kommer ikke båten opp elva.</p>
+    <div class="brok-math">$T=\\dfrac{30}{v-2}+\\dfrac{30}{v+2}=\\dfrac{30(v+2)+30(v-2)}{(v-2)(v+2)}=\\dfrac{60v}{v^2-4}$</div>
+    <p>b) $T=\\dfrac{60\\cdot 8}{64-4}=\\dfrac{480}{60}=8$. Kontroll: $\\dfrac{30}{6}+\\dfrac{30}{10}=5+3=8$.</p>
+    <p>c) I CAS gir <code>Løs(60v/(v^2-4)=5, v)</code> løsningene $v=6-2\\sqrt{10}$ og $v=6+2\\sqrt{10}$. Den første er negativ. Den andre er $v\\approx 12{,}3$.</p>
+    <p><strong>Svar:</strong> a) $T=\\dfrac{60v}{v^2-4}$ b) $8$ timer c) $v=6+2\\sqrt{10}\\approx 12{,}3$ km/h</p>
+  </div>
+</section>
+
+<section class="brok-section" id="ab-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å stryke et tall som bare står i ett ledd.</strong></p>
+    <div class="brok-math">$\\dfrac{3x+6}{3}\\neq x+6$</div>
+    <p>Tallet $3$ ganger bare leddet $3x$, ikke hele telleren. Faktoriser først: $\\dfrac{3(x+2)}{3}=x+2$. Prøv med $x=1$. Venstre side er $3$, og den gale høyresiden gir $7$.</p>
+    <figure class="fm-figur" id="fig-2E-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" role="img" aria-labelledby="t-2E-1 d-2E-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-2E-1">Forkorting: Du kan stryke faktorer, men ikke ledd</title>
+<desc id="d-2E-1">To bokser ved siden av hverandre. Den grønne boksen til venstre heter Faktor: kan strykes. Der står (3(x + 2))/3 = x + 2, med 3-tallet foran parentesen og 3-tallet i nevneren strøket. 3 ganger hele telleren, så det er lov. Prøv x = 1: Begge sider gir 3. Den oransje boksen til høyre heter Ledd: kan ikke strykes. Der står (3x + 6)/3 ≠ x + 6, med 3-tallet i 3x og 3-tallet i nevneren strøket. 3 ganger bare det ene leddet. Prøv x = 1: Venstre side gir 3, men x + 6 gir 7. Under boksene står den riktige måten: (3x + 6)/3 = (3(x + 2))/3 = x + 2. Faktoriser telleren først.</desc>
+<rect x="8" y="10" width="226" height="196" rx="8" fill="#009E73" fill-opacity="0.12" stroke="#009E73" stroke-width="1.8"/>
+<text x="121" y="40" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Faktor: kan strykes</text>
+<text x="82.28" y="90.8" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">3(<tspan font-style="italic">x</tspan> + 2)</text>
+<text x="82.28" y="117.64" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="41.06" y1="97.4" x2="123.5" y2="97.4" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="130.5" y="104" font-size="22" text-anchor="start" fill="var(--fig-ink,#222)">= <tspan font-style="italic">x</tspan> + 2</text>
+<line x1="41.56" y1="93.8" x2="56.56" y2="74.96" stroke="#009E73" stroke-width="2" stroke-linecap="round"/>
+<line x1="74.78" y1="120.64" x2="89.78" y2="101.8" stroke="#009E73" stroke-width="2" stroke-linecap="round"/>
+<text x="121" y="162" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">3 ganger hele telleren</text>
+<text x="121" y="190" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Prøv <tspan font-style="italic">x</tspan> = 1: begge gir 3</text>
+<rect x="246" y="10" width="226" height="196" rx="8" fill="#D55E00" fill-opacity="0.12" stroke="#D55E00" stroke-width="1.8"/>
+<text x="359" y="40" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Ledd: kan ikke strykes</text>
+<text x="322.8" y="90.8" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">3<tspan font-style="italic">x</tspan> + 6</text>
+<text x="322.8" y="117.64" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="290.14" y1="97.4" x2="355.46" y2="97.4" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="362.46" y="104" font-size="22" text-anchor="start" fill="var(--fig-ink,#222)">≠ <tspan font-style="italic">x</tspan> + 6</text>
+<line x1="290.64" y1="93.8" x2="305.64" y2="74.96" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<line x1="315.3" y1="120.64" x2="330.3" y2="101.8" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<text x="359" y="162" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">3 ganger bare ett ledd</text>
+<text x="359" y="190" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Prøv <tspan font-style="italic">x</tspan> = 1: 3 og 7</text>
+<text x="89.03" y="262" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">Riktig:</text>
+<text x="185.19" y="250" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">3<tspan font-style="italic">x</tspan> + 6</text>
+<text x="185.19" y="274.4" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="155.27" y1="256" x2="215.11" y2="256" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="221.61" y="262" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="281.37" y="250" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">3(<tspan font-style="italic">x</tspan> + 2)</text>
+<text x="281.37" y="274.4" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="243.67" y1="256" x2="319.07" y2="256" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="325.57" y="262" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">= <tspan font-style="italic">x</tspan> + 2</text>
+</svg>
+      <figcaption>Du kan bare stryke en faktor som ganger hele telleren og hele nevneren, ikke et ledd.</figcaption>
+    </figure>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å stryke bokstaver i ledd.</strong></p>
+    <div class="brok-math">$\\dfrac{x+5}{x+3}\\neq\\dfrac{5}{3}$</div>
+    <p>Her er $x$ et ledd, ikke en faktor. Brøken kan ikke forkortes. Med $x=1$ er venstre side $\\dfrac{6}{4}=1{,}5$, mens $\\dfrac53\\approx 1{,}67$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å glemme verdiene som ikke er tillatt.</strong></p>
+    <p>$\\dfrac{x^2-9}{x-3}=x+3$ er bare riktig for $x\\neq 3$. Faktoren $x-3$ forsvinner når du forkorter, men forbudet blir stående. Finn alltid forbudte verdier før du stryker.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å legge sammen tellere og nevnere hver for seg.</strong></p>
+    <div class="brok-math">$\\dfrac{1}{x}+\\dfrac{1}{2}\\neq\\dfrac{2}{x+2}$</div>
+    <p>Med $x=2$ er venstre side $\\dfrac12+\\dfrac12=1$, men høyre side er $\\dfrac24$. Riktig er $\\dfrac{2}{2x}+\\dfrac{x}{2x}=\\dfrac{x+2}{2x}$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme parentes når det står minus foran en brøk.</strong></p>
+    <div class="brok-math">$\\dfrac{x+1}{x}-\\dfrac{x-2}{x}\\neq\\dfrac{x+1-x-2}{x}$</div>
+    <p>Minustegnet gjelder hele telleren $x-2$. Riktig er $\\dfrac{x+1-(x-2)}{x}=\\dfrac{x+1-x+2}{x}=\\dfrac{3}{x}$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å snu feil brøk når du deler.</strong></p>
+    <div class="brok-math">$\\dfrac{x}{3}:\\dfrac{x}{6}\\neq\\dfrac{3}{x}\\cdot\\dfrac{x}{6}$</div>
+    <p>Det er brøken du deler <em>på</em> som skal snus. Riktig er $\\dfrac{x}{3}\\cdot\\dfrac{6}{x}=2$ for $x\\neq 0$. Den gale utregningen gir $\\dfrac12$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="ab-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Vis faktoriseringen av teller og nevner, fellesnevneren og hvilke verdier som ikke er tillatt. Kontroller gjerne med ett tall som ikke er forbudt, for eksempel $x=3$ i eksempel 8.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong></p>
+  <ul class="brok-list">
+    <li><code>Forenkle((x^2-9)/(x-3))</code> gir $x+3$. CAS skriver ikke $x\\neq 3$. Det må du føye til selv.</li>
+    <li><code>Forenkle(1/(x-3)-6/(x^2-9))</code> gir $\\dfrac{1}{x+3}$, som i eksempel 5.</li>
+    <li><code>Faktoriser(x^2+3x)</code> gir $x(x+3)$, som du kan bruke når du forkorter.</li>
+    <li><code>Løs(60v/(v^2-4)=5, v)</code> gir $v=6-2\\sqrt{10}$ og $v=6+2\\sqrt{10}$, som i eksempel 9.</li>
+  </ul>
+  <p><strong>Del 2: Python.</strong> SymPy forkorter med <code>cancel</code> og skriver svaret faktorisert med <code>factor</code>. Funksjonen <code>tid</code> er formelen fra eksempel 9. Python bruker desimalpunktum, mens vi skriver desimalkomma i svaret.</p>
+  <pre><code>from sympy import symbols, cancel, factor
+
+x, v = symbols('x v')
+print(cancel((x**2 - 9)/(x - 3)))              # x + 3
+print(factor(1/(x - 3) - 6/(x**2 - 9)))        # 1/(x + 3)
+print(factor(2/(x**2 - x) + 3/(x**2 - 1)))     # (5*x + 2)/(x*(x - 1)*(x + 1))
+print(factor(30/(v - 2) + 30/(v + 2)))         # 60*v/((v - 2)*(v + 2))
+
+def tid(fart):
+    return 30/(fart - 2) + 30/(fart + 2)
+
+print(tid(8))                                  # 8.0</code></pre>
+  <p>Heller ikke SymPy skriver hvilke verdier som er forbudt. Den informasjonen må du alltid ta med selv.</p>
+</section>
+
+<section class="brok-section" id="ab-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvilke verdier av $x$ er ikke tillatt i $\\dfrac{x+1}{x^2-4x}$?</span></summary>
+    <div class="brok-sjekk-svar">Nevneren er $x(x-4)$. Den er null for $x=0$ og $x=4$. Begge er forbudt.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Forkort $\\dfrac{x^2-5x+6}{x^2-4}$.</span></summary>
+    <div class="brok-sjekk-svar">$\\dfrac{(x-2)(x-3)}{(x-2)(x+2)}=\\dfrac{x-3}{x+2}$ for $x\\neq 2$ og $x\\neq -2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Trekk sammen $\\dfrac{2}{x}-\\dfrac{1}{x+1}$.</span></summary>
+    <div class="brok-sjekk-svar">Fellesnevner $x(x+1)$: $\\dfrac{2(x+1)-x}{x(x+1)}=\\dfrac{x+2}{x(x+1)}$ for $x\\neq 0$ og $x\\neq -1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev forkorter $\\dfrac{x^2+4}{x+2}$ til $x+2$.</span></summary>
+    <div class="brok-sjekk-svar">Eleven har trodd at $x^2+4=(x+2)^2$. Men $(x+2)^2=x^2+4x+4$, og $x^2+4$ kan ikke faktoriseres. Brøken kan ikke forkortes. Med $x=2$ er brøken $\\dfrac{8}{4}=2$, mens $x+2=4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Regn ut $\\dfrac{2x}{5}:\\dfrac{4x^2}{15}$.</span></summary>
+    <div class="brok-sjekk-svar">$\\dfrac{2x}{5}\\cdot\\dfrac{15}{4x^2}=\\dfrac{30x}{20x^2}=\\dfrac{3}{2x}$ for $x\\neq 0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvor langt kan du forkorte $\\dfrac{2x+4}{2x}$? Kan du stryke $x$ til slutt?</span></summary>
+    <div class="brok-sjekk-svar">$\\dfrac{2(x+2)}{2x}=\\dfrac{x+2}{x}$ for $x\\neq 0$. Her stopper det. $x$ er en faktor i nevneren, men bare et ledd i telleren, så den kan ikke strykes.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="ab-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>. Ekstraøvingene står med både tittel og nummer.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.12">Oppgave 2.12</a></td><td>Oppvarming: brøker og røtter som tall på tallinja</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.13">Oppgave 2.13</a></td><td>Forkorte hvis det er mulig</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.14">Oppgave 2.14</a></td><td>Trekke sammen, gange og brudne brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.27">Ekstraøving 1 (2.27)</a></td><td>Forkorte</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.28">Ekstraøving 2 (2.28)</a></td><td>Trekke sammen til én brøk</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.51">Ekstraøving 3 (2.51)</a></td><td>Forkorte og finne forbudte verdier</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.52">Ekstraøving 4 (2.52)</a></td><td>Fellesnevner, også med faktoriserte nevnere</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.53">Ekstraøving 5 (2.53)</a></td><td>Gange, dele og en vanlig felle</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2OP#oppgave-2.OP8">Øveprøve 2.OP8</a></td><td>Rasjonale uttrykk, uten hjelpemidler</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Oppgave 2.12 handler om brøker og røtter som tall. Trenger du repetisjon, se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a> og <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</p>
+</section>
+
+<section class="brok-section" id="ab-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Regel</th><th>Formel</th><th>Vilkår</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Forkorte</td><td>$\\dfrac{ak}{bk}=\\dfrac{a}{b}$</td><td>$b\\neq 0$, $k\\neq 0$</td></tr>
+        <tr><td>Gange</td><td>$\\dfrac{a}{b}\\cdot\\dfrac{c}{d}=\\dfrac{ac}{bd}$</td><td>$b\\neq 0$, $d\\neq 0$</td></tr>
+        <tr><td>Dele</td><td>$\\dfrac{a}{b}:\\dfrac{c}{d}=\\dfrac{ad}{bc}$</td><td>$b\\neq 0$, $c\\neq 0$, $d\\neq 0$</td></tr>
+        <tr><td>Legge sammen</td><td>$\\dfrac{a}{c}+\\dfrac{b}{c}=\\dfrac{a+b}{c}$</td><td>$c\\neq 0$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Faktoriser alltid først. Bare faktorer kan strykes, aldri ledd.</li>
+    <li>Finn verdiene som ikke er tillatt i de opprinnelige nevnerne, og skriv dem i svaret.</li>
+    <li>Minste fellesnevner får du av de faktoriserte nevnerne.</li>
+  </ul>
+  <p>I 2F bruker du algebra på formler og figurtall. Brøkregningen herfra kommer tilbake i <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</p>
+</section>
+`;export{e as default};

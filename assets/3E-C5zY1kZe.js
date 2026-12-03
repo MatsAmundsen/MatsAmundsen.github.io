@@ -1,0 +1,494 @@
+var e=`<p class="brok-lead">I 2E regnet vi med algebraiske brøker og passet på at ingen nevner ble $0$. Nå står den ukjente i nevneren i en likning. Her lærer du å løse rasjonale likninger, å forstå hvorfor det kan dukke opp falske løsninger, og å bruke proporsjoner i praktiske problemer.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#rl-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#rl-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#rl-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#rl-setninger" class="brok-nav-card"><span>4</span>Regler og begreper</a>
+  <a href="#rl-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#rl-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#rl-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#rl-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#rl-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#rl-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#rl-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="rl-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å kjenne igjen en rasjonal likning og finne definisjonsmengden før du regner</li>
+    <li>å løse rasjonale likninger ved å gange med fellesnevneren</li>
+    <li>å forklare hvorfor falske løsninger kan oppstå, og å skrive $L=\\emptyset$ når ingen løsning er igjen</li>
+    <li>å avgjøre om en overgang er en ekvivalens $\\Leftrightarrow$ eller bare en implikasjon $\\Rightarrow$</li>
+    <li>å løse proporsjoner med kryssmultiplikasjon og vite når det er lov</li>
+    <li>å skille rett og omvendt proporsjonalitet og bruke målestokk og formlike trekanter</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="rl-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Implikasjon og ekvivalens, og at $x^2=9$ ikke medfører $x=3$. Se <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</li>
+    <li>Fellesnevner, forbudte verdier og forkorting av algebraiske brøker. Se <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
+    <li>Faktorisering av nevnere, for eksempel $x^2-4=(x-2)(x+2)$. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Førstegradslikninger. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
+    <li>Produktregelen og abc-formelen, fordi mange rasjonale likninger ender som andregradslikninger. Se <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a> og <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="rl-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Den ukjente i nevneren</h5>
+  <p>En <strong>rasjonal likning</strong> er en likning der den ukjente står i nevneren i minst én brøk. Tenk deg at en hytte koster $10\\,000$ kr for en helg, og at hver person skal betale $2\\,000$ kr. Antallet personer $x$ oppfyller da $\\dfrac{10\\,000}{x}=2\\,000$. Vi ser raskt at $x=5$ passer, siden $\\dfrac{10\\,000}{5}=2\\,000$.</p>
+  <p>Det nye er at noen verdier av $x$ ikke kan settes inn i det hele tatt. En brøk med nevner $0$ har ingen verdi. De verdiene som gjør en nevner lik $0$, kaller vi <strong>forbudte verdier</strong>. Alle de andre utgjør <strong>definisjonsmengden</strong> til likningen. I $\\dfrac{5}{x-3}=2$ er $x=3$ forbudt, og definisjonsmengden er alle reelle tall unntatt $3$.</p>
+  <h5>Fra brøker til en vanlig likning</h5>
+  <p>Vi blir kvitt brøkene ved å gange hvert ledd på begge sider med fellesnevneren, slik vi gjorde med tallbrøker i 3A. Før vi gjør det, faktoriserer vi nevnerne og skriver ned de forbudte verdiene. Etter forkortingen står vi igjen med en første- eller andregradslikning. Til slutt sammenligner vi løsningene med listen over forbudte verdier. En løsning av den nye likningen som er forbudt i den opprinnelige, kalles en <strong>falsk løsning</strong>, og den skal kastes.</p>
+  <p>Se på $\\dfrac{x^2}{x-3}=\\dfrac{9}{x-3}$. Her er $x=3$ forbudt. Ganger vi med $x-3$, får vi $x^2=9$, som har løsningene $x=3$ og $x=-3$. Den første er forbudt. Bare $x=-3$ løser den opprinnelige likningen. Står det ingen løsninger igjen til slutt, skriver vi $L=\\emptyset$, altså at løsningsmengden er tom.</p>
+  <h5>Ekvivalens og implikasjon i en utregning</h5>
+  <p>I 1F så vi at $A\\Leftrightarrow B$ betyr at de to påstandene følger av hverandre begge veier. For likninger betyr det at $A$ og $B$ har nøyaktig de samme løsningene. Skriver vi $A\\Rightarrow B$, er hver løsning av $A$ også en løsning av $B$, men $B$ kan ha flere. En utregning med bare $\\Leftrightarrow$ kan vi stole på uten prøve. Så snart én overgang bare er $\\Rightarrow$, kan det ha kommet til ekstra løsninger, og da må vi kontrollere kandidatene.</p>
+  <h5>Proporsjoner</h5>
+  <p>En <strong>proporsjon</strong> er en likning der to forhold er like, $\\dfrac{a}{b}=\\dfrac{c}{d}$. Vi løser den raskt med <strong>kryssmultiplikasjon</strong>: $a\\cdot d=b\\cdot c$. Dette er bare et spesialtilfelle av å gange med fellesnevneren, så det krever at $b\\neq 0$ og $d\\neq 0$.</p>
+  <p>To størrelser er <strong>rett proporsjonale</strong> når forholdet $\\dfrac{y}{x}$ er konstant, altså $y=kx$. Dobler vi $x$, dobles $y$. Prisen på epler og antall kilo er et eksempel. To størrelser er <strong>omvendt proporsjonale</strong> når produktet er konstant, $x\\cdot y=k$. Dobler vi $x$, halveres $y$. Antall malere og antall dager på samme jobb er et eksempel, når alle arbeider like fort. I figuren gir rett proporsjonalitet en rett linje gjennom origo, mens omvendt proporsjonalitet gir en kurve der produktet av koordinatene alltid er det samme.</p>
+  <figure class="fm-figur" id="fig-3E-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 372" role="img" aria-labelledby="t-3E-1 d-3E-1" style="max-width:100%;height:auto">
+<title id="t-3E-1">Rett og omvendt proporsjonalitet</title>
+<desc id="d-3E-1">To grafer i første kvadrant. Til venstre er rett proporsjonale størrelser, y = kx med k = 2: en rett linje gjennom origo. Punktene (1, 2) og (2, 4) er markert: når x dobles, dobles y. Til høyre er omvendt proporsjonale størrelser, x · y = k med k = 4: en hyperbel. Punktene (1, 4) og (2, 2) er markert: når x dobles, halveres y. Produktet x · y er 4 i alle punktene.</desc>
+<g font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif" style="fill:var(--fig-ink,#222);stroke:var(--fig-ink,#222)" >
+<text stroke="none" x="135" y="28" font-size="19" text-anchor="middle"><tspan>Rett proporsjonale</tspan></text>
+<text stroke="none" x="135" y="54" font-size="18" text-anchor="middle"><tspan font-style="italic">y</tspan><tspan> = </tspan><tspan font-style="italic">kx</tspan><tspan>, her </tspan><tspan font-style="italic">k</tspan><tspan> = 2</tspan></text>
+<line x1="54" y1="292" x2="211" y2="292" stroke-width="1.5"/>
+<path d="M219 292L209 296.5L209 287.5Z" stroke="none"/>
+<text stroke="none" x="216" y="316" font-size="18" text-anchor="middle"><tspan font-style="italic">x</tspan></text>
+<line x1="54" y1="292" x2="54" y2="110.8" stroke-width="1.5"/>
+<path d="M54 102.8L58.5 112.8L49.5 112.8Z" stroke="none"/>
+<text stroke="none" x="68" y="108.8" font-size="18" text-anchor="middle"><tspan font-style="italic">y</tspan></text>
+<line x1="84" y1="289" x2="84" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="84" y="315" font-size="16" text-anchor="middle"><tspan>1</tspan></text>
+<line x1="114" y1="289" x2="114" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="114" y="315" font-size="16" text-anchor="middle"><tspan>2</tspan></text>
+<line x1="144" y1="289" x2="144" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="144" y="315" font-size="16" text-anchor="middle"><tspan>3</tspan></text>
+<line x1="174" y1="289" x2="174" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="174" y="315" font-size="16" text-anchor="middle"><tspan>4</tspan></text>
+<line x1="204" y1="289" x2="204" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="204" y="315" font-size="16" text-anchor="middle"><tspan>5</tspan></text>
+<line x1="51" y1="248" x2="57" y2="248" stroke-width="1.5"/>
+<text stroke="none" x="44" y="253" font-size="16" text-anchor="end"><tspan>2</tspan></text>
+<line x1="51" y1="204" x2="57" y2="204" stroke-width="1.5"/>
+<text stroke="none" x="44" y="209" font-size="16" text-anchor="end"><tspan>4</tspan></text>
+<line x1="51" y1="160" x2="57" y2="160" stroke-width="1.5"/>
+<text stroke="none" x="44" y="165" font-size="16" text-anchor="end"><tspan>6</tspan></text>
+<line x1="51" y1="116" x2="57" y2="116" stroke-width="1.5"/>
+<text stroke="none" x="44" y="121" font-size="16" text-anchor="end"><tspan>8</tspan></text>
+<path d="M54 292 L54.42 291.38 L54.85 290.75 L55.27 290.13 L55.7 289.51 L56.12 288.88 L56.55 288.26 L56.98 287.64 L57.4 287.01 L57.83 286.39 L58.25 285.77 L58.67 285.14 L59.1 284.52 L59.52 283.9 L59.95 283.27 L60.38 282.65 L60.8 282.03 L61.23 281.4 L61.65 280.78 L62.08 280.16 L62.5 279.53 L62.92 278.91 L63.35 278.29 L63.77 277.66 L64.2 277.04 L64.62 276.42 L65.05 275.79 L65.47 275.17 L65.9 274.55 L66.33 273.92 L66.75 273.3 L67.17 272.68 L67.6 272.05 L68.03 271.43 L68.45 270.81 L68.88 270.18 L69.3 269.56 L69.72 268.94 L70.15 268.31 L70.58 267.69 L71 267.07 L71.42 266.44 L71.85 265.82 L72.28 265.2 L72.7 264.57 L73.12 263.95 L73.55 263.33 L73.97 262.7 L74.4 262.08 L74.83 261.46 L75.25 260.83 L75.67 260.21 L76.1 259.59 L76.53 258.96 L76.95 258.34 L77.38 257.72 L77.8 257.09 L78.22 256.47 L78.65 255.85 L79.08 255.22 L79.5 254.6 L79.92 253.98 L80.35 253.35 L80.78 252.73 L81.2 252.11 L81.62 251.48 L82.05 250.86 L82.47 250.24 L82.9 249.61 L83.33 248.99 L83.75 248.37 L84.17 247.74 L84.6 247.12 L85.03 246.5 L85.45 245.87 L85.88 245.25 L86.3 244.63 L86.72 244 L87.15 243.38 L87.58 242.76 L88 242.13 L88.42 241.51 L88.85 240.89 L89.28 240.26 L89.7 239.64 L90.12 239.02 L90.55 238.39 L90.97 237.77 L91.4 237.15 L91.82 236.52 L92.25 235.9 L92.67 235.28 L93.1 234.65 L93.53 234.03 L93.95 233.41 L94.38 232.78 L94.8 232.16 L95.22 231.54 L95.65 230.91 L96.08 230.29 L96.5 229.67 L96.93 229.04 L97.35 228.42 L97.78 227.8 L98.2 227.17 L98.62 226.55 L99.05 225.93 L99.47 225.3 L99.9 224.68 L100.33 224.06 L100.75 223.43 L101.17 222.81 L101.6 222.19 L102.03 221.56 L102.45 220.94 L102.88 220.32 L103.3 219.69 L103.72 219.07 L104.15 218.45 L104.57 217.82 L105 217.2 L105.42 216.58 L105.85 215.95 L106.28 215.33 L106.7 214.71 L107.12 214.08 L107.55 213.46 L107.97 212.84 L108.4 212.21 L108.82 211.59 L109.25 210.97 L109.67 210.34 L110.1 209.72 L110.53 209.1 L110.95 208.47 L111.38 207.85 L111.8 207.23 L112.22 206.6 L112.65 205.98 L113.08 205.36 L113.5 204.73 L113.93 204.11 L114.35 203.49 L114.78 202.86 L115.2 202.24 L115.62 201.62 L116.05 200.99 L116.47 200.37 L116.9 199.75 L117.33 199.12 L117.75 198.5 L118.17 197.88 L118.6 197.25 L119.03 196.63 L119.45 196.01 L119.88 195.38 L120.3 194.76 L120.72 194.14 L121.15 193.51 L121.58 192.89 L122 192.27 L122.42 191.64 L122.85 191.02 L123.27 190.4 L123.7 189.77 L124.12 189.15 L124.55 188.53 L124.97 187.9 L125.4 187.28 L125.83 186.66 L126.25 186.03 L126.67 185.41 L127.1 184.79 L127.52 184.16 L127.95 183.54 L128.38 182.92 L128.8 182.29 L129.22 181.67 L129.65 181.05 L130.07 180.42 L130.5 179.8 L130.93 179.18 L131.35 178.55 L131.77 177.93 L132.2 177.31 L132.62 176.68 L133.05 176.06 L133.47 175.44 L133.9 174.81 L134.32 174.19 L134.75 173.57 L135.18 172.94 L135.6 172.32 L136.03 171.7 L136.45 171.07 L136.88 170.45 L137.3 169.83 L137.73 169.2 L138.15 168.58 L138.57 167.96 L139 167.33 L139.43 166.71 L139.85 166.09 L140.28 165.46 L140.7 164.84 L141.12 164.22 L141.55 163.59 L141.98 162.97 L142.4 162.35 L142.82 161.72 L143.25 161.1 L143.68 160.48 L144.1 159.85 L144.53 159.23 L144.95 158.61 L145.38 157.98 L145.8 157.36 L146.22 156.74 L146.65 156.11 L147.07 155.49 L147.5 154.87 L147.93 154.24 L148.35 153.62 L148.78 153 L149.2 152.37 L149.62 151.75 L150.05 151.13 L150.47 150.5 L150.9 149.88 L151.32 149.26 L151.75 148.63 L152.18 148.01 L152.6 147.39 L153.03 146.76 L153.45 146.14 L153.88 145.52 L154.3 144.89 L154.72 144.27 L155.15 143.65 L155.57 143.02 L156 142.4 L156.43 141.78 L156.85 141.15 L157.27 140.53 L157.7 139.91 L158.12 139.28 L158.55 138.66 L158.97 138.04 L159.4 137.41 L159.82 136.79 L160.25 136.17 L160.68 135.54 L161.1 134.92 L161.52 134.3 L161.95 133.67 L162.38 133.05 L162.8 132.43 L163.22 131.8 L163.65 131.18 L164.07 130.56 L164.5 129.93 L164.93 129.31 L165.35 128.69 L165.78 128.06 L166.2 127.44 L166.62 126.82 L167.05 126.19 L167.48 125.57 L167.9 124.95 L168.32 124.32 L168.75 123.7 L169.18 123.08 L169.6 122.45 L170.03 121.83 L170.45 121.21 L170.88 120.58 L171.3 119.96 L171.73 119.34 L172.15 118.71 L172.57 118.09 L173 117.47 L173.43 116.84 L173.85 116.22 L174.27 115.6 L174.7 114.97 L175.12 114.35 L175.55 113.73 L175.97 113.1 L176.4 112.48 L176.82 111.86 L177.25 111.23 L177.67 110.61 L178.1 109.99 L178.52 109.36 L178.95 108.74 L179.38 108.12 L179.8 107.49 L180.22 106.87 L180.65 106.25 L181.07 105.62 L181.5 105" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="84" y1="253" x2="84" y2="289" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<line x1="79" y1="248" x2="57" y2="248" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<circle cx="84" cy="248" r="4.5" fill="#CC79A7" stroke="none"/>
+<line x1="114" y1="209" x2="114" y2="289" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<line x1="109" y1="204" x2="57" y2="204" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<circle cx="114" cy="204" r="4.5" fill="#CC79A7" stroke="none"/>
+<text stroke="none" x="135" y="350" font-size="18" text-anchor="middle"><tspan>dobler du </tspan><tspan font-style="italic">x</tspan><tspan>, dobles </tspan><tspan font-style="italic">y</tspan></text>
+<text stroke="none" x="375" y="28" font-size="19" text-anchor="middle"><tspan>Omvendt proporsjonale</tspan></text>
+<text stroke="none" x="375" y="54" font-size="18" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan> · </tspan><tspan font-style="italic">y</tspan><tspan> = </tspan><tspan font-style="italic">k</tspan><tspan>, her </tspan><tspan font-style="italic">k</tspan><tspan> = 4</tspan></text>
+<line x1="294" y1="292" x2="451" y2="292" stroke-width="1.5"/>
+<path d="M459 292L449 296.5L449 287.5Z" stroke="none"/>
+<text stroke="none" x="456" y="316" font-size="18" text-anchor="middle"><tspan font-style="italic">x</tspan></text>
+<line x1="294" y1="292" x2="294" y2="110.8" stroke-width="1.5"/>
+<path d="M294 102.8L298.5 112.8L289.5 112.8Z" stroke="none"/>
+<text stroke="none" x="308" y="108.8" font-size="18" text-anchor="middle"><tspan font-style="italic">y</tspan></text>
+<line x1="324" y1="289" x2="324" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="324" y="315" font-size="16" text-anchor="middle"><tspan>1</tspan></text>
+<line x1="354" y1="289" x2="354" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="354" y="315" font-size="16" text-anchor="middle"><tspan>2</tspan></text>
+<line x1="384" y1="289" x2="384" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="384" y="315" font-size="16" text-anchor="middle"><tspan>3</tspan></text>
+<line x1="414" y1="289" x2="414" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="414" y="315" font-size="16" text-anchor="middle"><tspan>4</tspan></text>
+<line x1="444" y1="289" x2="444" y2="295" stroke-width="1.5"/>
+<text stroke="none" x="444" y="315" font-size="16" text-anchor="middle"><tspan>5</tspan></text>
+<line x1="291" y1="248" x2="297" y2="248" stroke-width="1.5"/>
+<text stroke="none" x="284" y="253" font-size="16" text-anchor="end"><tspan>2</tspan></text>
+<line x1="291" y1="204" x2="297" y2="204" stroke-width="1.5"/>
+<text stroke="none" x="284" y="209" font-size="16" text-anchor="end"><tspan>4</tspan></text>
+<line x1="291" y1="160" x2="297" y2="160" stroke-width="1.5"/>
+<text stroke="none" x="284" y="165" font-size="16" text-anchor="end"><tspan>6</tspan></text>
+<line x1="291" y1="116" x2="297" y2="116" stroke-width="1.5"/>
+<text stroke="none" x="284" y="121" font-size="16" text-anchor="end"><tspan>8</tspan></text>
+<path d="M310.8 134.86 L311.16 138.18 L311.53 141.37 L311.89 144.42 L312.25 147.36 L312.62 150.18 L312.98 152.89 L313.34 155.5 L313.7 158.02 L314.07 160.44 L314.43 162.78 L314.79 165.03 L315.16 167.21 L315.52 169.32 L315.88 171.35 L316.25 173.32 L316.61 175.23 L316.97 177.07 L317.33 178.86 L317.7 180.59 L318.06 182.27 L318.42 183.91 L318.79 185.49 L319.15 187.03 L319.51 188.52 L319.88 189.97 L320.24 191.38 L320.6 192.76 L320.96 194.09 L321.33 195.39 L321.69 196.66 L322.05 197.89 L322.42 199.09 L322.78 200.27 L323.14 201.41 L323.5 202.52 L323.87 203.61 L324.23 204.67 L324.59 205.71 L324.96 206.72 L325.32 207.71 L325.68 208.67 L326.05 209.62 L326.41 210.54 L326.77 211.44 L327.13 212.33 L327.5 213.19 L327.86 214.03 L328.22 214.86 L328.59 215.67 L328.95 216.46 L329.31 217.24 L329.68 218 L330.04 218.75 L330.4 219.48 L330.76 220.19 L331.13 220.89 L331.49 221.58 L331.85 222.26 L332.22 222.92 L332.58 223.57 L332.94 224.21 L333.31 224.83 L333.67 225.45 L334.03 226.05 L334.39 226.65 L334.76 227.23 L335.12 227.8 L335.48 228.36 L335.85 228.91 L336.21 229.46 L336.57 229.99 L336.94 230.51 L337.3 231.03 L337.66 231.54 L338.02 232.03 L338.39 232.52 L338.75 233.01 L339.11 233.48 L339.48 233.95 L339.84 234.41 L340.2 234.86 L340.57 235.31 L340.93 235.74 L341.29 236.18 L341.65 236.6 L342.02 237.02 L342.38 237.43 L342.74 237.84 L343.11 238.24 L343.47 238.63 L343.83 239.02 L344.2 239.41 L344.56 239.78 L344.92 240.16 L345.29 240.52 L345.65 240.88 L346.01 241.24 L346.37 241.59 L346.74 241.94 L347.1 242.28 L347.46 242.62 L347.83 242.95 L348.19 243.28 L348.55 243.61 L348.92 243.93 L349.28 244.24 L349.64 244.55 L350 244.86 L350.37 245.16 L350.73 245.46 L351.09 245.76 L351.46 246.05 L351.82 246.34 L352.18 246.63 L352.55 246.91 L352.91 247.18 L353.27 247.46 L353.63 247.73 L354 248 L354.36 248.26 L354.72 248.52 L355.09 248.78 L355.45 249.04 L355.81 249.29 L356.18 249.54 L356.54 249.79 L356.9 250.03 L357.26 250.27 L357.63 250.51 L357.99 250.74 L358.35 250.98 L358.72 251.21 L359.08 251.43 L359.44 251.66 L359.81 251.88 L360.17 252.1 L360.53 252.32 L360.89 252.53 L361.26 252.75 L361.62 252.96 L361.98 253.17 L362.35 253.37 L362.71 253.58 L363.07 253.78 L363.44 253.98 L363.8 254.18 L364.16 254.37 L364.52 254.57 L364.89 254.76 L365.25 254.95 L365.61 255.14 L365.98 255.32 L366.34 255.51 L366.7 255.69 L367.06 255.87 L367.43 256.05 L367.79 256.22 L368.15 256.4 L368.52 256.57 L368.88 256.74 L369.24 256.91 L369.61 257.08 L369.97 257.25 L370.33 257.41 L370.69 257.58 L371.06 257.74 L371.42 257.9 L371.78 258.06 L372.15 258.22 L372.51 258.37 L372.87 258.53 L373.24 258.68 L373.6 258.83 L373.96 258.98 L374.32 259.13 L374.69 259.28 L375.05 259.43 L375.41 259.57 L375.78 259.72 L376.14 259.86 L376.5 260 L376.87 260.14 L377.23 260.28 L377.59 260.42 L377.96 260.55 L378.32 260.69 L378.68 260.82 L379.04 260.96 L379.41 261.09 L379.77 261.22 L380.13 261.35 L380.5 261.48 L380.86 261.61 L381.22 261.73 L381.58 261.86 L381.95 261.98 L382.31 262.11 L382.67 262.23 L383.04 262.35 L383.4 262.47 L383.76 262.59 L384.13 262.71 L384.49 262.83 L384.85 262.94 L385.21 263.06 L385.58 263.17 L385.94 263.29 L386.3 263.4 L386.67 263.51 L387.03 263.62 L387.39 263.73 L387.76 263.84 L388.12 263.95 L388.48 264.06 L388.85 264.17 L389.21 264.27 L389.57 264.38 L389.93 264.48 L390.3 264.58 L390.66 264.69 L391.02 264.79 L391.39 264.89 L391.75 264.99 L392.11 265.09 L392.48 265.19 L392.84 265.29 L393.2 265.39 L393.56 265.48 L393.93 265.58 L394.29 265.68 L394.65 265.77 L395.02 265.87 L395.38 265.96 L395.74 266.05 L396.11 266.14 L396.47 266.24 L396.83 266.33 L397.19 266.42 L397.56 266.51 L397.92 266.6 L398.28 266.68 L398.65 266.77 L399.01 266.86 L399.37 266.95 L399.74 267.03 L400.1 267.12 L400.46 267.2 L400.82 267.29 L401.19 267.37 L401.55 267.45 L401.91 267.54 L402.28 267.62 L402.64 267.7 L403 267.78 L403.37 267.86 L403.73 267.94 L404.09 268.02 L404.45 268.1 L404.82 268.18 L405.18 268.25 L405.54 268.33 L405.91 268.41 L406.27 268.49 L406.63 268.56 L407 268.64 L407.36 268.71 L407.72 268.79 L408.08 268.86 L408.45 268.93 L408.81 269.01 L409.17 269.08 L409.54 269.15 L409.9 269.22 L410.26 269.29 L410.62 269.36 L410.99 269.43 L411.35 269.5 L411.71 269.57 L412.08 269.64 L412.44 269.71 L412.8 269.78 L413.17 269.85 L413.53 269.91 L413.89 269.98 L414.25 270.05 L414.62 270.11 L414.98 270.18 L415.34 270.24 L415.71 270.31 L416.07 270.37 L416.43 270.44 L416.8 270.5 L417.16 270.56 L417.52 270.63 L417.88 270.69 L418.25 270.75 L418.61 270.81 L418.97 270.88 L419.34 270.94 L419.7 271 L420.06 271.06 L420.43 271.12 L420.79 271.18 L421.15 271.24 L421.51 271.3 L421.88 271.36 L422.24 271.41 L422.6 271.47 L422.97 271.53 L423.33 271.59 L423.69 271.64 L424.06 271.7 L424.42 271.76 L424.78 271.81 L425.14 271.87 L425.51 271.93 L425.87 271.98 L426.23 272.04 L426.6 272.09 L426.96 272.14 L427.32 272.2 L427.69 272.25 L428.05 272.31 L428.41 272.36 L428.77 272.41 L429.14 272.46 L429.5 272.52 L429.86 272.57 L430.23 272.62 L430.59 272.67 L430.95 272.72 L431.32 272.77 L431.68 272.82 L432.04 272.88 L432.4 272.93 L432.77 272.98 L433.13 273.03 L433.49 273.07 L433.86 273.12 L434.22 273.17 L434.58 273.22 L434.95 273.27 L435.31 273.32 L435.67 273.37 L436.04 273.41 L436.4 273.46 L436.76 273.51 L437.12 273.55 L437.49 273.6 L437.85 273.65 L438.21 273.69 L438.58 273.74 L438.94 273.79 L439.3 273.83 L439.67 273.88 L440.03 273.92 L440.39 273.97 L440.75 274.01 L441.12 274.06 L441.48 274.1 L441.84 274.14 L442.21 274.19 L442.57 274.23 L442.93 274.27 L443.29 274.32 L443.66 274.36 L444.02 274.4 L444.38 274.44 L444.75 274.49 L445.11 274.53 L445.47 274.57 L445.84 274.61 L446.2 274.65 L446.56 274.7 L446.93 274.74 L447.29 274.78 L447.65 274.82 L448.01 274.86 L448.38 274.9 L448.74 274.94 L449.1 274.98 L449.47 275.02 L449.83 275.06 L450.19 275.1 L450.56 275.14 L450.92 275.18 L451.28 275.21 L451.64 275.25 L452.01 275.29 L452.37 275.33 L452.73 275.37 L453.1 275.41 L453.46 275.44 L453.82 275.48 L454.18 275.52 L454.55 275.56 L454.91 275.59 L455.27 275.63 L455.64 275.67 L456 275.7" fill="none" stroke="#D55E00" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="324" y1="209" x2="324" y2="289" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<line x1="319" y1="204" x2="297" y2="204" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<circle cx="324" cy="204" r="4.5" fill="#CC79A7" stroke="none"/>
+<line x1="354" y1="253" x2="354" y2="289" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<line x1="349" y1="248" x2="297" y2="248" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<circle cx="354" cy="248" r="4.5" fill="#CC79A7" stroke="none"/>
+<text stroke="none" x="375" y="350" font-size="18" text-anchor="middle"><tspan>dobler du </tspan><tspan font-style="italic">x</tspan><tspan>, halveres </tspan><tspan font-style="italic">y</tspan></text>
+</g>
+</svg>
+    <figcaption>Rett og omvendt proporsjonalitet i hvert sitt koordinatsystem.</figcaption>
+  </figure>
+  <p>Målestokk er også et forhold. Målestokken $1:50\\,000$ betyr at $1$ cm på kartet er $50\\,000$ cm, altså $500$ m, i virkeligheten. Formlike trekanter har samme form, men ulik størrelse. Der er forholdet mellom to tilsvarende sider det samme i begge trekantene. Det bruker vi i eksempel 7 til å finne høyden på et tre fra skyggen.</p>
+</section>
+
+<section class="brok-section" id="rl-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Definisjonsmengde, ekvivalens og proporsjoner</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Løsningsmengden til en rasjonal likning</strong>
+    <p>Gang med fellesnevneren $N(x)$, og løs likningen du får. Løsningene av den opprinnelige likningen er de kandidatene som ikke gjør $N(x)$ lik $0$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Overgang</th><th>Ekvivalens?</th><th>Hvorfor</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Legge til eller trekke fra det samme på begge sider</td><td>Ja, $\\Leftrightarrow$</td><td>Kan gjøres om igjen</td></tr>
+        <tr><td>Gange eller dele med et tall som ikke er $0$</td><td>Ja, $\\Leftrightarrow$</td><td>Kan gjøres om igjen</td></tr>
+        <tr><td>Gange med et uttrykk som kan bli $0$</td><td>Bare $\\Rightarrow$</td><td>Nullpunktene til uttrykket kan bli falske løsninger</td></tr>
+        <tr><td>Dele på et uttrykk som kan bli $0$</td><td>Nei</td><td>Løsninger kan gå tapt</td></tr>
+        <tr><td>Kvadrere begge sider</td><td>Bare $\\Rightarrow$</td><td>$x=3\\Rightarrow x^2=9$, men $x^2=9$ gir også $x=-3$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Kryssmultiplikasjon</strong>
+    <p>For $b\\neq 0$ og $d\\neq 0$ gjelder $\\dfrac{a}{b}=\\dfrac{c}{d}\\ \\Leftrightarrow\\ a\\cdot d=b\\cdot c$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Rett og omvendt proporsjonalitet</strong>
+    <p>Rett proporsjonalitet: $y=kx$, og for $x\\neq 0$ er $\\dfrac{y}{x}=k$. Omvendt proporsjonalitet: $x\\cdot y=k$, altså $y=\\dfrac{k}{x}$. I begge tilfeller er $k$ en konstant.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Målestokk og formlikhet</strong>
+    <p>Målestokk $1:m$ betyr at en lengde i virkeligheten er $m$ ganger lengden på kartet. I formlike trekanter er $\\dfrac{a_1}{b_1}=\\dfrac{a_2}{b_2}$ når $a_1$ og $a_2$ er tilsvarende sider, og $b_1$ og $b_2$ er tilsvarende sider.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="rl-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvor kommer falske løsninger fra?</h5>
+  <p>La likningen være $A=B$, der $A$ og $B$ er brøkuttrykk, og la $N$ være fellesnevneren. Når vi ganger med $N$, får vi $N\\cdot A=N\\cdot B$. Etter forkorting er begge sider vanlige polynomer, som er definert for alle $x$. Vi sammenligner løsningene av de to likningene.</p>
+  <p>Den ene veien er enkel. Hvis $x_0$ løser $A=B$, gir ganging med samme tall $N(x_0)$ at $N(x_0)\\cdot A=N(x_0)\\cdot B$. Altså gjelder $A=B\\Rightarrow N\\cdot A=N\\cdot B$, og ingen ekte løsning går tapt.</p>
+  <p>Den andre veien er der problemet ligger. Vi skriver den nye likningen som</p>
+  <div class="brok-math">$N\\cdot A-N\\cdot B=0\\ \\Leftrightarrow\\ N\\cdot(A-B)=0$</div>
+  <p>Etter produktregelen fra 3C er dette sant når $N=0$ eller når $A-B=0$. Et tall $x_0$ med $N(x_0)\\neq 0$ kan vi dele på, og da får vi $A=B$. Det er altså en ekte løsning. Et tall med $N(x_0)=0$ kan derimot løse den nye likningen uten å løse den gamle, som ikke engang er definert der. De eneste mulige falske løsningene er derfor nullpunktene til fellesnevneren, altså de forbudte verdiene.</p>
+  <p>I $\\dfrac{x^2}{x-3}=\\dfrac{9}{x-3}$ ser vi dette direkte. Den nye likningen er $x^2-9=0$, som kan skrives $(x-3)(x+3)=0$. Faktoren $x-3$ er fellesnevneren, og den gir den falske løsningen $x=3$. Faktoren $x+3$ gir den ekte løsningen $x=-3$.</p>
+  <p>Beviset viser to ting. For det første er overgangen en ekvivalens så lenge vi holder oss innenfor definisjonsmengden, der $N\\neq 0$. For det andre holder det i prinsippet å sammenligne kandidatene med de forbudte verdiene. Prøven i den opprinnelige likningen er likevel den sikreste kontrollen. Den avslører både forbudte verdier og regnefeil. Kvadrerer vi en likning underveis, kan det i tillegg oppstå falske løsninger som ikke er forbudte verdier. Da er prøven den eneste kontrollen vi har.</p>
+  <h5>Hvorfor kan vi miste løsninger ved å dele?</h5>
+  <p>I $x^2=4x$ kan det være fristende å dele på $x$. Men å dele på $x$ forutsetter at $x\\neq 0$. Tilfellet $x=0$ forsvinner da uten at vi merker det, selv om $0^2=4\\cdot 0$. Flytter vi i stedet alt over, får vi $x^2-4x=0$ og $x(x-4)=0$. Produktregelen gir da begge løsningene, $x=0$ og $x=4$.</p>
+  <h5>Hvorfor virker kryssmultiplikasjon?</h5>
+  <p>Anta $b\\neq 0$ og $d\\neq 0$. Ganger vi begge sider av $\\dfrac{a}{b}=\\dfrac{c}{d}$ med $b\\cdot d$, blir venstre side $\\dfrac{a}{b}\\cdot bd=ad$ og høyre side $\\dfrac{c}{d}\\cdot bd=bc$. Omvendt kan vi dele $ad=bc$ på tallet $bd$, som ikke er $0$, og få tilbake $\\dfrac{a}{b}=\\dfrac{c}{d}$. Begge veier gjelder, så overgangen er en ekvivalens. Når nevnerne inneholder $x$, gjelder dette bare for de tillatte verdiene av $x$.</p>
+  <h5>Hvorfor halveres $y$ når $x$ dobles?</h5>
+  <p>Ved omvendt proporsjonalitet er $x\\cdot y=k$. Ganger vi $x$ med et tall $t\\neq 0$, må den nye $y$-verdien være $\\dfrac{y}{t}$, fordi $(t\\cdot x)\\cdot\\dfrac{y}{t}=x\\cdot y=k$. Med $t=2$ halveres altså $y$. Ved rett proporsjonalitet er $y=kx$, og da gir $t\\cdot x$ verdien $k\\cdot tx=t\\cdot y$. Der blir $y$ ganget med det samme tallet.</p>
+  <h5>Hvorfor har formlike trekanter like forhold?</h5>
+  <p>Er to trekanter formlike, er den store en forstørrelse av den lille med en faktor $t$. Hver side i den store er da $t$ ganger den tilsvarende siden i den lille. Forholdet mellom to sider i den store blir $\\dfrac{t\\cdot a}{t\\cdot b}=\\dfrac{a}{b}$, som er det samme forholdet som i den lille.</p>
+</section>
+
+<section class="brok-section" id="rl-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Finn definisjonsmengden og løs $\\dfrac{10}{x+2}=2$.</p>
+    <p><em>Tenk slik:</em> Nevneren $x+2$ er $0$ for $x=-2$. Gang begge sider med $x+2$.</p>
+    <div class="brok-math">$10=2(x+2)\\ \\Leftrightarrow\\ 10=2x+4\\ \\Leftrightarrow\\ 2x=6\\ \\Leftrightarrow\\ x=3$</div>
+    <p>Løsningen er ikke forbudt. Prøve: $\\dfrac{10}{3+2}=\\dfrac{10}{5}=2$.</p>
+    <p><strong>Svar:</strong> Definisjonsmengden er alle reelle tall unntatt $-2$, og $x=3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> $5$ kg epler koster $90$ kr. Hva koster $8$ kg?</p>
+    <p><em>Tenk slik:</em> Prisen per kilo er den samme, så prisen er rett proporsjonal med vekten. Sett de to forholdene pris per kilo lik hverandre.</p>
+    <div class="brok-math">$\\dfrac{90}{5}=\\dfrac{x}{8}\\ \\Leftrightarrow\\ 5x=90\\cdot 8=720\\ \\Leftrightarrow\\ x=144$</div>
+    <p>Kontroll: $\\dfrac{90}{5}=18$ kr per kilo, og $8\\cdot 18=144$.</p>
+    <p><strong>Svar:</strong> $8$ kg epler koster $144$ kr.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> $6$ malere bruker $10$ dager på et hus. Hvor mange dager trenger $4$ malere, hvis alle arbeider like fort?</p>
+    <p><em>Tenk slik:</em> Færre malere trenger flere dager. Antall malere ganget med antall dager er arbeidsmengden, og den er konstant.</p>
+    <div class="brok-math">$6\\cdot 10=4\\cdot t\\ \\Leftrightarrow\\ 60=4t\\ \\Leftrightarrow\\ t=15$</div>
+    <p><strong>Svar:</strong> $4$ malere trenger $15$ dager.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $\\dfrac{2}{x}+\\dfrac{3}{x+1}=2$.</p>
+    <p><em>Tenk slik:</em> Forbudt er $x=0$ og $x=-1$. Fellesnevneren er $x(x+1)$. Gang alle tre ledd med den.</p>
+    <div class="brok-math">$2(x+1)+3x=2x(x+1)\\ \\Rightarrow\\ 5x+2=2x^2+2x\\ \\Rightarrow\\ 2x^2-3x-2=0$</div>
+    <div class="brok-math">$x=\\dfrac{3\\pm\\sqrt{9+16}}{4}=\\dfrac{3\\pm 5}{4}\\ \\Rightarrow\\ x=2\\ \\text{eller}\\ x=-\\dfrac{1}{2}$</div>
+    <p>Ingen av kandidatene er forbudt. Prøve for $x=2$: $\\dfrac{2}{2}+\\dfrac{3}{3}=1+1=2$. Prøve for $x=-\\dfrac{1}{2}$: $\\dfrac{2}{-1/2}+\\dfrac{3}{1/2}=-4+6=2$.</p>
+    <p><strong>Svar:</strong> $x=2$ eller $x=-\\dfrac{1}{2}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $\\dfrac{x^2}{x-3}=\\dfrac{9}{x-3}$.</p>
+    <p><em>Tenk slik:</em> Forbudt er $x=3$. Gang med fellesnevneren $x-3$, og sammenlign kandidatene med det forbudte tallet.</p>
+    <div class="brok-math">$x^2=9\\ \\Leftrightarrow\\ (x-3)(x+3)=0\\ \\Leftrightarrow\\ x=3\\ \\text{eller}\\ x=-3$</div>
+    <p>Kandidaten $x=3$ er forbudt og er en falsk løsning. Prøve for $x=-3$: venstre side er $\\dfrac{9}{-6}=-\\dfrac{3}{2}$, og høyre side er $\\dfrac{9}{-6}=-\\dfrac{3}{2}$.</p>
+    <p><strong>Svar:</strong> $x=-3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Avgjør om overgangene er ekvivalenser. a) Fra $x^2=4x$ til $x=4$. b) Fra $\\dfrac{x-1}{x-4}=\\dfrac{3}{x-4}$ til $x-1=3$.</p>
+    <p><em>Tenk slik:</em> Finn løsningsmengden på begge sider av overgangen og sammenlign. Mister vi løsninger, eller får vi nye?</p>
+    <p>a) $x^2=4x\\ \\Leftrightarrow\\ x(x-4)=0\\ \\Leftrightarrow\\ x=0\\ \\text{eller}\\ x=4$. Likningen $x=4$ har bare løsningen $4$, så $x=0$ går tapt. Vi har bare $x=4\\Rightarrow x^2=4x$.</p>
+    <p>b) $x-1=3$ gir $x=4$. Men $x=4$ er forbudt i den første likningen, som derfor ikke har noen løsning. Den nye likningen har en løsning som ikke hører til den gamle. Vi har bare $\\dfrac{x-1}{x-4}=\\dfrac{3}{x-4}\\Rightarrow x-1=3$.</p>
+    <p><strong>Svar:</strong> Ingen av overgangene er ekvivalenser. I a) går en løsning tapt, og i b) kommer en falsk løsning til, slik at $L=\\emptyset$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> En stang på $2$ m kaster en skygge på $3$ m. Samtidig kaster et tre en skygge på $9$ m. Hvor høyt er treet?</p>
+    <p><em>Tenk slik:</em> Stangen og treet står loddrett på flatt underlag, og solstrålene er parallelle. Trekantene har derfor to like vinkler og er formlike. Da er forholdet mellom høyde og skygge det samme i begge.</p>
+    <div class="brok-math">$\\dfrac{h}{9}=\\dfrac{2}{3}\\ \\Leftrightarrow\\ 3h=18\\ \\Leftrightarrow\\ h=6$</div>
+    <p>Treet kaster tre ganger så lang skygge som stangen og er derfor tre ganger så høyt, $3\\cdot 2=6$.</p>
+    <p><strong>Svar:</strong> Treet er $6$ m høyt.</p>
+  </div>
+  <figure class="fm-figur" id="fig-3E-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" role="img" aria-labelledby="t-3E-2 d-3E-2" style="max-width:100%;height:auto">
+<title id="t-3E-2">Stang og tre kaster skygge: formlike trekanter</title>
+<desc id="d-3E-2">To rettvinklede trekanter på flatt underlag, tegnet i samme målestokk. Til venstre kaster en stang på 2 m en skygge på 3 m. Til høyre kaster et tre med høyde h en skygge på 9 m. Solstrålene er parallelle, så vinkelen ved enden av skyggen er lik i begge trekanter. Trekantene har to like vinkler og er formlike, så h/9 = 2/3. Dermed er h = 2 · 9 / 3 = 6, og treet er 6 m høyt.</desc>
+<g font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif" style="fill:var(--fig-ink,#222);stroke:var(--fig-ink,#222)" >
+<path d="M80 236 L80 182 L161 236 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="none"/>
+<line x1="80" y1="236" x2="161" y2="236" stroke-width="1.5"/>
+<line x1="80" y1="182" x2="161" y2="236" stroke-width="1.5" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<line x1="80" y1="236" x2="80" y2="182" stroke-width="4" stroke="var(--fig-blue,#0072B2)"/>
+<path d="M206 236 L206 74 L449 236 Z" fill="#009E73" fill-opacity="0.15" stroke="none"/>
+<line x1="206" y1="236" x2="449" y2="236" stroke-width="1.5"/>
+<line x1="206" y1="74" x2="449" y2="236" stroke-width="1.5" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<line x1="206" y1="236" x2="206" y2="74" stroke-width="4" stroke="#009E73"/>
+<path d="M80 226 L90 226 L90 236" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M206 226 L216 226 L216 236" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M137 236 A24 24 0 0 1 141.03 222.69" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M411 236 A38 38 0 0 1 417.38 214.92" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="64" y1="182" x2="64" y2="236" stroke-width="1.5"/>
+<line x1="59" y1="182" x2="69" y2="182" stroke-width="1.5"/>
+<line x1="59" y1="236" x2="69" y2="236" stroke-width="1.5"/>
+<text stroke="none" x="53" y="215" font-size="18" text-anchor="end"><tspan>2 m</tspan></text>
+<line x1="80" y1="252" x2="161" y2="252" stroke-width="1.5"/>
+<line x1="80" y1="247" x2="80" y2="257" stroke-width="1.5"/>
+<line x1="161" y1="247" x2="161" y2="257" stroke-width="1.5"/>
+<text stroke="none" x="120.5" y="279" font-size="18" text-anchor="middle"><tspan>3 m</tspan></text>
+<line x1="190" y1="74" x2="190" y2="236" stroke-width="1.5"/>
+<line x1="185" y1="74" x2="195" y2="74" stroke-width="1.5"/>
+<line x1="185" y1="236" x2="195" y2="236" stroke-width="1.5"/>
+<text stroke="none" x="179" y="161" font-size="18" text-anchor="end"><tspan font-style="italic">h</tspan></text>
+<line x1="206" y1="252" x2="449" y2="252" stroke-width="1.5"/>
+<line x1="206" y1="247" x2="206" y2="257" stroke-width="1.5"/>
+<line x1="449" y1="247" x2="449" y2="257" stroke-width="1.5"/>
+<text stroke="none" x="327.5" y="279" font-size="18" text-anchor="middle"><tspan>9 m</tspan></text>
+<text stroke="none" x="90" y="168" font-size="18" text-anchor="middle"><tspan>stang</tspan></text>
+<text stroke="none" x="228" y="70" font-size="18" text-anchor="middle"><tspan>tre</tspan></text>
+<text stroke="none" x="240" y="326" font-size="20" text-anchor="middle"><tspan font-style="italic">h</tspan><tspan>/9 = 2/3, så </tspan><tspan font-style="italic">h</tspan><tspan> = 2 · 9 / 3 = 6 m</tspan></text>
+</g>
+</svg>
+    <figcaption>Stang og tre med skygge: to formlike trekanter.</figcaption>
+  </figure>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Et kart har målestokk $1:25\\,000$. a) En vei er $6$ cm på kartet. Hvor lang er den i virkeligheten? b) Hvor lang blir en strekning på $4$ km på kartet?</p>
+    <p><em>Tenk slik:</em> Fra kart til virkelighet ganger vi med $25\\,000$. Fra virkelighet til kart deler vi. Gjør om til samme enhet først.</p>
+    <div class="brok-math">$\\text{a)}\\ 6\\cdot 25\\,000=150\\,000\\ \\text{cm}=1\\,500\\ \\text{m}=1{,}5\\ \\text{km}$</div>
+    <div class="brok-math">$\\text{b)}\\ 4\\ \\text{km}=400\\,000\\ \\text{cm},\\qquad \\dfrac{400\\,000}{25\\,000}=16\\ \\text{cm}$</div>
+    <p><strong>Svar:</strong> a) Veien er $1{,}5$ km lang. b) Strekningen er $16$ cm på kartet.</p>
+  </div>
+  <h5 class="brok-flere">Krevende eksempler og eksamensoppgaver</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $\\dfrac{x}{x-1}-\\dfrac{2}{x+1}=\\dfrac{4}{x^2-1}$.</p>
+    <p><em>Tenk slik:</em> Med konjugatsetningen er $x^2-1=(x-1)(x+1)$. Det er fellesnevneren, og forbudt er $x=1$ og $x=-1$.</p>
+    <div class="brok-math">$x(x+1)-2(x-1)=4\\ \\Rightarrow\\ x^2+x-2x+2=4\\ \\Rightarrow\\ x^2-x-2=0$</div>
+    <div class="brok-math">$(x-2)(x+1)=0\\ \\Rightarrow\\ x=2\\ \\text{eller}\\ x=-1$</div>
+    <p>Kandidaten $x=-1$ er forbudt og kastes. Prøve for $x=2$: venstre side er $\\dfrac{2}{1}-\\dfrac{2}{3}=\\dfrac{4}{3}$, og høyre side er $\\dfrac{4}{4-1}=\\dfrac{4}{3}$.</p>
+    <p><strong>Svar:</strong> $x=2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs $\\dfrac{x}{x-2}-\\dfrac{8}{x^2-4}=1$.</p>
+    <p><em>Tenk slik:</em> $x^2-4=(x-2)(x+2)$, så fellesnevneren er $(x-2)(x+2)$, og forbudt er $x=2$ og $x=-2$.</p>
+    <div class="brok-math">$x(x+2)-8=(x-2)(x+2)\\ \\Rightarrow\\ x^2+2x-8=x^2-4\\ \\Rightarrow\\ 2x=4\\ \\Rightarrow\\ x=2$</div>
+    <p>Den eneste kandidaten er forbudt. Uten listen over forbudte verdier ville vi ha svart $x=2$, men da er nevneren $x-2$ lik $0$.</p>
+    <p><strong>Svar:</strong> Likningen har ingen løsning, $L=\\emptyset$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 11.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Kari sykler $30$ km til hytta og $30$ km tilbake. På veien tilbake har hun motvind og sykler $5$ km/h saktere. Hele turen tar $3{,}5$ timer. Hvor fort syklet hun til hytta?</p>
+    <p><em>Tenk slik:</em> Tid er strekning delt på fart. Kall farten til hytta $v$. Da er farten tilbake $v-5$, og summen av tidene er $3{,}5$. Farten tilbake må være positiv, så $v\\gt 5$.</p>
+    <div class="brok-math">$\\dfrac{30}{v}+\\dfrac{30}{v-5}=3{,}5$</div>
+    <p>Vi ganger med $v(v-5)$ og samler leddene:</p>
+    <div class="brok-math">$30(v-5)+30v=3{,}5v(v-5)\\ \\Rightarrow\\ 60v-150=3{,}5v^2-17{,}5v\\ \\Rightarrow\\ 7v^2-155v+300=0$</div>
+    <div class="brok-math">$v=\\dfrac{155\\pm\\sqrt{155^2-4\\cdot 7\\cdot 300}}{14}=\\dfrac{155\\pm\\sqrt{15\\,625}}{14}=\\dfrac{155\\pm 125}{14}$</div>
+    <p>Det gir $v=20$ eller $v=\\dfrac{15}{7}\\approx 2{,}1$. Ingen av dem er forbudt, men $v=\\dfrac{15}{7}$ gir negativ fart tilbake og passer ikke med situasjonen. Med CAS gir <code>Løs(30/v+30/(v-5)=3.5, v)</code> de samme to verdiene. Kontroll: $\\dfrac{30}{20}+\\dfrac{30}{15}=1{,}5+2=3{,}5$.</p>
+    <p><strong>Svar:</strong> Kari syklet $20$ km/h til hytta.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="rl-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å gange bare brøkene med fellesnevneren.</strong></p>
+    <p>I $\\dfrac{1}{x}+2=5$ skal alle ledd ganges med $x$: $1+2x=5x$, som gir $x=\\dfrac{1}{3}$. Ganger du bare brøken, får du $1+2=5x$ og $x=\\dfrac{3}{5}$. Prøven avslører feilen: $\\dfrac{1}{3/5}+2=\\dfrac{5}{3}+2=\\dfrac{11}{3}$, som ikke er $5$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å glemme de forbudte verdiene.</strong></p>
+    <p>I eksempel 5 gir regningen $x=3$ og $x=-3$. Den som ikke har skrevet ned at $x=3$ er forbudt, svarer med begge. Skriv de forbudte verdiene øverst, og sammenlign med dem til slutt.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å dele på $x$.</strong></p>
+    <p>Fra $x^2=4x$ gir deling på $x$ bare $x=4$. Men $x=0$ er også en løsning, siden $0^2=4\\cdot 0$. Flytt alt over på én side og sett $x$ utenfor en parentes.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å bruke rett proporsjonalitet når sammenhengen er omvendt.</strong></p>
+    <p>I eksempel 3 gir $\\dfrac{6}{4}=\\dfrac{10}{t}$ at $t=\\dfrac{40}{6}\\approx 6{,}7$ dager. Det er urimelig, for færre malere må bruke lengre tid. Riktig er $6\\cdot 10=4t$, altså $t=15$. Spør deg alltid: gir mer av den ene mer eller mindre av den andre?</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme parentesen ved kryssmultiplikasjon.</strong></p>
+    <p>I $\\dfrac{x+1}{x-2}=3$ skal du få $x+1=3(x-2)=3x-6$, som gir $x=\\dfrac{7}{2}$. Skriver du $x+1=3x-2$, får du $x=\\dfrac{3}{2}$. Prøv med $x=\\dfrac{3}{2}$: venstre side er $\\dfrac{5/2}{-1/2}=-5$, ikke $3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å kryssmultiplisere når en side er en sum.</strong></p>
+    <p>Kryssmultiplikasjon gjelder bare når hver side er én brøk. I $\\dfrac{2}{x}+1=\\dfrac{3}{4}$ er det feil å skrive $2\\cdot 4+1=3x$. Det gir $x=3$, men $\\dfrac{2}{3}+1=\\dfrac{5}{3}$. Gang i stedet alle ledd med $4x$: $8+4x=3x$, så $x=-8$. Prøve: $\\dfrac{2}{-8}+1=-\\dfrac{1}{4}+1=\\dfrac{3}{4}$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="rl-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> På Del 1 regner du for hånd. Skriv de forbudte verdiene først, vis hvilken fellesnevner du ganger med, og avslutt med en prøve eller en tydelig sammenligning med de forbudte verdiene, som i eksempel 1, 6 og 9.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra CAS kan du løse likningen direkte og kontrollere svaret. Vurder likevel alltid om svaret passer i situasjonen.</p>
+  <ul class="brok-list">
+    <li><code>Løs(2/x+3/(x+1)=2)</code> gir $x=-\\dfrac{1}{2}$ og $x=2$, som i eksempel 4.</li>
+    <li><code>Løs(x^2/(x-3)=9/(x-3))</code> gir bare $x=-3$. CAS kaster selv den forbudte verdien $3$.</li>
+    <li><code>Løs(30/v+30/(v-5)=3.5, v)</code> gir $v=\\dfrac{15}{7}$ og $v=20$. Her må du selv forkaste $v=\\dfrac{15}{7}$, fordi farten tilbake da blir negativ, se eksempel 11.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet kontrollerer kandidatene fra eksempel 9. Det sjekker først om fellesnevneren er $0$, og regner ellers ut begge sider eksakt med brøker.</p>
+  <pre><code>from fractions import Fraction
+
+def venstre(x):
+    return Fraction(x, x - 1) - Fraction(2, x + 1)
+
+def hoyre(x):
+    return Fraction(4, x**2 - 1)
+
+for x in (2, -1):
+    if (x - 1) * (x + 1) == 0:
+        print(x, "forbudt")
+    else:
+        print(x, venstre(x) == hoyre(x))
+# 2 True
+# -1 forbudt</code></pre>
+  <p>Det neste programmet setter de to CAS-svarene fra eksempel 11 inn i tidene for hver vei. Summen blir $3{,}5$ timer begge gangene, men for $v=\\dfrac{15}{7}$ blir tiden tilbake negativ.</p>
+  <pre><code>from fractions import Fraction
+
+for v in (Fraction(20), Fraction(15, 7)):
+    til = 30 / v
+    fra = 30 / (v - 5)
+    print(v, til, fra, til + fra)
+# 20 3/2 2 7/2
+# 15/7 14 -21/2 7/2</code></pre>
+</section>
+
+<section class="brok-section" id="rl-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er definisjonsmengden til $\\dfrac{3}{x+5}=1$, og hva er løsningen?</span></summary>
+    <div class="brok-sjekk-svar">Alle reelle tall unntatt $-5$. Ganger du med $x+5$, får du $3=x+5$, altså $x=-2$, som er tillatt.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $\\dfrac{x+3}{x}=4$.</span></summary>
+    <div class="brok-sjekk-svar">Forbudt er $x=0$. Da gir $x+3=4x$ at $3x=3$ og $x=1$. Prøve: $\\dfrac{1+3}{1}=4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: Ola løser $\\dfrac{x+2}{x-1}=\\dfrac{3}{x-1}$. Han ganger med $x-1$, får $x+2=3$ og svarer $x=1$.</span></summary>
+    <div class="brok-sjekk-svar">Regningen er riktig, men $x=1$ gjør nevneren $x-1$ lik $0$. Kandidaten er en falsk løsning, og likningen har ingen løsning, $L=\\emptyset$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">$x$ og $y$ er omvendt proporsjonale, og $y=6$ når $x=4$. Hva er $y$ når $x=8$?</span></summary>
+    <div class="brok-sjekk-svar">Produktet er $x\\cdot y=4\\cdot 6=24$. Da er $8\\cdot y=24$, så $y=3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Velg modell: Er sammenhengen rett eller omvendt proporsjonal? a) Prisen og antall liter bensin. b) Farten og tiden på en fast strekning på $120$ km.</span></summary>
+    <div class="brok-sjekk-svar">a) Rett proporsjonal, fordi literprisen er konstant. b) Omvendt proporsjonal, fordi fart ganger tid er strekningen, $v\\cdot t=120$. Dobbel fart gir halv tid.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvorfor kan bare de forbudte verdiene bli falske løsninger når du ganger med fellesnevneren $N$?</span></summary>
+    <div class="brok-sjekk-svar">Den nye likningen kan skrives $N\\cdot(A-B)=0$. Er $N\\neq 0$ for en kandidat, kan vi dele på $N$ og får $A=B$, så kandidaten er en ekte løsning. Bare kandidater med $N=0$ kan være falske.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="rl-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.14">Oppgave 3.14</a></td><td>Forklare hva en rasjonal likning er, og hva $L=\\emptyset$ betyr</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.15">Oppgave 3.15</a></td><td>Løse rasjonale likninger og sjekke for falske løsninger, som i eksempel 4 og 9</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.16">Oppgave 3.16</a></td><td>Forklare hva en proporsjon er</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.17">Oppgave 3.17</a></td><td>Løse proporsjoner med kryssmultiplikasjon</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.60">Oppgave 3.60 (Ekvivalens)</a></td><td>Avgjøre om en overgang er en ekvivalens, som i eksempel 6</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.32">Ekstraøving 1 (3.32)</a></td><td>Løse og sjekke for falske løsninger</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.33">Ekstraøving 2 (3.33)</a></td><td>To brøker med fellesnevner $(x-1)(x+1)$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.34">Ekstraøving 3 (3.34)</a></td><td>Rett proporsjonalitet: fløte og antall personer</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.35">Ekstraøving 4 (3.35)</a></td><td>Bensinforbruk og distanse</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.50">Ekstraøving 5 (3.50)</a></td><td>Fem rasjonale likninger</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.51">Ekstraøving 6 (3.51)</a></td><td>Falske løsninger og tom løsningsmengde</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.52">Ekstraøving 7 (3.52)</a></td><td>Gange med fellesnevneren, også når det blir andregrad</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.53">Ekstraøving 8 (3.53)</a></td><td>Rett og omvendt proporsjonalitet og målestokk</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.54">Ekstraøving 9 (3.54)</a></td><td>Formlike trekanter og proporsjoner</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3OP#oppgave-3.OP7">Øveprøve, oppgave 7</a></td><td>Rasjonale likninger på prøvenivå</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3OP#oppgave-3.OP9">Øveprøve, oppgave 9</a></td><td>Proporsjoner i en oppskrift</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Begynn med oppgave 3.15 og ekstraøving 6 hvis du vil øve på falske løsninger. Proporsjonsoppgavene 3.34, 3.53 og 3.54 passer godt etter eksempel 2, 3 og 7.</p>
+</section>
+
+<section class="brok-section" id="rl-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Rasjonal likning</td><td>$\\dfrac{10}{x+2}=2$</td><td>Skriv $x\\neq -2$ før du regner</td></tr>
+        <tr><td>Falsk løsning</td><td>$\\dfrac{x^2}{x-3}=\\dfrac{9}{x-3}$</td><td>$x=3$ kastes, $x=-3$ er svaret</td></tr>
+        <tr><td>Ingen løsning</td><td>$\\dfrac{x}{x-2}-\\dfrac{8}{x^2-4}=1$</td><td>$L=\\emptyset$</td></tr>
+        <tr><td>Kryssmultiplikasjon</td><td>$\\dfrac{a}{b}=\\dfrac{c}{d}\\Leftrightarrow ad=bc$</td><td>Bare én brøk på hver side, og $b\\neq 0$, $d\\neq 0$</td></tr>
+        <tr><td>Rett proporsjonalitet</td><td>$y=kx$</td><td>Dobbelt så mye av den ene gir dobbelt så mye av den andre</td></tr>
+        <tr><td>Omvendt proporsjonalitet</td><td>$x\\cdot y=k$</td><td>Dobbelt så mye av den ene gir halvparten av den andre</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Å gange med fellesnevneren er en ekvivalens bare innenfor definisjonsmengden. Utenfor kan nullpunktene til nevneren bli falske løsninger.</li>
+    <li>Del aldri på et uttrykk som kan være $0$. Faktoriser i stedet.</li>
+    <li>I en praktisk oppgave må svaret også passe med situasjonen.</li>
+  </ul>
+  <p>I mange av eksemplene måtte vi faktorisere nevnere som $x^2-4$ og løse andregradslikninger. I <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a> lærer du en metode som faktoriserer alle andregradsuttrykk med nullpunkter. Den gjør det lettere å finne både fellesnevnere og forbudte verdier.</p>
+</section>
+`;export{e as default};
