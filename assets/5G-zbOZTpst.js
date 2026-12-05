@@ -1,0 +1,452 @@
+var e=`<p class="brok-lead">I 5F kunne du isolere $x$ i hver ulikhet. Med $x^2$ i ulikheten går ikke det lenger. I stedet faktoriserer du uttrykket med nullpunktene fra 3C og 3D, og finner fortegnet til hver faktor på en <strong>fortegnslinje</strong>. Metoden virker for alle polynomer du kan faktorisere, og den er grunnlaget for de rasjonale ulikhetene i 5H.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#fsl-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#fsl-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#fsl-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#fsl-setninger" class="brok-nav-card"><span>4</span>Regler for fortegn</a>
+  <a href="#fsl-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#fsl-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#fsl-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#fsl-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fsl-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#fsl-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#fsl-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="fsl-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å lage en fortegnslinje for et faktorisert uttrykk og lese av løsningen</li>
+    <li>å løse andregradsulikheter, også med negativ $a$ og irrasjonale nullpunkter</li>
+    <li>å forklare hvorfor fortegnet bare kan skifte i nullpunktene, og hvorfor et dobbelt nullpunkt ikke gir fortegnsskifte</li>
+    <li>å bruke diskriminanten når uttrykket ikke har nullpunkter</li>
+    <li>å løse ulikheter med tredjegradsuttrykk og ulikheter der du ikke får dele på en faktor</li>
+    <li>å tolke andregradsulikheter i praktiske situasjoner</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fsl-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Førstegradsulikheter og at tegnet snus ved negativt tall. Se <a href="/oppgaver/kap5/5F">5F Førstegradsulikheter</a>.</li>
+    <li>Andregradslikninger og abc-formelen. Se <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a> og <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Nullpunktfaktorisering $ax^2+bx+c=a(x-x_1)(x-x_2)$. Se <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
+    <li>Grafen til andregrads- og polynomfunksjoner. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fsl-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>Vi løser $x^2-2x-3\\le 0$ og bruker den som gjennomgående eksempel.</p>
+  <h5>Steg 1: få $0$ på den ene siden</h5>
+  <p>Fortegnslinja forteller når et uttrykk er positivt, null eller negativt. Derfor må den ene siden av ulikheten være $0$. Her er det allerede slik. Står det for eksempel $x^2\\le 2x+3$, trekker du fra $2x+3$ på begge sider først. Det er lov etter regel 1 i 5F.</p>
+  <h5>Steg 2: faktoriser</h5>
+  <p>Nullpunktene til $x^2-2x-3$ er $x=-1$ og $x=3$, fordi $(-1)\\cdot 3=-3$ og $-1+3=2$. Nullpunktfaktorisering gir</p>
+  <div class="brok-math">$x^2-2x-3=(x+1)(x-3)$</div>
+  <h5>Steg 3: fortegnet til hver faktor</h5>
+  <p>En faktor $x-r$ er negativ når $x\\lt r$, null når $x=r$ og positiv når $x\\gt r$. Faktoren $x+1$ skifter derfor fortegn i $-1$, og $x-3$ skifter i $3$. Vi tegner én linje for hver faktor. På Matteguiden betyr heltrukken strek positiv og stiplet strek negativ. I tabellene skriver vi $+$ og $-$.</p>
+  <h5>Steg 4: fortegnet til produktet</h5>
+  <p>Den nederste linja er produktet. Et produkt er positivt når et partall av faktorene er negative, og negativt når et oddetall av dem er negative. Står det en konstant foran, for eksempel $-2$, er den en negativ faktor overalt.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>$x$</th><th>$x\\lt -1$</th><th>$-1$</th><th>$-1\\lt x\\lt 3$</th><th>$3$</th><th>$x\\gt 3$</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$x+1$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+        <tr><td>$x-3$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+        <tr><td>$(x+1)(x-3)$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figure class="fm-figur" id="fig-5G-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 446" role="img" aria-labelledby="t-5G-1-parabel-fortegnslinje d-5G-1-parabel-fortegnslinje" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-5G-1-parabel-fortegnslinje">Parabel og fortegnslinje for x² − 2x − 3</title>
+<desc id="d-5G-1-parabel-fortegnslinje">Over: grafen til x² − 2x − 3 med nullpunktene −1 og 3. Parabelen ligger under x-aksen mellom nullpunktene. Under grafen ligger tre fortegnslinjer med samme x-akse: for x + 1, for x − 3 og for produktet. Heltrukken linje betyr positiv og stiplet linje betyr negativ. Produktet er negativt mellom −1 og 3. Løsningen av x² − 2x − 3 ≤ 0 er x ∈ [−1, 3], markert med fylte punkter i −1 og 3.</desc>
+<line x1="88.6" y1="128" x2="425.6" y2="128" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M433.6 128 L423.6 132.5 L423.6 123.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="222" y1="258" x2="222" y2="13.5" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M222 5.5 L226.5 15.5 L217.5 15.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="130" y1="125" x2="130" y2="131" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="176" y1="125" x2="176" y2="131" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="222" y1="125" x2="222" y2="131" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="268" y1="125" x2="268" y2="131" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="314" y1="125" x2="314" y2="131" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="360" y1="125" x2="360" y2="131" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="406" y1="125" x2="406" y2="131" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="219" y1="228" x2="225" y2="228" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="211" y="233.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">−4</text>
+<line x1="219" y1="28" x2="225" y2="28" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="211" y="33.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">4</text>
+<text x="431.6" y="115" font-size="19" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="232" y="14.5" font-size="19" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<path d="M134.3 16.79 L135 19.02 L135.71 21.24 L136.42 23.45 L137.13 25.65 L137.84 27.83 L138.55 30.01 L139.26 32.17 L139.96 34.32 L140.67 36.45 L141.38 38.58 L142.09 40.69 L142.8 42.8 L143.51 44.88 L144.21 46.96 L144.92 49.03 L145.63 51.08 L146.34 53.13 L147.05 55.16 L147.76 57.18 L148.46 59.18 L149.17 61.18 L149.88 63.16 L150.59 65.13 L151.3 67.09 L152.01 69.04 L152.71 70.97 L153.42 72.9 L154.13 74.81 L154.84 76.71 L155.55 78.6 L156.26 80.47 L156.97 82.34 L157.67 84.19 L158.38 86.03 L159.09 87.86 L159.8 89.68 L160.51 91.48 L161.22 93.28 L161.92 95.06 L162.63 96.83 L163.34 98.59 L164.05 100.33 L164.76 102.07 L165.47 103.79 L166.17 105.5 L166.88 107.2 L167.59 108.88 L168.3 110.56 L169.01 112.22 L169.72 113.87 L170.42 115.51 L171.13 117.14 L171.84 118.76 L172.55 120.36 L173.26 121.95 L173.97 123.53 L174.68 125.1 L175.38 126.66 L176.09 128.2 L176.8 129.73 L177.51 131.25 L178.22 132.76 L178.93 134.26 L179.63 135.74 L180.34 137.22 L181.05 138.68 L181.76 140.13 L182.47 141.57 L183.18 142.99 L183.88 144.41 L184.59 145.81 L185.3 147.2 L186.01 148.58 L186.72 149.94 L187.43 151.3 L188.13 152.64 L188.84 153.97 L189.55 155.29 L190.26 156.6 L190.97 157.89 L191.68 159.18 L192.39 160.45 L193.09 161.71 L193.8 162.96 L194.51 164.19 L195.22 165.42 L195.93 166.63 L196.64 167.83 L197.34 169.02 L198.05 170.19 L198.76 171.36 L199.47 172.51 L200.18 173.65 L200.89 174.78 L201.59 175.9 L202.3 177.01 L203.01 178.1 L203.72 179.18 L204.43 180.25 L205.14 181.31 L205.84 182.36 L206.55 183.39 L207.26 184.41 L207.97 185.42 L208.68 186.42 L209.39 187.41 L210.1 188.39 L210.8 189.35 L211.51 190.3 L212.22 191.24 L212.93 192.17 L213.64 193.08 L214.35 193.99 L215.05 194.88 L215.76 195.76 L216.47 196.63 L217.18 197.49 L217.89 198.33 L218.6 199.16 L219.3 199.98 L220.01 200.79 L220.72 201.59 L221.43 202.38 L222.14 203.15 L222.85 203.91 L223.55 204.66 L224.26 205.4 L224.97 206.13 L225.68 206.84 L226.39 207.54 L227.1 208.23 L227.81 208.91 L228.51 209.58 L229.22 210.23 L229.93 210.88 L230.64 211.51 L231.35 212.13 L232.06 212.74 L232.76 213.33 L233.47 213.91 L234.18 214.49 L234.89 215.05 L235.6 215.6 L236.31 216.13 L237.01 216.66 L237.72 217.17 L238.43 217.67 L239.14 218.16 L239.85 218.64 L240.56 219.1 L241.26 219.56 L241.97 220 L242.68 220.43 L243.39 220.84 L244.1 221.25 L244.81 221.64 L245.52 222.03 L246.22 222.4 L246.93 222.76 L247.64 223.1 L248.35 223.44 L249.06 223.76 L249.77 224.07 L250.47 224.37 L251.18 224.66 L251.89 224.93 L252.6 225.2 L253.31 225.45 L254.02 225.69 L254.72 225.92 L255.43 226.13 L256.14 226.34 L256.85 226.53 L257.56 226.71 L258.27 226.88 L258.97 227.04 L259.68 227.18 L260.39 227.32 L261.1 227.44 L261.81 227.55 L262.52 227.64 L263.23 227.73 L263.93 227.8 L264.64 227.87 L265.35 227.92 L266.06 227.96 L266.77 227.98 L267.48 228 L268.18 228 L268.89 227.99 L269.6 227.97 L270.31 227.94 L271.02 227.89 L271.73 227.84 L272.43 227.77 L273.14 227.69 L273.85 227.6 L274.56 227.49 L275.27 227.38 L275.98 227.25 L276.68 227.11 L277.39 226.96 L278.1 226.79 L278.81 226.62 L279.52 226.43 L280.23 226.23 L280.94 226.02 L281.64 225.8 L282.35 225.57 L283.06 225.32 L283.77 225.06 L284.48 224.79 L285.19 224.51 L285.89 224.22 L286.6 223.91 L287.31 223.59 L288.02 223.27 L288.73 222.92 L289.44 222.57 L290.14 222.21 L290.85 221.83 L291.56 221.44 L292.27 221.04 L292.98 220.63 L293.69 220.2 L294.39 219.77 L295.1 219.32 L295.81 218.86 L296.52 218.39 L297.23 217.91 L297.94 217.41 L298.65 216.9 L299.35 216.39 L300.06 215.85 L300.77 215.31 L301.48 214.76 L302.19 214.19 L302.9 213.61 L303.6 213.02 L304.31 212.42 L305.02 211.81 L305.73 211.18 L306.44 210.54 L307.15 209.89 L307.85 209.23 L308.56 208.56 L309.27 207.88 L309.98 207.18 L310.69 206.47 L311.4 205.75 L312.1 205.02 L312.81 204.27 L313.52 203.52 L314.23 202.75 L314.94 201.97 L315.65 201.18 L316.36 200.37 L317.06 199.56 L317.77 198.73 L318.48 197.89 L319.19 197.04 L319.9 196.18 L320.61 195.3 L321.31 194.42 L322.02 193.52 L322.73 192.61 L323.44 191.69 L324.15 190.75 L324.86 189.81 L325.56 188.85 L326.27 187.88 L326.98 186.9 L327.69 185.91 L328.4 184.9 L329.11 183.88 L329.81 182.86 L330.52 181.81 L331.23 180.76 L331.94 179.7 L332.65 178.62 L333.36 177.53 L334.07 176.43 L334.77 175.32 L335.48 174.2 L336.19 173.06 L336.9 171.91 L337.61 170.76 L338.32 169.58 L339.02 168.4 L339.73 167.21 L340.44 166 L341.15 164.78 L341.86 163.55 L342.57 162.31 L343.27 161.05 L343.98 159.79 L344.69 158.51 L345.4 157.22 L346.11 155.92 L346.82 154.61 L347.52 153.28 L348.23 151.94 L348.94 150.6 L349.65 149.23 L350.36 147.86 L351.07 146.48 L351.78 145.08 L352.48 143.67 L353.19 142.25 L353.9 140.82 L354.61 139.38 L355.32 137.92 L356.03 136.45 L356.73 134.97 L357.44 133.48 L358.15 131.98 L358.86 130.46 L359.57 128.94 L360.28 127.4 L360.98 125.85 L361.69 124.29 L362.4 122.71 L363.11 121.13 L363.82 119.53 L364.53 117.92 L365.23 116.3 L365.94 114.66 L366.65 113.02 L367.36 111.36 L368.07 109.69 L368.78 108.01 L369.49 106.32 L370.19 104.61 L370.9 102.9 L371.61 101.17 L372.32 99.43 L373.03 97.67 L373.74 95.91 L374.44 94.14 L375.15 92.35 L375.86 90.55 L376.57 88.74 L377.28 86.91 L377.99 85.08 L378.69 83.23 L379.4 81.37 L380.11 79.5 L380.82 77.62 L381.53 75.72 L382.24 73.82 L382.94 71.9 L383.65 69.97 L384.36 68.03 L385.07 66.07 L385.78 64.11 L386.49 62.13 L387.2 60.14 L387.9 58.14 L388.61 56.13 L389.32 54.1 L390.03 52.07 L390.74 50.02 L391.45 47.96 L392.15 45.88 L392.86 43.8 L393.57 41.7 L394.28 39.6 L394.99 37.48 L395.7 35.35 L396.4 33.2 L397.11 31.05 L397.82 28.88 L398.53 26.7 L399.24 24.51 L399.95 22.31 L400.65 20.09 L401.36 17.87 L402.07 15.63" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="176" y1="128" x2="360" y2="128" stroke="#CC79A7" stroke-width="6" stroke-linecap="butt"/>
+<circle cx="176" cy="128" r="4.5" fill="#CC79A7"/>
+<circle cx="360" cy="128" r="4.5" fill="#CC79A7"/>
+<text x="168" y="149" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">−1</text>
+<text x="368" y="149" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">3</text>
+<text x="8" y="302" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 1</text>
+<line x1="97.8" y1="296" x2="176" y2="296" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="butt"/>
+<text x="136.9" y="284" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">−</text>
+<line x1="176" y1="296" x2="429" y2="296" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-linecap="butt"/>
+<text x="302.5" y="284" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">+</text>
+<circle cx="176" cy="296" r="6" fill="var(--fig-ink,#222)"/>
+<text x="8" y="344" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> − 3</text>
+<line x1="97.8" y1="338" x2="360" y2="338" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="butt"/>
+<text x="228.9" y="326" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">−</text>
+<line x1="360" y1="338" x2="429" y2="338" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-linecap="butt"/>
+<text x="394.5" y="326" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">+</text>
+<circle cx="360" cy="338" r="6" fill="var(--fig-ink,#222)"/>
+<text x="8" y="390" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Produkt</text>
+<line x1="97.8" y1="384" x2="176" y2="384" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-linecap="butt"/>
+<text x="136.9" y="372" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">+</text>
+<line x1="176" y1="384" x2="360" y2="384" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="butt"/>
+<text x="268" y="372" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">−</text>
+<line x1="360" y1="384" x2="429" y2="384" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-linecap="butt"/>
+<text x="394.5" y="372" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">+</text>
+<circle cx="176" cy="384" r="6" fill="var(--fig-ink,#222)"/>
+<circle cx="360" cy="384" r="6" fill="var(--fig-ink,#222)"/>
+<line x1="176" y1="158" x2="176" y2="376" stroke="var(--fig-guide2,#9AA0A8)" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="360" y1="158" x2="360" y2="376" stroke="var(--fig-guide2,#9AA0A8)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="8" y="426" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">Løsning: <tspan font-style="italic">x</tspan> ∈</text>
+<path d="M116.49 413.4 L111.49 413.4 L111.49 429.96 L116.49 429.96" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="120.49" y="426" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">−1</text>
+<text x="139.64" y="426" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">, </text>
+<text x="148.64" y="426" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">3</text>
+<path d="M161.64 413.4 L166.64 413.4 L166.64 429.96 L161.64 429.96" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linejoin="miter"/>
+</svg>
+    <figcaption>Grafen til $x^2-2x-3$ og fortegnslinja for $(x+1)(x-3)$. Produktet er negativt mellom $-1$ og $3$, der parabelen ligger under $x$-aksen.</figcaption>
+  </figure>
+  <h5>Steg 5: les av og kontroller</h5>
+  <p>Vi skal ha $\\le 0$, altså der produktet er negativt eller null. Det er fra og med $-1$ til og med $3$, så $x\\in[-1, 3]$. Med $\\lt$ i stedet for $\\le$ ville endepunktene ikke vært med. Kontroller med et testtall: $x=0$ gir $-3\\le 0$, som er sant.</p>
+  <h5>Snarvei for andregradsuttrykk</h5>
+  <p>Figuren viser det samme som tabellen. En parabel med $a\\gt 0$ ligger under $x$-aksen mellom nullpunktene og over utenfor. Med $a\\lt 0$ er det omvendt. Har uttrykket ingen nullpunkter, ligger hele parabelen på den ene siden av $x$-aksen, og fortegnet er det samme som fortegnet til $a$ for alle $x$. En rask skisse av parabelen er derfor en god kontroll av fortegnslinja.</p>
+</section>
+
+<section class="brok-section" id="fsl-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler for fortegn</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Fortegnsregelen for et produkt</strong>
+    <p>Et produkt av tall som ikke er $0$, er positivt hvis antallet negative faktorer er et partall, og negativt hvis det er et oddetall. Et produkt er $0$ hvis og bare hvis minst én faktor er $0$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Fortegnet til $ax^2+bx+c$</strong>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>Diskriminanten</th><th>Fortegn</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$D\\gt 0$, nullpunkter $x_1\\lt x_2$</td><td>Motsatt fortegn av $a$ mellom $x_1$ og $x_2$. Samme fortegn som $a$ utenfor.</td></tr>
+          <tr><td>$D=0$, dobbelt nullpunkt $x_1$</td><td>Samme fortegn som $a$ overalt unntatt i $x_1$, der uttrykket er $0$.</td></tr>
+          <tr><td>$D\\lt 0$</td><td>Samme fortegn som $a$ for alle $x$.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Faktorer med eksponent</strong>
+    <p>En faktor $(x-r)^n$ skifter fortegn i $r$ når $n$ er et oddetall, og beholder fortegnet når $n$ er et partall.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fsl-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>En lineær faktor skifter fortegn bare i nullpunktet sitt</h5>
+  <p>Med reglene fra 5F får vi $x-r\\gt 0 \\Leftrightarrow x\\gt r$ og $x-r\\lt 0 \\Leftrightarrow x\\lt r$. Faktoren er derfor negativ på hele intervallet $\\langle -\\infty, r\\rangle$, null i $r$ og positiv på hele $\\langle r, \\infty\\rangle$. For en faktor $px+q$ med $p\\ne 0$ er nullpunktet $r=-\\dfrac qp$, og $px+q=p(x-r)$. Fortegnet skifter fortsatt bare i $r$, men er snudd hvis $p\\lt 0$.</p>
+  <h5>Fortegnet til et produkt</h5>
+  <p>Vi ganger sammen faktorene én etter én. Ganger vi med en positiv faktor, beholder produktet fortegnet sitt. Ganger vi med en negativ faktor, snur fortegnet, akkurat som ulikhetstegnet snur i 5F. Starter vi med $1$, som er positivt, har fortegnet snudd én gang for hver negativ faktor. Et partall vendinger gir pluss, og et oddetall gir minus.</p>
+  <h5>Hvorfor ett testtall i hvert intervall er nok</h5>
+  <p>La $P(x)=a(x-r_1)(x-r_2)\\cdots(x-r_n)$ med $r_1\\lt r_2\\lt\\cdots\\lt r_n$. Nullpunktene deler tallinja i intervaller. Inne i et slikt intervall er ingen av faktorene $0$, og hver faktor har fast fortegn. Da har også antallet negative faktorer en fast verdi, og produktet har samme fortegn i hele intervallet. Derfor holder det å finne fortegnet i ett punkt per intervall.</p>
+  <p>Du kan også se det fra grafen. Grafen til et polynom er sammenhengende, uten hopp. Skal den gå fra positive til negative verdier, må den krysse $x$-aksen, og det skjer bare i et nullpunkt. Dette kalles <strong>skjæringssetningen</strong>. Mellom to nabonullpunkter kan grafen derfor ikke skifte side av $x$-aksen.</p>
+  <h5>Hva skjer i et dobbelt nullpunkt?</h5>
+  <p>Faktoren $(x-r)^2$ er $(x-r)(x-r)$, altså to like faktorer. Når $x$ passerer $r$, skifter begge fortegn samtidig. Antallet negative faktorer endres med $2$, og det er et partall, så produktet beholder fortegnet. Det ser du også direkte: et kvadrat er aldri negativt, så $(x-r)^2\\gt 0$ for alle $x\\ne r$. Grafen berører $x$-aksen i $r$ uten å krysse den. Samme argument viser at $(x-r)^n$ skifter fortegn bare når $n$ er et oddetall.</p>
+  <h5>Hvorfor fortegnet er fortegnet til $a$ når $D\\lt 0$</h5>
+  <p>Fullfører vi kvadratet, får vi</p>
+  <div class="brok-math">$ax^2+bx+c=a\\left[\\left(x+\\dfrac{b}{2a}\\right)^2+\\dfrac{4ac-b^2}{4a^2}\\right]=a\\left[\\left(x+\\dfrac{b}{2a}\\right)^2-\\dfrac{D}{4a^2}\\right]$</div>
+  <p>Når $D\\lt 0$, er $-\\dfrac{D}{4a^2}\\gt 0$. Hakeparentesen er da en sum av et kvadrat og et positivt tall, og den er positiv for alle $x$. Uttrykket har derfor samme fortegn som $a$ overalt. Når $D=0$, står det $a\\left(x+\\dfrac{b}{2a}\\right)^2$, som har fortegnet til $a$ overalt unntatt i det doble nullpunktet.</p>
+  <h5>Hvorfor du ikke får dele på en faktor med $x$</h5>
+  <p>Fortegnet til en faktor som $x$ eller $x-1$ avhenger av $x$. Deler du på den, vet du ikke om tegnet skal snus. I tillegg kan faktoren være $0$, og da mister du en løsning. Trekk heller alt over på én side og faktoriser, slik eksempel 2 og 8 viser.</p>
+</section>
+
+<section class="brok-section" id="fsl-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $x^2+x-12\\ge 0$.</p>
+    <p><em>Tenk slik:</em> Høyresiden er $0$. Faktoriser, og bruk at $a=1\\gt 0$: uttrykket er positivt utenfor nullpunktene.</p>
+    <div class="brok-math">$x^2+x-12=(x+4)(x-3)$</div>
+    <p>To tall med produkt $-12$ og sum $1$ er $4$ og $-3$. Nullpunktene er derfor $-4$ og $3$. Uttrykket er positivt når $x\\lt -4$ og når $x\\gt 3$, og null i $-4$ og $3$. Test: $x=0$ gir $-12$, som er negativt, så midten er ikke med.</p>
+    <p><strong>Svar:</strong> $x\\in\\langle -\\infty, -4]\\cup[3, \\infty\\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $2x^2\\gt 8x$.</p>
+    <p><em>Tenk slik:</em> Ikke del på $x$. Trekk fra $8x$ og sett felles faktor utenfor.</p>
+    <div class="brok-math">$2x^2-8x\\gt 0 \\quad\\Leftrightarrow\\quad 2x(x-4)\\gt 0$</div>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\\lt 0$</th><th>$0$</th><th>$0\\lt x\\lt 4$</th><th>$4$</th><th>$x\\gt 4$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$2x$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-4$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+          <tr><td>$2x(x-4)$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Svar:</strong> $x\\in\\langle -\\infty, 0\\rangle\\cup\\langle 4, \\infty\\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $-x^2+x+6\\gt 0$.</p>
+    <p><em>Tenk slik:</em> Her er $a=-1$. Ta med minustegnet som en egen faktor, eller gang med $-1$ og snu tegnet.</p>
+    <div class="brok-math">$-x^2+x+6=-(x^2-x-6)=-(x-3)(x+2)$</div>
+    <p>Faktoren $-1$ er negativ overalt. Produktet $(x-3)(x+2)$ er negativt mellom $-2$ og $3$. Med den ekstra minusfaktoren blir hele uttrykket positivt mellom $-2$ og $3$. Det stemmer med at parabelen vender ned. Test: $x=0$ gir $6\\gt 0$.</p>
+    <p><strong>Svar:</strong> $x\\in\\langle -2, 3\\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2-2x-1\\lt 0$ eksakt.</p>
+    <p><em>Tenk slik:</em> Nullpunktene er ikke hele tall. Finn dem med abc-formelen, og bruk at $a\\gt 0$.</p>
+    <div class="brok-math">$x=\\dfrac{2\\pm\\sqrt{(-2)^2-4\\cdot 1\\cdot(-1)}}{2}=\\dfrac{2\\pm\\sqrt8}{2}=\\dfrac{2\\pm 2\\sqrt2}{2}=1\\pm\\sqrt2$</div>
+    <p>Uttrykket er $(x-(1-\\sqrt2))(x-(1+\\sqrt2))$, og det er negativt mellom nullpunktene. Omtrent er intervallet $\\langle -0{,}41;\\ 2{,}41\\rangle$.</p>
+    <p><strong>Svar:</strong> $x\\in\\langle 1-\\sqrt2, 1+\\sqrt2\\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2-4x+5\\gt 0$ og $x^2-4x+5\\le 0$.</p>
+    <p><em>Tenk slik:</em> Finn diskriminanten først. Er den negativ, har uttrykket ingen nullpunkter og samme fortegn som $a$ overalt.</p>
+    <div class="brok-math">$D=(-4)^2-4\\cdot 1\\cdot 5=16-20=-4\\lt 0$</div>
+    <p>Siden $a=1\\gt 0$, er uttrykket positivt for alle $x$. Det ser du også ved å fullføre kvadratet: $x^2-4x+5=(x-2)^2+1\\ge 1$.</p>
+    <p><strong>Svar:</strong> $x^2-4x+5\\gt 0$ for alle $x\\in\\mathbb R$. Ulikheten $x^2-4x+5\\le 0$ har ingen løsning.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $(x+1)(x-2)^2\\gt 0$ og $(x+1)(x-2)^2\\ge 0$.</p>
+    <p><em>Tenk slik:</em> Faktoren $(x-2)^2$ er positiv på begge sider av $2$ og null i $2$. Fortegnet skifter bare i $-1$.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\\lt -1$</th><th>$-1$</th><th>$-1\\lt x\\lt 2$</th><th>$2$</th><th>$x\\gt 2$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$x+1$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$(x-2)^2$</td><td>$+$</td><td>$+$</td><td>$+$</td><td>$0$</td><td>$+$</td></tr>
+          <tr><td>Produktet</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$0$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Med $\\gt$ må vi ta bort $x=2$, der produktet er $0$. Med $\\ge$ er både $-1$ og $2$ med.</p>
+    <p><strong>Svar:</strong> $\\gt 0$: $x\\in\\langle -1, 2\\rangle\\cup\\langle 2, \\infty\\rangle$. $\\ge 0$: $x\\in[-1, \\infty\\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En stein kastes opp, og høyden etter $t$ sekunder er $h(t)=-5t^2+15t$ meter. Når er steinen høyere enn $10$ m?</p>
+    <p><em>Tenk slik:</em> Skriv ulikheten $h(t)\\gt 10$, få $0$ på høyre side og del på $-5$. Da snus tegnet.</p>
+    <div class="brok-math">$-5t^2+15t-10\\gt 0 \\quad\\Leftrightarrow\\quad t^2-3t+2\\lt 0 \\quad\\Leftrightarrow\\quad (t-1)(t-2)\\lt 0$</div>
+    <p>Produktet er negativt mellom nullpunktene, det vil si når $1\\lt t\\lt 2$. Kontroll: $h(1)=-5+15=10$ og $h(2)=-20+30=10$.</p>
+    <p><strong>Svar:</strong> Steinen er høyere enn $10$ m mellom $t=1$ s og $t=2$ s.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $(x-1)(x+3)\\lt 2(x-1)$.</p>
+    <p><em>Tenk slik:</em> Det er fristende å dele på $x-1$, men $x-1$ kan være negativ eller $0$. Flytt alt til venstre, og sett $x-1$ utenfor som felles faktor.</p>
+    <div class="brok-math">$(x-1)(x+3)-2(x-1)\\lt 0 \\quad\\Leftrightarrow\\quad (x-1)\\big((x+3)-2\\big)\\lt 0 \\quad\\Leftrightarrow\\quad (x-1)(x+1)\\lt 0$</div>
+    <p>Produktet er negativt mellom nullpunktene $-1$ og $1$. Hadde du delt på $x-1$, ville du fått $x+3\\lt 2$, altså $x\\lt -1$. Det svaret er feil. For eksempel er $x=-2$ ingen løsning, fordi $(-3)\\cdot 1=-3$ ikke er mindre enn $2\\cdot(-3)=-6$.</p>
+    <p><strong>Svar:</strong> $x\\in\\langle -1, 1\\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $x^3-4x\\ge 0$.</p>
+    <p><em>Tenk slik:</em> Sett $x$ utenfor, og bruk tredje kvadratsetning. Da har du tre lineære faktorer og fire intervaller.</p>
+    <div class="brok-math">$x^3-4x=x(x^2-4)=x(x+2)(x-2)$</div>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\\lt -2$</th><th>$-2\\lt x\\lt 0$</th><th>$0\\lt x\\lt 2$</th><th>$x\\gt 2$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$x+2$</td><td>$-$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x$</td><td>$-$</td><td>$-$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-2$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$+$</td></tr>
+          <tr><td>Produktet</td><td>$-$</td><td>$+$</td><td>$-$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Fortegnene veksler, fordi hvert nullpunkt er enkelt. Nullpunktene $-2$, $0$ og $2$ er med, fordi det står $\\ge$. Test: $x=-1$ gir $-1+4=3\\ge 0$.</p>
+    <p><strong>Svar:</strong> $x\\in[-2, 0]\\cup[2, \\infty\\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En bedrift har overskuddet $P(x)=-0{,}5x^2+40x-600$ tusen kroner når den produserer $x$ enheter i uka. For hvilke $x$ er overskuddet større enn $150$ tusen kroner?</p>
+    <p><em>Tenk slik:</em> Få $0$ på høyre side, og gang med $-2$ for å få hele tall og positiv $a$. Husk å snu tegnet.</p>
+    <div class="brok-math">$-0{,}5x^2+40x-600\\gt 150 \\quad\\Leftrightarrow\\quad -0{,}5x^2+40x-750\\gt 0 \\quad\\Leftrightarrow\\quad x^2-80x+1500\\lt 0$</div>
+    <div class="brok-math">$x=\\dfrac{80\\pm\\sqrt{6400-6000}}{2}=\\dfrac{80\\pm 20}{2} \\quad\\Rightarrow\\quad x=30 \\ \\text{eller}\\ x=50$</div>
+    <p>Altså er $x^2-80x+1500=(x-30)(x-50)$, og det er negativt mellom $30$ og $50$. Kontroll: $P(30)=-450+1200-600=150$ og $P(40)=-800+1600-600=200\\gt 150$.</p>
+    <p><strong>Svar:</strong> Overskuddet er større enn $150$ tusen kroner når bedriften produserer mellom $30$ og $50$ enheter, det vil si $x\\in\\langle 30, 50\\rangle$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fsl-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å dele på $x$.</strong></p>
+    <p>Fra $2x^2\\gt 8x$ deler mange på $2x$ og får $x\\gt 4$. Da mister du alle negative løsninger. Test $x=-1$: $2\\gt -8$ er sant, men $-1$ er ikke med i $x\\gt 4$. Riktig svar står i eksempel 2.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å glemme fortegnet til $a$.</strong></p>
+    <p>I eksempel 3 faktoriserer noen $-x^2+x+6$ til $(x-3)(x+2)$ og svarer $x\\lt -2$ eller $x\\gt 3$. Minustegnet foran forsvant underveis. Test $x=0$: $6\\gt 0$ er sant, så midten må være med.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å skrive to intervaller som én ulikhet.</strong></p>
+    <p>Svaret i eksempel 1 er «$x\\le -4$ eller $x\\ge 3$». Skrivemåten $3\\le x\\le -4$ er feil, for ingen tall er både større enn $3$ og mindre enn $-4$. Bruk unionstegnet: $\\langle -\\infty, -4]\\cup[3, \\infty\\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å svare «ingen løsning» bare fordi $D\\lt 0$.</strong></p>
+    <p>$D\\lt 0$ betyr at uttrykket ikke har nullpunkter, ikke at ulikheten mangler løsninger. I eksempel 5 er $x^2-4x+5\\gt 0$ oppfylt for alle $x$. Se på fortegnet til $a$ før du svarer.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å la et dobbelt nullpunkt skifte fortegn.</strong></p>
+    <p>Hvis du tegner $(x-2)^2$ som negativ til venstre for $2$, får du feil svar i eksempel 6. Et kvadrat er aldri negativt. Faktoren skal ha heltrukken strek på begge sider av $2$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett inn ett testtall i hvert intervall i det opprinnelige uttrykket. Fortegnet skal stemme med fortegnslinja.
+  </div>
+</section>
+
+<section class="brok-section" id="fsl-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Vis faktoriseringen og fortegnslinja, med nullpunktene markert. Skriv svaret som intervall eller union av intervaller. En skisse av parabelen er en rask kontroll.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Finn nullpunktene med faktorisering eller abc-formelen, og lag fortegnslinje. Kalkulatoren gir kvadratroten og hjelper deg å teste ett tall i hvert intervall.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong></p>
+  <ul class="brok-list">
+    <li><code>Løs(x^2+x-12&gt;=0)</code> gir $\\{x\\le -4, x\\ge 3\\}$. Kommaet betyr «eller» her.</li>
+    <li><code>Faktoriser(x^3-4x)</code> gir faktorene $x$, $x+2$ og $x-2$.</li>
+    <li><code>Løs(-0.5x^2+40x-600&gt;150)</code> gir $\\{30\\lt x\\lt 50\\}$, som i eksempel 10.</li>
+    <li>I grafikkfeltet gir <code>f(x)=x^2-2x-3</code> og <code>Nullpunkt(f)</code> punktene $(-1, 0)$ og $(3, 0)$. Se hvor grafen ligger under $x$-aksen.</li>
+  </ul>
+  <p><strong>Del 2: Python.</strong> Med biblioteket SymPy kan Python faktorisere og løse ulikheten eksakt. Til slutt tester programmet fortegnet til $(x+1)(x-2)^2$ i ett punkt i hvert av intervallene $\\langle -\\infty, -1\\rangle$, $\\langle -1, 2\\rangle$ og $\\langle 2, \\infty\\rangle$.</p>
+  <pre><code>from sympy import symbols, factor, solve_univariate_inequality
+
+x = symbols('x', real=True)
+print(factor(x**2 + x - 12))       # (x - 3)*(x + 4)
+print(solve_univariate_inequality(x**2 + x - 12 &gt;= 0, x, relational=False))   # Union(Interval(-oo, -4), Interval(3, oo))
+print(solve_univariate_inequality(-x**2/2 + 40*x - 600 &gt; 150, x, relational=False))   # Interval.open(30, 50)
+
+def f(t):
+    return (t + 1)*(t - 2)**2
+
+print([f(t) &gt; 0 for t in [-2, 0, 3]])   # [False, True, True]</code></pre>
+  <p><code>Interval(3, oo)</code> betyr $[3, \\infty\\rangle$, og <code>Interval.open(30, 50)</code> betyr $\\langle 30, 50\\rangle$. SymPy skriver alltid endepunktene i $\\pm\\infty$ som åpne, selv om det ikke står <code>open</code>.</p>
+</section>
+
+<section class="brok-section" id="fsl-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvorfor holder det å teste ett tall i hvert intervall på fortegnslinja?</span></summary>
+    <div class="brok-sjekk-svar">Inne i et intervall er ingen av faktorene $0$, så ingen av dem skifter fortegn. Da har produktet samme fortegn i hele intervallet.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $x^2-9\\lt 0$.</span></summary>
+    <div class="brok-sjekk-svar">$(x+3)(x-3)\\lt 0$ mellom nullpunktene. Svaret er $\\langle -3, 3\\rangle$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: «$x^2\\gt 4x$. Jeg deler på $x$ og får $x\\gt 4$.»</span></summary>
+    <div class="brok-sjekk-svar">Du får ikke dele på $x$, for $x$ kan være negativ. $x^2-4x=x(x-4)\\gt 0$ gir $x\\in\\langle -\\infty, 0\\rangle\\cup\\langle 4, \\infty\\rangle$. For eksempel er $x=-1$ en løsning, fordi $1\\gt -4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvordan vil du starte på $-2x^2+4x+6\\ge 0$? Løs ulikheten.</span></summary>
+    <div class="brok-sjekk-svar">Del på $-2$ og snu tegnet: $x^2-2x-3\\le 0$. Det er forklaringseksemplet, og svaret er $[-1, 3]$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Løs $-x^2+2x-3\\lt 0$.</span></summary>
+    <div class="brok-sjekk-svar">$D=2^2-4\\cdot(-1)\\cdot(-3)=4-12=-8\\lt 0$, og $a=-1\\lt 0$. Uttrykket er negativt for alle $x$, så alle $x\\in\\mathbb R$ er løsninger.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Løs $(x-3)^2\\le 0$.</span></summary>
+    <div class="brok-sjekk-svar">Et kvadrat er aldri negativt. Det er bare $0$ når $x=3$. Løsningen er $x=3$.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="fsl-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap5/5G">5G Fortegnslinje og andregradsulikheter</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.45">Oppgave 5.45</a></td><td>Fra fortegnslinje til uttrykk</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.46">Oppgave 5.46</a></td><td>Tre andregradsulikheter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.47">Oppgave 5.47</a></td><td>Parabel og linje på figur</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.48">Oppgave 5.48</a></td><td>Ikke del bort en faktor</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.49">Oppgave 5.49</a></td><td>Fortegnslinje med negativ $a$</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.50">Oppgave 5.50</a></td><td>Fortegnslinje og graf</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.51">Oppgave 5.51</a></td><td>Tredjegradsuttrykk</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.52">Oppgave 5.52</a></td><td>Flytt alt til én side</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.9">Oppgave 5G.9</a></td><td>Uttrykk uten nullpunkter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.10">Oppgave 5G.10</a></td><td>Eksakte nullpunkter med abc-formelen</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.11">Oppgave 5G.11</a></td><td>Del 2: ball som kastes opp</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.12">Ekstraøving 1 (5G.12)</a></td><td>Del 1: Andregradsulikhet med fortegnslinje</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.13">Ekstraøving 2 (5G.13)</a></td><td>Del 2: Når gir bedriften overskudd?</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.14">Ekstraøving 3 (5G.14)</a></td><td>Del 1: Positiv for alle $x$: parameter og diskriminant</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5OP#oppgave-5.OP3">Øveprøve 5.OP3</a></td><td>Del 1: andregradsulikheter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5OP#oppgave-5.OP5">Øveprøve 5.OP5</a></td><td>Del 1: uttrykk fra fortegnslinje</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Neste tema er <a href="/oppgaver/kap5/5H">5H Rasjonale ulikheter</a>.</p>
+</section>
+
+<section class="brok-section" id="fsl-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Steg</th><th>Forklaringseksemplet</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Få $0$ på den ene siden</td><td>$x^2-2x-3\\le 0$</td></tr>
+        <tr><td>Faktoriser</td><td>$(x+1)(x-3)\\le 0$</td></tr>
+        <tr><td>Fortegnslinje</td><td>$+$, $0$, $-$, $0$, $+$</td></tr>
+        <tr><td>Les av</td><td>$x\\in[-1, 3]$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Et faktorisert uttrykk kan bare skifte fortegn i nullpunktene. Ett testtall per intervall er nok.</li>
+    <li>Et dobbelt nullpunkt gir ikke fortegnsskifte. Er $D\\lt 0$, har uttrykket fortegnet til $a$ overalt.</li>
+    <li>Del aldri på en faktor som inneholder $x$. Flytt alt over og faktoriser.</li>
+  </ul>
+  <p>I 5H kommer $x$ også i nevneren. Fortegnslinja virker fortsatt, men nevnerens nullpunkter er aldri med i løsningen.</p>
+</section>
+`;export{e as default};

@@ -1,0 +1,380 @@
+var e=`<p class="brok-lead">I 1D og 1E viste vi hvorfor potensreglene og reglene for standardform gjelder. Men hva vil det egentlig si å vise at noe gjelder? Her lærer du språket matematikere bruker for å resonnere: utsagn, implikasjon og ekvivalens. Du lærer også å føre et direkte bevis og å motbevise en påstand med ett moteksempel.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#lgb-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#lgb-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#lgb-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#lgb-setninger" class="brok-nav-card"><span>4</span>Begreper og regler</a>
+  <a href="#lgb-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#lgb-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#lgb-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#lgb-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#lgb-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#lgb-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#lgb-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="lgb-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å kjenne igjen et utsagn, og å lese og bruke $P\\Rightarrow Q$ og $P\\Leftrightarrow Q$</li>
+    <li>å avgjøre om to påstander er ekvivalente, eller om implikasjonen bare gjelder én vei</li>
+    <li>å oversette ord som partall, oddetall og «delelig med» til algebra</li>
+    <li>å føre et direkte bevis fra det du vet, fram til det du skal vise</li>
+    <li>å motbevise et «alle»-utsagn med ett moteksempel</li>
+    <li>å forklare hvorfor noen eksempler aldri er et bevis, og hvorfor kvadrering ikke er en ekvivalens</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="lgb-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Tallmengdene, hele tall og reelle tall. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Primtall, partall og oddetall. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Faktorer og felles faktor, for eksempel at $6=2\\cdot 3$. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
+    <li>Å gange ut parenteser og trekke sammen, som $(n+1)^2=n^2+2n+1$.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="lgb-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Utsagn</h5>
+  <p>Et <strong>utsagn</strong> er en påstand som enten er sann eller usann. «$7$ er et primtall» er et sant utsagn, og «$9$ er et primtall» er et usant utsagn. «Hvor mange primtall er det under $10$?» er ikke et utsagn, fordi det er et spørsmål. En oppfordring som «Regn ut $3^4$» er heller ikke et utsagn.</p>
+  <h5>Implikasjon</h5>
+  <p>$P\\Rightarrow Q$ leses «$P$ medfører $Q$», eller «hvis $P$, så $Q$». Pilen peker bare én vei. Den sier at når $P$ er sann, er $Q$ også sann. Er $P$ usann, sier implikasjonen ingenting om $Q$.</p>
+  <p>Fra $x=4$ følger $x^2=16$, så $x=4\\Rightarrow x^2=16$ er sann. Den motsatte implikasjonen er usann, fordi $x=-4$ også gir $x^2=16$. Vi kan også skrive $x^2=16\\Leftarrow x=4$. Pilen peker alltid fra det vi vet, mot det som følger.</p>
+  <h5>Ekvivalens</h5>
+  <p>$P\\Leftrightarrow Q$ leses «$P$ er ekvivalent med $Q$». Da er $P$ og $Q$ sanne samtidig eller usanne samtidig. Ekvivalens betyr at både $P\\Rightarrow Q$ og $Q\\Rightarrow P$ er sanne. Fra $x=4$ følger $4x=16$, og fra $4x=16$ følger $x=4$. Derfor er $x=4\\Leftrightarrow 4x=16$.</p>
+  <figure class="fm-figur" id="fig-1F-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 226" role="img" aria-labelledby="t-1F-1 d-1F-1" style="max-width:100%;height:auto">
+<title id="t-1F-1">Implikasjon går én vei, ekvivalens går begge veier</title>
+<desc id="d-1F-1">To like par av utsagn P og Q i hver sin boks. Til venstre peker én pil fra P til Q, og det betyr P medfører Q (P ⇒ Q). Eksempelet er x = 4 ⇒ x² = 16, som er sant. Den motsatte veien er usann. Til høyre peker piler begge veier mellom P og Q, og det betyr at P er ekvivalent med Q (P ⇔ Q). Eksempelet er x = 4 ⇔ 4x = 16, der begge veier er sanne.</desc>
+<g font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif" style="fill:var(--fig-ink,#222);stroke:var(--fig-ink,#222)" >
+<line x1="240" y1="18" x2="240" y2="208" stroke-width="1" stroke="var(--fig-grid,#E5E8EC)"/>
+<text stroke="none" x="120" y="32" font-size="20" text-anchor="middle"><tspan>Implikasjon</tspan></text>
+<rect x="29" y="52" width="58" height="58" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="10"/>
+<rect x="153" y="52" width="58" height="58" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="10"/>
+<text stroke="none" x="58" y="91" font-size="28" text-anchor="middle"><tspan font-style="italic">P</tspan></text>
+<text stroke="none" x="182" y="91" font-size="28" text-anchor="middle"><tspan font-style="italic">Q</tspan></text>
+<line x1="93" y1="81" x2="137" y2="81" stroke-width="3" stroke="var(--fig-blue,#0072B2)"/>
+<path d="M147 81L136 86L136 76Z" stroke="none" fill="var(--fig-blue,#0072B2)"/>
+<text stroke="none" x="120" y="150" font-size="22" text-anchor="middle"><tspan font-style="italic">P</tspan><tspan> ⇒ </tspan><tspan font-style="italic">Q</tspan></text>
+<text stroke="none" x="120" y="182" font-size="18" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan> = 4 ⇒ </tspan><tspan font-style="italic">x</tspan><tspan dy="-6.48" font-size="16">2</tspan><tspan dy="6.48"> = 16</tspan></text>
+<text stroke="none" x="120" y="208" font-size="17" text-anchor="middle"><tspan>Motsatt vei er usann</tspan></text>
+<text stroke="none" x="360" y="32" font-size="20" text-anchor="middle"><tspan>Ekvivalens</tspan></text>
+<rect x="269" y="52" width="58" height="58" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="10"/>
+<rect x="393" y="52" width="58" height="58" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="10"/>
+<text stroke="none" x="298" y="91" font-size="28" text-anchor="middle"><tspan font-style="italic">P</tspan></text>
+<text stroke="none" x="422" y="91" font-size="28" text-anchor="middle"><tspan font-style="italic">Q</tspan></text>
+<line x1="335" y1="81" x2="377" y2="81" stroke-width="3" stroke="#D55E00"/>
+<path d="M387 81L376 86L376 76Z" stroke="none" fill="#D55E00"/>
+<line x1="385" y1="81" x2="343" y2="81" stroke-width="3" stroke="#D55E00"/>
+<path d="M333 81L344 76L344 86Z" stroke="none" fill="#D55E00"/>
+<text stroke="none" x="360" y="150" font-size="22" text-anchor="middle"><tspan font-style="italic">P</tspan><tspan> ⇔ </tspan><tspan font-style="italic">Q</tspan></text>
+<text stroke="none" x="360" y="182" font-size="18" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan> = 4 ⇔ 4</tspan><tspan font-style="italic">x</tspan><tspan> = 16</tspan></text>
+<text stroke="none" x="360" y="208" font-size="17" text-anchor="middle"><tspan>Begge veier er sanne</tspan></text>
+</g>
+</svg>
+    <figcaption>Implikasjon (én pil) og ekvivalens (piler begge veier).</figcaption>
+  </figure>
+  <p>Når vi løser likninger, skriver vi ofte $\\Leftrightarrow$ mellom linjene. Det er riktig så lenge hvert steg kan gjøres baklengs, for eksempel når vi legger til samme tall eller deler på samme tall ulikt $0$ på begge sider. Å kvadrere begge sider kan ikke gjøres baklengs. Da må vi skrive $\\Rightarrow$ og sette prøve på svarene.</p>
+  <h5>Direkte bevis</h5>
+  <p>Et <strong>direkte bevis</strong> starter med det vi vet, og leder fram til det vi skal vise ved hjelp av kjente regler. Først oversetter vi ordene til algebra. Et partall kan skrives $2k$, et oddetall $2k+1$, tre tall på rad $n$, $n+1$ og $n+2$, og «delelig med $3$» betyr at tallet kan skrives $3k$. Her er $k$ og $n$ hele tall. Bruk forskjellige bokstaver når tallene kan være forskjellige. To partall er $2k$ og $2m$, ikke $2k$ og $2k$.</p>
+  <p>Vil vi vise at summen av to partall er et partall, skriver vi partallene som $2k$ og $2m$. Summen er $2k+2m=2(k+m)$. Siden $k+m$ er et helt tall, er summen $2$ ganger et helt tall, altså et partall. Beviset har tre deler: hva vi vet, skrevet med bokstaver, en regning med lovlige omforminger og en konklusjon med ord.</p>
+  <h5>Moteksempel</h5>
+  <p>Et utsagn som hevder at noe gjelder for alle tall i en mengde, kan motbevises med <strong>ett moteksempel</strong>. «Alle primtall er oddetall» stemmer for $3$, $5$ og $7$. Men $2$ er både et primtall og et partall, og da er utsagnet usant. Den andre veien er strengere. Skal vi vise at et «alle»-utsagn er sant, må vi argumentere for alle aktuelle tall samtidig, ikke bare prøve noen.</p>
+</section>
+
+<section class="brok-section" id="lgb-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Implikasjon, ekvivalens og bevis</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Begreper og regler</strong>
+    <ul class="brok-list">
+      <li>Et utsagn er en påstand som er sann eller usann.</li>
+      <li>$P\\Rightarrow Q$: når $P$ er sann, er $Q$ sann. Er $P$ usann, gir implikasjonen ingen informasjon om $Q$.</li>
+      <li>$P\\Leftrightarrow Q$: både $P\\Rightarrow Q$ og $Q\\Rightarrow P$ gjelder.</li>
+      <li>Partall: $2k$. Oddetall: $2k+1$. Delelig med $d$: $d\\cdot k$. Her er $k$ et helt tall.</li>
+      <li>Et direkte bevis leder fra det du vet, fram til det du skal vise, og gjelder for alle tall i mengden.</li>
+      <li>Ett moteksempel er nok til å motbevise et «alle»-utsagn. Noen eksempler beviser aldri et «alle»-utsagn.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="brok-section" id="lgb-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor dekker $2k$ alle partall?</h5>
+  <p>Et partall er et helt tall som er delelig med $2$. Det betyr at tallet er lik $2$ ganget med et helt tall. Kaller vi dette hele tallet $k$, er partallet $2k$. Når $k$ går gjennom alle hele tall, får vi $\\ldots,-4,-2,0,2,4,\\ldots$, altså alle partall og ingen andre. Et bevis som bare bruker at tallet er $2k$, gjelder derfor for hvert eneste partall på én gang. Det er forskjellen på et bevis og en prøve med noen tall.</p>
+  <h5>Hvorfor er hvert helt tall enten et partall eller et oddetall?</h5>
+  <p>Deler vi et helt tall på $2$, blir resten $0$ eller $1$. Er resten $0$, er tallet $2k$. Er resten $1$, er tallet $2k+1$. Andre rester finnes ikke, så hvert helt tall er nøyaktig ett av delene. Det gir oss en nyttig bevisteknikk: Vi kan dele opp i to tilfeller og vise påstanden i hvert av dem.</p>
+  <p>Som eksempel viser vi at $n^2+n$ alltid er et partall. Vi skriver $n^2+n=n(n+1)$. Er $n$ et partall, $n=2k$, blir produktet $2k(2k+1)=2\\cdot k(2k+1)$. Er $n$ et oddetall, $n=2k+1$, blir produktet</p>
+  <div class="brok-math">$(2k+1)(2k+2)=2(2k+1)(k+1)$</div>
+  <p>I begge tilfeller er produktet $2$ ganget med et helt tall. Fordi tilfellene dekker alle hele tall, er påstanden bevist for alle $n$.</p>
+  <h5>Hvorfor er ett moteksempel nok?</h5>
+  <p>Utsagnet «alle tall i mengden har egenskapen» er sant bare hvis det ikke finnes et eneste unntak. Finner vi ett tall i mengden som mangler egenskapen, er utsagnet derfor usant. Omvendt hjelper det ikke å finne mange tall som passer. Polynomet $n^2+n+41$ gir et primtall for $n=0,1,2,\\ldots,39$, altså førti ganger på rad. Likevel er $n=40$ et moteksempel, fordi $40^2+40+41=40\\cdot 41+41=41\\cdot 41$.</p>
+  <h5>Hvorfor er kvadrering ikke en ekvivalens?</h5>
+  <p>Er $a=b$, er også $a^2=b^2$, så $a=b\\Rightarrow a^2=b^2$. Men den andre veien gjelder ikke. Bruker vi konjugatsetningen, er</p>
+  <div class="brok-math">$a^2=b^2\\;\\Leftrightarrow\\; a^2-b^2=0\\;\\Leftrightarrow\\;(a-b)(a+b)=0\\;\\Leftrightarrow\\; a=b\\ \\text{eller}\\ a=-b$</div>
+  <p>Kvadreringen slipper altså inn en ekstra mulighet, $a=-b$. Derfor kan en likning få falske løsninger når vi kvadrerer, og derfor setter vi alltid prøve etterpå.</p>
+  <div class="brok-box brok-box-ok">
+    <strong>Fordypning: hvorfor er $\\sqrt{2}$ irrasjonal?</strong>
+    <p>Her bruker vi et <strong>bevis ved motsigelse</strong>. Vi antar det motsatte av det vi skal vise, og leder fram til noe som ikke kan stemme. Da må antakelsen være usann.</p>
+    <p>Først trenger vi et hjelperesultat: Kvadratet av et oddetall er et oddetall, fordi $(2k+1)^2=4k^2+4k+1=2(2k^2+2k)+1$. Er $p^2$ et partall, kan $p$ derfor ikke være et oddetall, så da er $p$ et partall.</p>
+    <p>Anta nå at $\\sqrt{2}$ er rasjonal. Da finnes hele tall $p$ og $q$, med $q\\neq 0$, slik at $\\sqrt{2}=\\dfrac{p}{q}$, og vi kan anta at brøken er forkortet så langt som mulig. Kvadrering gir $p^2=2q^2$. Da er $p^2$ et partall, og etter hjelperesultatet er også $p$ et partall, $p=2k$. Innsatt får vi $4k^2=2q^2$, altså $q^2=2k^2$. Da er også $q$ et partall.</p>
+    <p>Både $p$ og $q$ har altså faktoren $2$. Det strider mot at brøken var forkortet så langt som mulig. Antakelsen er usann, og $\\sqrt{2}$ er irrasjonal.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="lgb-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Avgjør om påstandene er ekvivalente, eller om implikasjonen bare gjelder én vei. a) $x=4$ og $x^2=16$. b) $x=4$ og $4x=16$.</p>
+    <p><em>Tenk slik:</em> Sjekk begge veier. Følger det andre av det første, og følger det første av det andre?</p>
+    <p>a) Fra $x=4$ følger $x^2=16$. Fra $x^2=16$ følger bare at $x=4$ eller $x=-4$, så den andre veien gjelder ikke alltid.</p>
+    <p>b) Fra $x=4$ følger $4x=16$. Deler vi $4x=16$ på $4$, får vi $x=4$. Begge veier gjelder.</p>
+    <p><strong>Svar:</strong> a) Bare $x=4\\Rightarrow x^2=16$. b) Ekvivalente: $x=4\\Leftrightarrow 4x=16$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Hvilke av disse er utsagn, og er de i så fall sanne? a) «$2^{10}\\gt 10^3$». b) «Alle kvadrattall er partall». c) «Regn ut $3^4$».</p>
+    <p><em>Tenk slik:</em> Et utsagn må være en påstand som kan avgjøres som sann eller usann.</p>
+    <p>a) $2^{10}=1024$ og $10^3=1000$, så påstanden er sann. b) $9=3^2$ er et kvadrattall og et oddetall, så påstanden er usann. c) Dette er en oppfordring, ikke en påstand.</p>
+    <p><strong>Svar:</strong> a) Sant utsagn. b) Usant utsagn. c) Ikke et utsagn.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Vis at summen av to oddetall alltid er et partall.</p>
+    <p><em>Tenk slik:</em> Skriv de to oddetallene med hver sin bokstav, fordi de kan være forskjellige.</p>
+    <div class="brok-math">$(2k+1)+(2m+1)=2k+2m+2=2(k+m+1)$</div>
+    <p>Siden $k+m+1$ er et helt tall, er summen $2$ ganger et helt tall.</p>
+    <p><strong>Svar:</strong> Summen er alltid et partall.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Vis at utsagnet «$n^2+n+41$ er et primtall for alle naturlige tall $n$» er usant.</p>
+    <p><em>Tenk slik:</em> Vi trenger én verdi av $n$ der tallet ikke er et primtall. Velger vi $n$ slik at $n^2+n=n(n+1)$ har faktoren $41$, går $41$ opp i hele summen. Det skjer for $n=40$.</p>
+    <div class="brok-math">$40^2+40+41=1600+40+41=1681=41\\cdot 41$</div>
+    <p><strong>Svar:</strong> For $n=40$ er verdien $41^2$, som ikke er et primtall. Utsagnet er usant.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Sett inn $\\Rightarrow$, $\\Leftarrow$ eller $\\Leftrightarrow$ mellom påstandene. a) $x\\gt 3$ og $x\\gt 5$. b) $2x-1=7$ og $x=4$. c) Firkanten er et kvadrat og firkanten er et rektangel.</p>
+    <p><em>Tenk slik:</em> Undersøk begge veier hver for seg. Finn et moteksempel for den veien som ikke gjelder.</p>
+    <p>a) Er $x\\gt 5$, er også $x\\gt 3$. Men $x=4$ er større enn $3$ og ikke større enn $5$. Pilen peker fra høyre mot venstre.</p>
+    <p>b) $2x-1=7$ gir $2x=8$ og $x=4$. Begge steg kan gjøres baklengs, så begge veier gjelder.</p>
+    <p>c) Et kvadrat har fire rette vinkler og er derfor et rektangel. Et rektangel med sidene $2$ og $3$ er ikke et kvadrat.</p>
+    <p><strong>Svar:</strong> a) $x\\gt 3\\Leftarrow x\\gt 5$. b) $2x-1=7\\Leftrightarrow x=4$. c) Kvadrat $\\Rightarrow$ rektangel.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Vis at summen av tre hele tall som følger etter hverandre, alltid er delelig med $3$.</p>
+    <p><em>Tenk slik:</em> Kall tallene $n$, $n+1$ og $n+2$, og prøv å få $3$ som faktor.</p>
+    <div class="brok-math">$n+(n+1)+(n+2)=3n+3=3(n+1)$</div>
+    <p>Summen er $3$ ganger det hele tallet $n+1$, som er det midterste tallet.</p>
+    <p><strong>Svar:</strong> Summen er alltid delelig med $3$, og den er tre ganger det midterste tallet.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Vis at $(n+1)^2-n^2=2n+1$, og bruk det til å skrive $15$ som en differanse mellom to kvadrattall.</p>
+    <p><em>Tenk slik:</em> Start med venstre side og regn deg fram til høyre side. Velg så $n$ slik at $2n+1=15$.</p>
+    <div class="brok-math">$(n+1)^2-n^2=n^2+2n+1-n^2=2n+1$</div>
+    <p>$2n+1=15$ gir $n=7$. Da er $8^2-7^2=64-49=15$. Fordi hvert oddetall kan skrives $2n+1$, kan hvert positivt oddetall skrives som en slik differanse.</p>
+    <p><strong>Svar:</strong> $15=8^2-7^2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Avgjør om utsagnene er sanne. Begrunn med bevis eller moteksempel. a) «Produktet av to oddetall er et oddetall.» b) «Hvis $n^2$ er delelig med $4$, så er $n$ delelig med $4$.»</p>
+    <p><em>Tenk slik:</em> Prøv noen tall først for å få en idé. Ser det sant ut, bevis med bokstaver. Finner du ett tall som ikke passer, er utsagnet usant.</p>
+    <p>a) La tallene være $2k+1$ og $2m+1$.</p>
+    <div class="brok-math">$(2k+1)(2m+1)=4km+2k+2m+1=2(2km+k+m)+1$</div>
+    <p>Det er $2$ ganger et helt tall pluss $1$, altså et oddetall.</p>
+    <p>b) $n=2$ gir $n^2=4$, som er delelig med $4$. Men $2$ er ikke delelig med $4$.</p>
+    <p><strong>Svar:</strong> a) Sant, se beviset over. b) Usant, med moteksempelet $n=2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Vis at $n^3-n$ er delelig med $6$ for alle hele tall $n$.</p>
+    <p><em>Tenk slik:</em> Faktoriser. Da får vi tre tall som følger etter hverandre. Blant dem er det alltid et partall og alltid ett som er delelig med $3$.</p>
+    <div class="brok-math">$n^3-n=n(n^2-1)=n(n-1)(n+1)=(n-1)\\cdot n\\cdot(n+1)$</div>
+    <p>Av to tall på rad er ett et partall, så produktet har faktoren $2$. Av tre tall på rad gir ett resten $0$ ved deling med $3$, fordi restene går i ring som $0$, $1$, $2$. Produktet har derfor også faktoren $3$. Når både $2$ og $3$ er faktorer, er $6=2\\cdot 3$ en faktor. Kontroll: $n=4$ gir $64-4=60=6\\cdot 10$.</p>
+    <p><strong>Svar:</strong> $n^3-n=(n-1)n(n+1)$ har alltid faktorene $2$ og $3$, og er derfor delelig med $6$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En elev påstår: «Hvis $p$ er et primtall, så er $2^p-1$ også et primtall.» Undersøk påstanden med digitale verktøy.</p>
+    <p><em>Tenk slik:</em> Påstanden gjelder alle primtall. Vi prøver primtallene i tur og orden og ser etter et moteksempel. Finner vi ingen, har vi ikke bevist noe.</p>
+    <p>For $p=2$, $3$, $5$ og $7$ får vi $3$, $7$, $31$ og $127$, som alle er primtall. Neste primtall er $p=11$:</p>
+    <div class="brok-math">$2^{11}-1=2048-1=2047=23\\cdot 89$</div>
+    <p>Programmet under Digitale verktøy finner det samme moteksempelet.</p>
+    <p><strong>Svar:</strong> Påstanden er usann. Moteksempelet er $p=11$, der $2^{11}-1=2047=23\\cdot 89$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="lgb-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å bytte om på implikasjonen.</strong></p>
+    <p>Fra $x=4\\Rightarrow x^2=16$ kan du ikke slutte at $x^2=16\\Rightarrow x=4$. Tallet $x=-4$ gir også $x^2=16$. Pilen peker bare én vei, til du har vist den andre veien.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å tro at noen eksempler er et bevis.</strong></p>
+    <p>At $n^2+n+41$ er et primtall for $n=1$, $2$ og $3$, viser ikke at det alltid er et primtall. Et «alle»-utsagn krever et argument med bokstaver som gjelder for alle $n$, eller et moteksempel som viser at det er usant.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å bruke et moteksempel som ikke ligger i mengden.</strong></p>
+    <p>Påstanden «$x^2\\ge x$ for alle hele tall $x$» kan ikke motbevises med $x=\\dfrac{1}{2}$, fordi $\\dfrac{1}{2}$ ikke er et helt tall. Påstanden er faktisk sann for hele tall. Moteksempelet må oppfylle alle betingelsene i utsagnet.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å konkludere om $Q$ når $P$ er usann.</strong></p>
+    <p>Fra $P\\Rightarrow Q$ og at $P$ er usann, kan du ikke si noe om $Q$. «Hvis det regner, blir bakken våt» sier ingenting om bakken når det ikke regner. Den kan være våt av andre grunner.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å bruke samme bokstav for to tall som kan være ulike.</strong></p>
+    <p>Skriver du to oddetall som $2k+1$ og $2k+1$, har du bare vist noe om to like oddetall, for eksempel $5+5$. Beviset dekker ikke $3+7$. Bruk $2k+1$ og $2m+1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å skrive $\\Leftrightarrow$ når du kvadrerer.</strong></p>
+    <p>Likningen $\\sqrt{x+2}=x$ gir etter kvadrering $x+2=x^2$, altså $x^2-x-2=0$ og $(x-2)(x+1)=0$. Det gir $x=2$ eller $x=-1$. Men $x=-1$ passer ikke, fordi $\\sqrt{1}=1$ og ikke $-1$. Kvadreringen er bare en implikasjon. Skriv $\\Rightarrow$, og sett prøve på svarene.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="lgb-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Et bevis fører du for hånd. På eksamen vil sensor se at du skriver tallene med bokstaver, regner med lovlige omforminger og avslutter med en konklusjon i ord, som i eksempel 3, 6, 8 og 9.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Bevis fører du for hånd med bokstaver. Moteksempler finner du ved å prøve tall systematisk med kalkulatoren. Et program kan teste mange tall, men et bevis må gjelde for alle.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> Digitale verktøy kan ikke føre beviset for deg, men de kan kontrollere en omforming eller lete etter et moteksempel.</p>
+  <ul class="brok-list">
+    <li>I GeoGebra CAS gir <code>Forenkle((n+1)^2-n^2)</code> svaret $2n+1$, som i eksempel 7.</li>
+    <li><code>Faktoriser(n^3-n)</code> gir produktet av faktorene $n-1$, $n$ og $n+1$, som i eksempel 9.</li>
+    <li><code>Primfaktorer(2047)</code> gir $\\{23, 89\\}$, som i eksempel 10.</li>
+  </ul>
+  <p><strong>Python.</strong> En kort løkke kan lete etter et moteksempel. Funksjonen <code>er_primtall</code> prøver bare divisorer $k$ med $k\\cdot k\\le n$. Har $n$ en faktor større enn $\\sqrt{n}$, har det nemlig også en mindre enn $\\sqrt{n}$. Programmet sjekker $n^2+n+41$ og stopper ved første verdi som ikke er et primtall.</p>
+  <pre><code>def er_primtall(n):
+    if n &lt; 2:
+        return False
+    k = 2
+    while k * k &lt;= n:
+        if n % k == 0:
+            return False
+        k = k + 1
+    return True
+
+for n in range(1, 50):
+    verdi = n * n + n + 41
+    if not er_primtall(verdi):
+        print(n, verdi)
+        break
+# 40 1681</code></pre>
+  <p>Det neste programmet undersøker påstanden i eksempel 10. Det skriver ut det første primtallet $p$ der $2^p-1$ ikke er et primtall, og en faktor i tallet.</p>
+  <pre><code>def minste_faktor(n):
+    k = 2
+    while k * k &lt;= n:
+        if n % k == 0:
+            return k
+        k = k + 1
+    return n
+
+for p in range(2, 30):
+    tall = 2**p - 1
+    if minste_faktor(p) == p and minste_faktor(tall) &lt; tall:
+        print(p, tall, minste_faktor(tall))
+        break
+# 11 2047 23</code></pre>
+</section>
+
+<section class="brok-section" id="lgb-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er utsagnet «$x^2=9\\Rightarrow x=3$» sant?</span></summary>
+    <div class="brok-sjekk-svar">Nei. $x=-3$ gir også $x^2=9$. Det som er sant, er $x=3\\Rightarrow x^2=9$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvilken pil passer mellom $x(x-2)=0$ og $x=2$?</span></summary>
+    <div class="brok-sjekk-svar">$x(x-2)=0\\Leftarrow x=2$. Er $x=2$, blir produktet $0$. Men $x=0$ gir også $x(x-2)=0$, så den andre veien gjelder ikke.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: Emil skriver «$3+5=8$, $7+9=16$ og $11+13=24$. Altså er summen av to oddetall alltid et partall.»</span></summary>
+    <div class="brok-sjekk-svar">Påstanden er sann, men eksempler er ikke et bevis. Et bevis er $(2k+1)+(2m+1)=2(k+m+1)$, som er et partall for alle hele tall $k$ og $m$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Skriv tre partall som følger etter hverandre med bokstaver, og vis at summen er delelig med $6$.</span></summary>
+    <div class="brok-sjekk-svar">Tallene er $2k$, $2k+2$ og $2k+4$. Summen er $6k+6=6(k+1)$, som er $6$ ganger et helt tall.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Påstand: «$x^2\\ge x$ for alle reelle tall $x$.» Vil du prøve å bevise den eller lete etter et moteksempel?</span></summary>
+    <div class="brok-sjekk-svar">Let etter et moteksempel blant tall mellom $0$ og $1$. Med $x=\\dfrac{1}{2}$ er $x^2=\\dfrac{1}{4}$, som er mindre enn $\\dfrac{1}{2}$. Påstanden er usann for reelle tall, selv om den er sann for hele tall.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvor mange moteksempler trenger du for å motbevise et «alle»-utsagn, og hvor mange eksempler trenger du for å bevise det?</span></summary>
+    <div class="brok-sjekk-svar">Ett moteksempel er nok til å motbevise. Ingen antall eksempler er nok til å bevise. Da trenger du et argument som gjelder for alle tallene.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="lgb-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap1/1F#oppgave-1.88">Oppgave 1.88</a></td><td>Sette inn riktig pil mellom påstander</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1F#oppgave-1.89">Oppgave 1.89</a></td><td>Motbevise med et moteksempel</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1F#oppgave-1.90">Oppgave 1.90</a></td><td>Moteksempel med primtall</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1F#oppgave-1.91">Oppgave 1.91</a></td><td>Direkte bevis med partall og oddetall</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1F#oppgave-1.prog1">Oppgave 1.prog1: Programmering</a></td><td>Forklare modulo og forbedre en primtallstest</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Oppgave 1.88 ligner eksempel 5, og i oppgave 1.prog1 hjelper det å se på funksjonen <code>er_primtall</code> under Digitale verktøy. Neste delkapittel er <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</p>
+</section>
+
+<section class="brok-section" id="lgb-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Gjør dette</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Implikasjon eller ekvivalens</td><td>Sjekk begge veier, og finn et moteksempel for veien som ikke gjelder</td></tr>
+        <tr><td>Vise at noe alltid gjelder</td><td>Direkte bevis med generelle uttrykk som $2k$ og $2k+1$</td></tr>
+        <tr><td>Partall og oddetall blandet</td><td>Del opp i tilfeller</td></tr>
+        <tr><td>Vise at et «alle»-utsagn er usant</td><td>Finn ett moteksempel i mengden</td></tr>
+        <tr><td>Kvadrere en likning</td><td>Skriv $\\Rightarrow$ og sett prøve</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>$P\\Rightarrow Q$ er implikasjon, og $P\\Leftrightarrow Q$ er ekvivalens.</li>
+    <li>Et direkte bevis leder fra det du vet, fram til det du skal vise, og gjelder for alle tall i mengden.</li>
+    <li>Ett moteksempel er nok til å motbevise et «alle»-utsagn, men eksempler beviser det aldri.</li>
+  </ul>
+  <p>I kapittel 2 regner vi med bokstavuttrykk. Da bruker vi bevisene fra 1F igjen, for eksempel når vi viser at et uttrykk alltid er delelig med et tall. Vi starter med <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>, og i <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a> kommer vi tilbake til bevisene.</p>
+</section>
+`;export{e as default};

@@ -1,0 +1,516 @@
+var e=`<p class="brok-lead">I 5A og 5B løste vi likningssett med to ukjente. Mange situasjoner har tre ukjente, for eksempel tre priser, tre poengsummer eller de tre tallene $a$, $b$ og $c$ i en andregradsfunksjon. Ideen er den samme som før: Vi fjerner én ukjent om gangen til vi står igjen med én likning med én ukjent. Her ser vi også hvorfor metoden er til å stole på, og hvordan vi oppdager at et sett har ingen eller uendelig mange løsninger.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#tre-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#tre-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#tre-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#tre-setninger" class="brok-nav-card"><span>4</span>Regler og metoder</a>
+  <a href="#tre-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#tre-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#tre-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#tre-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#tre-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#tre-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#tre-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="tre-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare hva en løsning av et likningssett med tre ukjente er, og kontrollere en løsning</li>
+    <li>å velge metode: starte nedenfra i et trappet sett, sette inn eller eliminere</li>
+    <li>å eliminere den samme ukjente fra to ulike par av likninger</li>
+    <li>å bruke summetrikset når settet er symmetrisk</li>
+    <li>å begrunne at eliminasjon ikke endrer løsningsmengden</li>
+    <li>å kjenne igjen sett med ingen eller uendelig mange løsninger, og tolke dem som plan i rommet</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="tre-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Innsettingsmetoden og addisjonsmetoden med to ukjente, og at to linjer kan ha ett, ingen eller uendelig mange felles punkter. Se <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</li>
+    <li>Å oversette en tekst til likninger og velge hva de ukjente skal stå for. Se <a href="/oppgaver/kap5/5B">5B Modellering med likningssett</a>.</li>
+    <li>Å løse opp parenteser og trekke sammen ledd, særlig med minus foran en parentes. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="tre-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Hva er en løsning?</h5>
+  <p>Et likningssett med tre ukjente kan se slik ut:</p>
+  <div class="brok-math">$\\text{(1)}\\ \\ x+y+z=4\\qquad \\text{(2)}\\ \\ x-y+2z=9\\qquad \\text{(3)}\\ \\ 2x+y-z=0$</div>
+  <p>En <strong>løsning</strong> er tre tall $(x,y,z)$ som passer i alle tre likningene samtidig. Tallene $(2,-1,3)$ er en løsning, fordi $2-1+3=4$, $2+1+6=9$ og $4-1-3=0$. Tallene $(3,0,1)$ passer i (1), men ikke i (2). De er derfor ingen løsning av settet. Mengden av alle løsninger kaller vi <strong>løsningsmengden</strong>.</p>
+  <p>Én likning med tre ukjente har uendelig mange løsninger. I et koordinatsystem med tre akser er løsningene av $x+y+z=4$ alle punktene på et <strong>plan</strong>, en flat flate som strekker seg uendelig langt. Hver likning i settet er et slikt plan. En løsning av hele settet er et punkt som ligger på alle tre planene. Vanligvis skjærer tre plan hverandre i nøyaktig ett punkt, slik to vegger og gulvet møtes i et hjørne av et rom.</p>
+  <h5>Strategien: fra tre ukjente til to</h5>
+  <p>Vi kan ikke løse tre ukjente på én gang. Derfor gjør vi oppgaven mindre. Vi lager to nye likninger der den samme ukjente er borte. Da har vi to likninger med to ukjente, og dem kan vi løse som i 5A. Til slutt setter vi de to tallene inn i en av de opprinnelige likningene og finner den tredje ukjente.</p>
+  <p>Hvordan vi fjerner den første ukjente, avhenger av hvordan settet ser ut.</p>
+  <ul class="brok-list">
+    <li><strong>Trappet sett.</strong> Står det $z=3$ i den siste likningen og bare $y$ og $z$ i den midterste, er jobben nesten gjort. Vi starter nedenfra og setter inn oppover.</li>
+    <li><strong>Innsetting.</strong> Er to av de ukjente uttrykt ved den tredje, som $a=2b$ og $c=b+4$, setter vi uttrykkene inn i den siste likningen. Da får vi én likning med én ukjent med en gang.</li>
+    <li><strong>Eliminasjon.</strong> Står alle tre ukjente i alle tre likningene, velger vi én ukjent som skal bort. Vi kombinerer to av likningene slik at den forsvinner. Så kombinerer vi et <em>annet</em> par slik at den <em>samme</em> ukjente forsvinner igjen.</li>
+    <li><strong>Summetrikset.</strong> Står hver ukjent like mange ganger totalt, som i $a+b=9$, $b+c=11$ og $a+c=12$, legger vi sammen alle tre likningene. Da får vi summen $a+b+c$, og hver ukjent finner vi ved å trekke fra én av likningene.</li>
+  </ul>
+  <p>Med tre likninger er det lett å miste oversikten. Derfor gir vi likningene nummer og skriver ned hva vi gjør, for eksempel «(1) + (3)» eller «2 · (3) + (2)». De nye likningene får nye nummer, (4) og (5). Da kan både vi og andre følge regningen og finne en eventuell feil.</p>
+  <figure class="fm-figur" id="fig-5C-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 404" role="img" aria-labelledby="t-5C-1 d-5C-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-5C-1">Eliminasjon i tre ukjente: fra tre likninger til én og tilbake</title>
+<desc id="d-5C-1">Et skjema i tre trinn ovenfra og ned. Øverst tre likninger, (1), (2) og (3), som hver inneholder x, y og z. Pil ned: fjern z fra to ulike par, for eksempel (1) og (2), og (1) og (3). I midten to nye likninger, (4) og (5), med bare x og y. z er krysset ut. Pil ned: fjern y fra (4) og (5). Nederst én likning med bare x, som gir x. En pil på høyre side går oppover igjen: sett x inn i (4) eller (5) og finn y, sett x og y inn i (1) og finn z. Til slutt kontrollerer du løsningen i alle tre likningene.</desc>
+<rect x="6" y="6" width="252" height="112" rx="8" fill="none" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25"/>
+<text x="14" y="34" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(1)</text>
+<rect x="52" y="15" width="34" height="26" rx="5" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.75"/>
+<text x="69" y="34" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="92" y="15" width="34" height="26" rx="5" fill="#D55E00" fill-opacity="0.15" stroke="#D55E00" stroke-width="1.75"/>
+<text x="109" y="34" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<rect x="132" y="15" width="34" height="26" rx="5" fill="#009E73" fill-opacity="0.15" stroke="#009E73" stroke-width="1.75"/>
+<text x="149" y="34" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">z</tspan></text>
+<text x="174" y="34" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">= tall</text>
+<text x="14" y="68" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(2)</text>
+<rect x="52" y="49" width="34" height="26" rx="5" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.75"/>
+<text x="69" y="68" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="92" y="49" width="34" height="26" rx="5" fill="#D55E00" fill-opacity="0.15" stroke="#D55E00" stroke-width="1.75"/>
+<text x="109" y="68" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<rect x="132" y="49" width="34" height="26" rx="5" fill="#009E73" fill-opacity="0.15" stroke="#009E73" stroke-width="1.75"/>
+<text x="149" y="68" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">z</tspan></text>
+<text x="174" y="68" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">= tall</text>
+<text x="14" y="102" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(3)</text>
+<rect x="52" y="83" width="34" height="26" rx="5" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.75"/>
+<text x="69" y="102" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="92" y="83" width="34" height="26" rx="5" fill="#D55E00" fill-opacity="0.15" stroke="#D55E00" stroke-width="1.75"/>
+<text x="109" y="102" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<rect x="132" y="83" width="34" height="26" rx="5" fill="#009E73" fill-opacity="0.15" stroke="#009E73" stroke-width="1.75"/>
+<text x="149" y="102" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">z</tspan></text>
+<text x="174" y="102" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">= tall</text>
+<text x="272" y="34" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Tre likninger,</text>
+<text x="272" y="58" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">tre ukjente</text>
+<line x1="110" y1="122" x2="110" y2="147" stroke="var(--fig-ink,#222)" stroke-width="1.75" stroke-linecap="butt"/>
+<path d="M110 156 L114.5 146 L105.5 146 Z" fill="var(--fig-ink,#222)"/>
+<text x="130" y="145" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">fjern <tspan font-style="italic">z</tspan> fra to ulike par</text>
+<rect x="6" y="162" width="252" height="78" rx="8" fill="none" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25"/>
+<text x="14" y="190" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(4)</text>
+<rect x="52" y="171" width="34" height="26" rx="5" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.75"/>
+<text x="69" y="190" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="92" y="171" width="34" height="26" rx="5" fill="#D55E00" fill-opacity="0.15" stroke="#D55E00" stroke-width="1.75"/>
+<text x="109" y="190" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<rect x="132" y="171" width="34" height="26" rx="5" fill="none" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="149" y="190" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">z</tspan></text>
+<line x1="135" y1="194" x2="163" y2="174" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<text x="174" y="190" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">= tall</text>
+<text x="14" y="224" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(5)</text>
+<rect x="52" y="205" width="34" height="26" rx="5" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.75"/>
+<text x="69" y="224" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="92" y="205" width="34" height="26" rx="5" fill="#D55E00" fill-opacity="0.15" stroke="#D55E00" stroke-width="1.75"/>
+<text x="109" y="224" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<rect x="132" y="205" width="34" height="26" rx="5" fill="none" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="149" y="224" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">z</tspan></text>
+<line x1="135" y1="228" x2="163" y2="208" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<text x="174" y="224" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">= tall</text>
+<text x="272" y="196" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">To likninger,</text>
+<text x="272" y="220" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">to ukjente</text>
+<line x1="110" y1="244" x2="110" y2="269" stroke="var(--fig-ink,#222)" stroke-width="1.75" stroke-linecap="butt"/>
+<path d="M110 278 L114.5 268 L105.5 268 Z" fill="var(--fig-ink,#222)"/>
+<text x="130" y="267" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">fjern <tspan font-style="italic">y</tspan></text>
+<rect x="6" y="284" width="252" height="44" rx="8" fill="none" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25"/>
+<text x="14" y="312" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(6)</text>
+<rect x="52" y="293" width="34" height="26" rx="5" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.75"/>
+<text x="69" y="312" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="92" y="293" width="34" height="26" rx="5" fill="none" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="109" y="312" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="95" y1="316" x2="123" y2="296" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<rect x="132" y="293" width="34" height="26" rx="5" fill="none" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="149" y="312" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">z</tspan></text>
+<line x1="135" y1="316" x2="163" y2="296" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<text x="176" y="312" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">= tall</text>
+<text x="272" y="312" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">gir <tspan font-style="italic">x</tspan></text>
+<line x1="452" y1="307.25" x2="452" y2="40" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linecap="butt"/>
+<path d="M452 30 L446 42 L458 42 Z" fill="var(--fig-blue,#0072B2)"/>
+<line x1="334" y1="306" x2="453.25" y2="306" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linecap="butt"/>
+<text x="440" y="207" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">finn <tspan font-style="italic">y</tspan></text>
+<text x="440" y="104" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">finn <tspan font-style="italic">z</tspan></text>
+<circle cx="452" cy="201" r="5.5" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="452" cy="98" r="5.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="14" y="362" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Tilbake opp: <tspan font-style="italic">x</tspan> inn i (4) eller (5) gir <tspan font-style="italic">y</tspan>.</text>
+<text x="14" y="388" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> og <tspan font-style="italic">y</tspan> inn i (1) gir <tspan font-style="italic">z</tspan>. Kontroller i (1), (2) og (3).</text>
+</svg>
+    <figcaption>Fjern samme ukjente fra to ulike par, løs systemet med to ukjente, og sett inn bakover.</figcaption>
+  </figure>
+  <p>Figur 5C-2 viser hele gangen for settet (1) $x+y+z=6$, (2) $2x-y+z=3$ og (3) $x+2y-z=2$. Her har $z$ tallet $1$ eller $-1$ foran seg overalt, så både (1) + (3) og (2) + (3) fjerner $z$. Løsningen er $(1,2,3)$.</p>
+  <figure class="fm-figur" id="fig-5C-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img" aria-labelledby="t-5C-2 d-5C-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-5C-2">Gjennomregnet eksempel: likningssett med tre ukjente</title>
+<desc id="d-5C-2">Et flytskjema ovenfra og ned. Start: (1) x + y + z = 6, (2) 2x − y + z = 3 og (3) x + 2y − z = 2. Fjern z: (1) + (3) gir (4) 2x + 3y = 8, og (2) + (3) gir (5) 3x + y = 5. Løs (5) for y: y = 5 − 3x. Sett inn i (4): 2x + 15 − 9x = 8, altså −7x = −7 og x = 1. Sett inn bakover: y = 5 − 3 · 1 = 2 og fra (1) er z = 6 − 1 − 2 = 3. Løsningen er (x, y, z) = (1, 2, 3). Kontroll: 1 + 2 + 3 = 6, 2 − 2 + 3 = 3 og 1 + 4 − 3 = 2.</desc>
+<rect x="8" y="6" width="464" height="88" rx="8" fill="none" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25"/>
+<text x="16" y="30" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(1)</text>
+<text x="60" y="30" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + <tspan font-style="italic">y</tspan> + <tspan font-style="italic">z</tspan> = 6</text>
+<text x="16" y="56" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(2)</text>
+<text x="60" y="56" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">2<tspan font-style="italic">x</tspan> − <tspan font-style="italic">y</tspan> + <tspan font-style="italic">z</tspan> = 3</text>
+<text x="16" y="82" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(3)</text>
+<text x="60" y="82" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 2<tspan font-style="italic">y</tspan> − <tspan font-style="italic">z</tspan> = 2</text>
+<text x="300" y="44" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Start: tre likninger</text>
+<text x="300" y="68" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Fjern <tspan font-style="italic">z</tspan>.</text>
+<line x1="120" y1="98" x2="120" y2="111" stroke="var(--fig-ink,#222)" stroke-width="1.75" stroke-linecap="butt"/>
+<path d="M120 120 L124.5 110 L115.5 110 Z" fill="var(--fig-ink,#222)"/>
+<rect x="8" y="124" width="464" height="62" rx="8" fill="none" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25"/>
+<text x="16" y="148" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(1) + (3):</text>
+<text x="112" y="148" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">2<tspan font-style="italic">x</tspan> + 3<tspan font-style="italic">y</tspan> = 8</text>
+<text x="260" y="148" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(4)</text>
+<text x="16" y="174" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(2) + (3):</text>
+<text x="112" y="174" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">3<tspan font-style="italic">x</tspan> + <tspan font-style="italic">y</tspan> = 5</text>
+<text x="260" y="174" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(5)</text>
+<text x="300" y="162" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Nå to ukjente</text>
+<line x1="120" y1="190" x2="120" y2="203" stroke="var(--fig-ink,#222)" stroke-width="1.75" stroke-linecap="butt"/>
+<path d="M120 212 L124.5 202 L115.5 202 Z" fill="var(--fig-ink,#222)"/>
+<rect x="8" y="216" width="464" height="62" rx="8" fill="none" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25"/>
+<text x="16" y="240" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(5) gir <tspan font-style="italic">y</tspan> = 5 − 3<tspan font-style="italic">x</tspan>. Inn i (4):</text>
+<text x="16" y="266" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">2<tspan font-style="italic">x</tspan> + 15 − 9<tspan font-style="italic">x</tspan> = 8, så −7<tspan font-style="italic">x</tspan> = −7 og <tspan font-style="italic">x</tspan> = 1</text>
+<line x1="120" y1="282" x2="120" y2="295" stroke="var(--fig-ink,#222)" stroke-width="1.75" stroke-linecap="butt"/>
+<path d="M120 304 L124.5 294 L115.5 294 Z" fill="var(--fig-ink,#222)"/>
+<rect x="8" y="308" width="464" height="36" rx="8" fill="none" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25"/>
+<text x="16" y="332" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> = 5 − 3 · 1 = 2</text>
+<text x="214" y="332" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(1): <tspan font-style="italic">z</tspan> = 6 − 1 − 2 = 3</text>
+<rect x="8" y="352" width="464" height="34" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.5"/>
+<text x="240" y="375" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Løsning: (<tspan font-style="italic">x</tspan>, <tspan font-style="italic">y</tspan>, <tspan font-style="italic">z</tspan>) = (1, 2, 3)</text>
+<text x="240" y="410" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">Kontroll: 1 + 2 + 3 = 6,  2 − 2 + 3 = 3,  1 + 4 − 3 = 2</text>
+</svg>
+    <figcaption>Settet fra forklaringen trinn for trinn: fjern $z$, løs to likninger med to ukjente, og sett inn bakover.</figcaption>
+  </figure>
+  <h5>Når regningen ikke går opp</h5>
+  <p>Av og til forsvinner alle de ukjente under eliminasjonen. Står det igjen $0=0$, var en av likningene bare en kombinasjon av de andre. Den sa ikke noe nytt, og settet har uendelig mange løsninger. Står det igjen noe usant, som $0=2$, motsier likningene hverandre, og settet har ingen løsning. Geometrisk betyr det at de tre planene ikke møtes i ett punkt. De kan ha en hel linje felles, eller de kan ligge slik at det ikke finnes noe punkt som er med i alle tre.</p>
+</section>
+
+<section class="brok-section" id="tre-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler og metoder</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Løsning av et sett med tre ukjente</strong>
+    <p>En løsning er tre tall $(x,y,z)$ som passer i alle likningene i settet. Løsningsmengden er mengden av alle slike tripler.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Lovlige operasjoner</strong>
+    <p>Løsningsmengden endrer seg ikke når vi</p>
+    <ul class="brok-list">
+      <li>bytter rekkefølge på likningene</li>
+      <li>ganger begge sidene av en likning med et tall $k\\neq 0$</li>
+      <li>erstatter en likning med summen av den selv og $k$ ganger en annen likning i settet</li>
+    </ul>
+    <p>Det samme gjelder innsetting av et uttrykk som en annen likning i settet gir.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Antall løsninger</strong>
+    <p>Et sett med tre likninger og tre ukjente har enten nøyaktig én løsning, ingen løsning eller uendelig mange løsninger. Gir eliminasjonen $0=0$, er det uendelig mange. Gir den $0=k$ med $k\\neq 0$, er det ingen.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Settet ser slik ut</th><th>Metode</th><th>Se</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Den siste likningen gir én ukjent direkte</td><td>Start nedenfra</td><td>Eksempel 1</td></tr>
+        <tr><td>To ukjente er uttrykt ved den tredje</td><td>Innsetting</td><td>Eksempel 2 og 5</td></tr>
+        <tr><td>Alle tre ukjente i alle likningene</td><td>Eliminer den samme ukjente fra to ulike par</td><td>Eksempel 3 og 8</td></tr>
+        <tr><td>Hver ukjent like mange ganger totalt</td><td>Legg sammen alle likningene</td><td>Eksempel 4</td></tr>
+        <tr><td>Rotete tall eller desimaltall</td><td>CAS i Del 2</td><td>Eksempel 7</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="tre-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Eliminasjon bevarer løsningsmengden</h5>
+  <p>Når vi legger sammen likninger, lager vi nye likninger. Vi må være sikre på at det nye settet har nøyaktig de samme løsningene som det gamle. Ellers kunne vi miste en løsning eller få med en falsk. For å vise det skriver vi hver likning som $V=h$, der $V$ er venstresiden, et uttrykk i $x$, $y$ og $z$, og $h$ er et tall. Settet er</p>
+  <div class="brok-math">$\\text{(1)}\\ \\ V_1=h_1\\qquad \\text{(2)}\\ \\ V_2=h_2\\qquad \\text{(3)}\\ \\ V_3=h_3$</div>
+  <p>Vi erstatter (2) med $V_2+k\\cdot V_1=h_2+k\\cdot h_1$, der $k$ er et tall. Vi kaller den nye likningen (2*). Likning (1) og (3) beholder vi uendret. Vi skal vise to ting.</p>
+  <p><strong>Det gamle settet gir det nye.</strong> Anta at $(x,y,z)$ passer i (1), (2) og (3). Da er $V_1=h_1$ og $V_2=h_2$ for disse tallene. Vi ganger den første med $k$ og legger til den andre. Like tall lagt til like tall gir like tall, så $V_2+k\\cdot V_1=h_2+k\\cdot h_1$. Altså passer $(x,y,z)$ også i (2*).</p>
+  <p><strong>Det nye settet gir det gamle.</strong> Anta at $(x,y,z)$ passer i (1), (2*) og (3). Da kan vi gå tilbake ved å trekke fra $k$ ganger (1):</p>
+  <div class="brok-math">$V_2=\\left(V_2+k\\cdot V_1\\right)-k\\cdot V_1=\\left(h_2+k\\cdot h_1\\right)-k\\cdot h_1=h_2$</div>
+  <p>Altså passer $(x,y,z)$ også i (2). De to settene har derfor nøyaktig de samme løsningene. Poenget er at operasjonen kan gjøres om. Det går fordi vi beholder (1) i settet, slik at vi kan bruke den til å komme tilbake.</p>
+  <p>Å gange begge sidene med et tall $k\\neq 0$ kan også gjøres om, fordi vi kan gange med $\\dfrac{1}{k}$ etterpå. Med $k=0$ går det ikke. Da blir likningen til $0=0$, og opplysningen er borte for godt. Derfor er multiplikasjon med $0$ ikke en lovlig operasjon.</p>
+  <h5>Hvorfor to ulike par og samme ukjent?</h5>
+  <p>Beviset forklarer også oppskriften. Lager vi (4) av (1) og (2), og (5) av (1) og (3), er settet (1), (4), (5) likeverdig med det opprinnelige. Alle tre opplysningene er fortsatt med. Bruker vi derimot (1) og (2) begge gangene, er (3) aldri brukt. Da kan vi finne tall som passer i (1) og (2), men ikke i (3).</p>
+  <p>Vi må fjerne den <em>samme</em> ukjente begge gangene. Fjerner vi $z$ fra ett par og $y$ fra et annet, får vi én likning med $x$ og $y$ og én med $x$ og $z$. Da er det fortsatt tre ukjente, og vi har ikke kommet nærmere.</p>
+  <h5>Tre plan i rommet</h5>
+  <p>En likning $ax+by+cz=d$, der ikke alle tallene $a$, $b$ og $c$ er $0$, beskriver et plan i rommet. Løsningene av settet er punktene som ligger på alle tre planene. Det gir disse mulighetene:</p>
+  <ul class="brok-list">
+    <li>Planene skjærer hverandre i ett punkt. Settet har nøyaktig én løsning.</li>
+    <li>Planene har en hel linje felles, som sidene i en oppslått bok. Da har settet uendelig mange løsninger, og én ukjent kan velges fritt. Eliminasjonen ender med $0=0$.</li>
+    <li>Planene faller sammen. Da er alle tre likningene den samme, og to ukjente kan velges fritt.</li>
+    <li>Det finnes ikke noe punkt som ligger på alle tre. To av planene kan være parallelle, eller planene kan skjære hverandre parvis langs tre parallelle linjer, som sidene i et telt. Eliminasjonen ender med en usann likning, for eksempel $0=2$.</li>
+  </ul>
+  <p>Dette forklarer hvorfor vi sier at vi trenger tre likninger som <em>hver sier noe nytt</em>. To plan som ikke er parallelle, skjærer hverandre langs en linje. Først et tredje plan som skjærer denne linjen, plukker ut ett enkelt punkt.</p>
+</section>
+
+<section class="brok-section" id="tre-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs settet (1) $x+2y-z=3$, (2) $y+3z=11$ og (3) $z=3$.</p>
+    <p><em>Tenk slik:</em> Settet er trappet. Den nederste likningen gir $z$, den midterste har bare $y$ og $z$. Vi starter nedenfra.</p>
+    <div class="brok-math">$\\text{(3)}:\\ z=3$</div>
+    <div class="brok-math">$\\text{(2)}:\\ y+3\\cdot 3=11\\ \\Rightarrow\\ y=2$</div>
+    <div class="brok-math">$\\text{(1)}:\\ x+2\\cdot 2-3=3\\ \\Rightarrow\\ x+1=3\\ \\Rightarrow\\ x=2$</div>
+    <p>Kontroll i (1): $2+4-3=3$. I (2): $2+9=11$.</p>
+    <p><strong>Svar:</strong> $(x,y,z)=(2,2,3)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs settet $a+b+c=20$, $a=2b$ og $c=b+4$.</p>
+    <p><em>Tenk slik:</em> Både $a$ og $c$ er uttrykt ved $b$. Setter vi uttrykkene inn i den første likningen, står bare $b$ igjen.</p>
+    <div class="brok-math">$2b+b+(b+4)=20\\ \\Rightarrow\\ 4b+4=20\\ \\Rightarrow\\ 4b=16\\ \\Rightarrow\\ b=4$</div>
+    <div class="brok-math">$a=2\\cdot 4=8\\qquad c=4+4=8$</div>
+    <p>Kontroll: $8+4+8=20$.</p>
+    <p><strong>Svar:</strong> $a=8$, $b=4$ og $c=8$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Løs settet (1) $x+y+z=4$, (2) $x-y+2z=9$ og (3) $2x+y-z=0$.</p>
+    <p><em>Tenk slik:</em> Alle ukjente står i alle likningene. I (1) og (3) har $z$ motsatte tall foran seg, så vi fjerner $z$. Det andre paret må inneholde (2).</p>
+    <div class="brok-math">$\\text{(1)}+\\text{(3)}:\\ 3x+2y=4\\qquad \\text{(4)}$</div>
+    <div class="brok-math">$2\\cdot\\text{(3)}:\\ 4x+2y-2z=0$</div>
+    <div class="brok-math">$2\\cdot\\text{(3)}+\\text{(2)}:\\ 5x+y=9\\qquad \\text{(5)}$</div>
+    <p>Nå har vi to likninger med to ukjente. Fra (5) er $y=9-5x$. Innsetting i (4) gir</p>
+    <div class="brok-math">$3x+2(9-5x)=4\\ \\Rightarrow\\ 3x+18-10x=4\\ \\Rightarrow\\ -7x=-14\\ \\Rightarrow\\ x=2$</div>
+    <div class="brok-math">$y=9-5\\cdot 2=-1\\qquad \\text{(1)}:\\ z=4-2-(-1)=3$</div>
+    <p>Kontroll: (1) $2-1+3=4$, (2) $2+1+6=9$ og (3) $4-1-3=0$.</p>
+    <p><strong>Svar:</strong> $(x,y,z)=(2,-1,3)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs settet (1) $a+b=9$, (2) $b+c=11$ og (3) $a+c=12$.</p>
+    <p><em>Tenk slik:</em> Hver ukjent står i nøyaktig to av likningene. Legger vi sammen alt, får vi $2$ ganger summen av de ukjente.</p>
+    <div class="brok-math">$\\text{(1)}+\\text{(2)}+\\text{(3)}:\\ 2a+2b+2c=32\\ \\Rightarrow\\ a+b+c=16$</div>
+    <div class="brok-math">$c=16-(a+b)=16-9=7\\qquad a=16-(b+c)=16-11=5\\qquad b=16-(a+c)=16-12=4$</div>
+    <p>Kontroll: $5+4=9$, $4+7=11$ og $5+7=12$.</p>
+    <p><strong>Svar:</strong> $a=5$, $b=4$ og $c=7$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> En kino solgte $50$ billetter én kveld. Voksenbilletten kostet $120$ kr, barnebilletten $60$ kr og honnørbilletten $80$ kr. Inntekten var $4400$ kr, og det ble solgt dobbelt så mange barnebilletter som honnørbilletter. Hvor mange billetter av hver type ble solgt?</p>
+    <p><em>Tenk slik:</em> Tre ukjente, $v$, $b$ og $h$, og tre opplysninger. Den siste opplysningen gir $b$ uttrykt ved $h$, så innsetting er naturlig.</p>
+    <div class="brok-math">$v+b+h=50\\qquad 120v+60b+80h=4400\\qquad b=2h$</div>
+    <p>Med $b=2h$ gir den første likningen $v=50-3h$. Vi setter inn i den andre:</p>
+    <div class="brok-math">$120(50-3h)+60\\cdot 2h+80h=4400$</div>
+    <div class="brok-math">$6000-360h+120h+80h=4400\\ \\Rightarrow\\ -160h=-1600\\ \\Rightarrow\\ h=10$</div>
+    <div class="brok-math">$b=2\\cdot 10=20\\qquad v=50-3\\cdot 10=20$</div>
+    <p>Kontroll: $20+20+10=50$ billetter og $2400+1200+800=4400$ kr.</p>
+    <p><strong>Svar:</strong> Kinoen solgte $20$ voksenbilletter, $20$ barnebilletter og $10$ honnørbilletter.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Finn alle løsningene av settet (1) $x+y+z=3$, (2) $2x+2y+2z=6$ og (3) $x-y=0$.</p>
+    <p><em>Tenk slik:</em> Se etter likninger som sier det samme. Likning (2) er (1) ganget med $2$.</p>
+    <p>Eliminasjonen avslører det: $\\text{(2)}-2\\cdot\\text{(1)}$ gir $0=0$. Det er bare to ulike opplysninger igjen. Vi lar $x=t$, der $t$ kan være et hvilket som helst tall.</p>
+    <div class="brok-math">$\\text{(3)}:\\ y=x=t\\qquad \\text{(1)}:\\ z=3-x-y=3-2t$</div>
+    <p>For $t=1$ får vi $(1,1,1)$, og for $t=0$ får vi $(0,0,3)$. Begge passer i alle tre likningene. Geometrisk er (1) og (2) samme plan, og det skjærer planet (3) langs en linje.</p>
+    <p><strong>Svar:</strong> Settet har uendelig mange løsninger, $(x,y,z)=(t,\\,t,\\,3-2t)$ for alle tall $t$.</p>
+  </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En butikk blander $10$ kg nøtter av tre slag: mandler til $180$ kr/kg, cashewnøtter til $220$ kr/kg og hasselnøtter til $140$ kr/kg. Blandingen skal være verdt $180$ kr/kg, og vekten av mandler skal være lik vekten av de to andre slagene til sammen. Hvor mange kilogram av hvert slag trengs?</p>
+    <p><em>Tenk slik:</em> La $m$, $c$ og $h$ være antall kilogram. Prisen for hele blandingen er $10\\cdot 180=1800$ kr. Vi setter opp settet. Den tredje likningen gir $m$ uttrykt ved $c$ og $h$, så vi løser med innsetting.</p>
+    <div class="brok-math">$m+c+h=10\\qquad 180m+220c+140h=1800\\qquad m=c+h$</div>
+    <p>Innsetting av $m=c+h$ i den første likningen gir $2m=10$, så $m=5$ og $c+h=5$. Den andre likningen gir da $220c+140h=900$. Med $h=5-c$ blir det $80c+700=900$, altså $c=2{,}5$.</p>
+    <p>Kontroll: $5+2{,}5+2{,}5=10$ og $900+550+350=1800$.</p>
+    <p><strong>Svar:</strong> Butikken trenger $5$ kg mandler, $2{,}5$ kg cashewnøtter og $2{,}5$ kg hasselnøtter.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Undersøk settet (1) $x+y+z=2$, (2) $x+2y+3z=5$ og (3) $2x+3y+4z=9$. Hva skjer hvis høyresiden i (3) er $7$ i stedet for $9$?</p>
+    <p><em>Tenk slik:</em> Vi eliminerer $x$ med (1) i begge parene. Om alle ukjente forsvinner, forteller det som står igjen hvor mange løsninger det er.</p>
+    <div class="brok-math">$\\text{(2)}-\\text{(1)}:\\ y+2z=3\\qquad \\text{(4)}$</div>
+    <div class="brok-math">$\\text{(3)}-2\\cdot\\text{(1)}:\\ y+2z=5\\qquad \\text{(5)}$</div>
+    <div class="brok-math">$\\text{(5)}-\\text{(4)}:\\ 0=2$</div>
+    <p>Likningen $0=2$ er usann for alle tall. Settet har ingen løsning. Grunnen ser vi hvis vi legger sammen (1) og (2): Da får vi $2x+3y+4z=7$. Likning (3) sier at det samme uttrykket er $9$. Det går ikke. Geometrisk skjærer planene hverandre parvis langs tre parallelle linjer, som i et telt.</p>
+    <p>Med $7$ på høyresiden gir $\\text{(3)}-2\\cdot\\text{(1)}$ likningen $y+2z=3$, altså det samme som (4). Da gir $\\text{(5)}-\\text{(4)}$ likningen $0=0$. Vi lar $z=t$. Da er $y=3-2t$ og $x=2-y-z=2-(3-2t)-t=t-1$.</p>
+    <p>Kontroll i (2): $(t-1)+2(3-2t)+3t=5$. I den nye (3): $2(t-1)+3(3-2t)+4t=7$.</p>
+    <p><strong>Svar:</strong> Med $9$ har settet ingen løsning. Med $7$ har det uendelig mange løsninger, $(x,y,z)=(t-1,\\,3-2t,\\,t)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Grafen til $f(x)=ax^2+bx+c$ går gjennom punktene $(-1,8)$, $(1,2)$ og $(2,5)$. Finn $a$, $b$ og $c$.</p>
+    <p><em>Tenk slik:</em> Hvert punkt gir én likning, fordi $f(x)$ skal være lik $y$-verdien. De ukjente er $a$, $b$ og $c$, ikke $x$.</p>
+    <div class="brok-math">$\\text{(1)}\\ \\ f(-1)=a-b+c=8\\qquad \\text{(2)}\\ \\ f(1)=a+b+c=2\\qquad \\text{(3)}\\ \\ f(2)=4a+2b+c=5$</div>
+    <div class="brok-math">$\\text{(2)}-\\text{(1)}:\\ 2b=-6\\ \\Rightarrow\\ b=-3$</div>
+    <div class="brok-math">$\\text{(3)}-\\text{(2)}:\\ 3a+b=3\\ \\Rightarrow\\ 3a-3=3\\ \\Rightarrow\\ a=2$</div>
+    <div class="brok-math">$\\text{(2)}:\\ 2-3+c=2\\ \\Rightarrow\\ c=3$</div>
+    <p>Kontroll: $f(-1)=2+3+3=8$ og $f(2)=8-6+3=5$. Begge subtraksjonene fjernet $c$, og den første fjernet $a$ også. Slike sett er temaet i 5D.</p>
+    <p><strong>Svar:</strong> $a=2$, $b=-3$ og $c=3$, altså $f(x)=2x^2-3x+3$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="tre-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\\neq$ betyr her at sidene ikke er like for alle verdier av variablene. Derfor prøver vi med tall når vi vil vise at en omforming er gal.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å fjerne ulike ukjente fra de to parene.</strong></p>
+    <p>I eksempel 3 fjernet vi $z$ to ganger. Fjerner du $z$ fra (1) og (3), men $y$ fra (1) og (2), får du $3x+2y=4$ og $2x+3z=13$. Det er to likninger med tre ukjente, og du står fast. Bestem deg for én ukjent før du begynner.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å bruke det samme paret to ganger.</strong></p>
+    <p>I eksempel 3 gir (1) + (3) likningen $3x+2y=4$. Lager du den andre likningen som $2\\cdot\\text{(1)}+2\\cdot\\text{(3)}$, får du $6x+4y=8$. Den sier det samme, og (2) er aldri brukt. Senere ender du med $0=0$ og tror feilaktig at settet har uendelig mange løsninger.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: fortegnsfeil når du trekker fra.</strong></p>
+    <div class="brok-math">$(x+y+z)-(x-y+2z)\\neq 2y+z$</div>
+    <p>Minus foran parentesen skifter fortegn på <em>alle</em> leddene. Riktig er $2y-z$. Prøv med $y=0$ og $z=1$: Venstresiden blir $-1$, men $2y+z$ blir $1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å gange bare venstresiden.</strong></p>
+    <div class="brok-math">$2\\cdot\\text{(2)}:\\ 2x-2y+4z=9\\qquad \\text{(galt)}$</div>
+    <p>Begge sidene skal ganges med samme tall. Riktig er $2x-2y+4z=18$. Løsningen $(2,-1,3)$ fra eksempel 3 gir $18$ på venstresiden, ikke $9$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å tolke $0=0$ som at løsningen er $0$.</strong></p>
+    <p>Når alle ukjente forsvinner og det står $0=0$, betyr det at en likning ikke sa noe nytt. Settet har da uendelig mange løsninger, ikke løsningen $x=y=z=0$. Står det $0=2$, har settet ingen løsning.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å kontrollere i bare én likning.</strong></p>
+    <p>Tallene $(3,0,1)$ passer i likning (1) i eksempel 3, fordi $3+0+1=4$. Men i (2) gir de $3-0+2=5$, ikke $9$. En løsning må passe i alle tre likningene. Sett alltid inn i alle tre til slutt.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="tre-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> På Del 1 er tallene valgt slik at eliminasjonen går greit for hånd, som i eksempel 3, 5 og 9. Nummerer likningene, skriv hva du kombinerer, og kontroller i alle tre likningene til slutt.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Eliminer den samme ukjente fra to par av likninger, slik at du får to likninger med to ukjente, som i eksempel 3. Står én ukjent alene, som $m=c+h$ i eksempel 7, setter du den inn først. Kontroller alle tre likningene med kalkulatoren.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> Med desimaltall eller store tall er CAS raskest. Det viktigste arbeidet er fortsatt ditt: å velge ukjente, sette opp settet riktig og tolke svaret.</p>
+  <ul class="brok-list">
+    <li><code>Løs({x+y+z=4, x-y+2z=9, 2x+y-z=0},{x,y,z})</code> i GeoGebra CAS gir $\\{\\{x=2,\\ y=-1,\\ z=3\\}\\}$.</li>
+    <li><code>Løs({m+c+h=10, 180m+220c+140h=1800, m=c+h},{m,c,h})</code> gir $m=5$, $c=\\dfrac{5}{2}$ og $h=\\dfrac{5}{2}$, som i eksempel 7.</li>
+    <li><code>Løs({x+y+z=2, x+2y+3z=5, 2x+3y+4z=9},{x,y,z})</code> gir en tom liste $\\{\\}$. Settet har ingen løsning.</li>
+    <li>Har settet uendelig mange løsninger, står en av de ukjente igjen i svaret, for eksempel $z$. Da kan den velges fritt.</li>
+  </ul>
+  <p><strong>Python.</strong> Når vi vet at svaret er små hele tall, kan vi la programmet prøve alle kombinasjoner. Programmet bruker (1) til å regne ut $z$ og prøver de to andre likningene i eksempel 3.</p>
+  <pre><code>for x in range(-5, 6):
+    for y in range(-5, 6):
+        z = 4 - x - y
+        if x - y + 2*z == 9 and 2*x + y - z == 0:
+            print(x, y, z)
+# 2 -1 3</code></pre>
+  <p>Det neste programmet gjør det samme som vi gjør for hånd. For hver likning $i$ deler det på tallet foran ukjent nummer $i$ og bruker likningen til å fjerne den ukjente fra de to andre. Hver rad inneholder tallene foran $m$, $c$ og $h$ og høyresiden i eksempel 7. <code>Fraction</code> regner med eksakte brøker.</p>
+  <pre><code>from fractions import Fraction
+
+rader = [[1, 1, 1, 10],
+         [180, 220, 140, 1800],
+         [1, -1, -1, 0]]
+rader = [[Fraction(t) for t in rad] for rad in rader]
+
+for i in range(3):
+    p = rader[i][i]
+    rader[i] = [t / p for t in rader[i]]
+    for j in range(3):
+        if j != i:
+            k = rader[j][i]
+            rader[j] = [u - k * v for u, v in zip(rader[j], rader[i])]
+
+for rad in rader:
+    print(rad[3])
+# 5
+# 5/2
+# 5/2</code></pre>
+  <p>Programmet forutsetter at tallet $p$ aldri blir $0$. Blir det det, må likningene byttes om først. Har settet ikke nøyaktig én løsning, deler programmet før eller senere på $0$ og stopper med en feilmelding.</p>
+</section>
+
+<section class="brok-section" id="tre-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er $(1,1,2)$ en løsning av settet $x+y+z=4$, $x-y+2z=4$ og $2x+y-z=1$?</span></summary>
+    <div class="brok-sjekk-svar">Ja. Tallene passer i alle tre: $1+1+2=4$, $1-1+4=4$ og $2+1-2=1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs settet $a+b=7$, $b+c=9$ og $a+c=8$.</span></summary>
+    <div class="brok-sjekk-svar">Summen av alle tre gir $2(a+b+c)=24$, så $a+b+c=12$. Da er $c=12-7=5$, $a=12-9=3$ og $b=12-8=4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: «(1) $x+y+z=4$ minus (2) $x-y+2z=9$ gir $2y+z=-5$.»</span></summary>
+    <div class="brok-sjekk-svar">Minus foran (2) skal skifte fortegn på $2z$ også. Riktig er $2y-z=-5$. Løsningen $(2,-1,3)$ passer: $-2-3=-5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvilken metode passer best for settet $p=q+2$, $r=2q$ og $p+q+r=18$? Løs det.</span></summary>
+    <div class="brok-sjekk-svar">Innsetting, fordi $p$ og $r$ er uttrykt ved $q$. Da blir $(q+2)+q+2q=18$, altså $4q=16$ og $q=4$. Dermed er $p=6$ og $r=8$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Under eliminasjonen ender du med $0=3$. Hva betyr det for settet, og hva betyr det for de tre planene?</span></summary>
+    <div class="brok-sjekk-svar">Likningene motsier hverandre, så settet har ingen løsning. Det finnes ikke noe punkt som ligger på alle tre planene.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvorfor er det lov å gange en likning med $3$, men ikke med $0$?</span></summary>
+    <div class="brok-sjekk-svar">Ganging med $3$ kan gjøres om ved å gange med $\\dfrac{1}{3}$, så løsningsmengden er den samme. Ganging med $0$ gjør likningen til $0=0$. Da er opplysningen borte, og settet kan få flere løsninger enn før.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="tre-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.16">Oppgave 5.16</a></td><td>Innsetting når $x$ og $z$ er uttrykt ved $y$, som i eksempel 2</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.17">Oppgave 5.17</a></td><td>Fruktpriser med summetrikset</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.18">Oppgave 5.18</a></td><td>Tre ukjente med brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.19">Oppgave 5.19</a></td><td>Sett opp et sett fra en tekst om poeng</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.20">Oppgave 5.20</a></td><td>Symmetrisk sett, som i eksempel 4</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.21">Oppgave 5.21</a></td><td>Eliminasjon av den samme ukjente to ganger, som i eksempel 3</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.22">Oppgave 5.22</a></td><td>Uendelig mange eller ingen løsninger, tolket som plan</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5C.8">Ekstraøving 1 (5C.8)</a></td><td>Del 1: Tre ukjente med innsetting</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5C.9">Ekstraøving 2 (5C.9)</a></td><td>Del 1: Billettsalg med tre billettyper</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5C.10">Ekstraøving 3 (5C.10)</a></td><td>Del 1: Parameter som avgjør antall løsninger</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 5C har $4$ spørsmål. Til øveprøven: <a href="/oppgaver/kap5/5OP#oppgave-5.OP2">Oppgave 2</a> i øveprøven øver på å eliminere en ukjent for hånd.</p>
+</section>
+
+<section class="brok-section" id="tre-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Steg</th><th>Eksempel 3</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Nummerer og velg ukjent som skal bort</td><td>$z$</td></tr>
+        <tr><td>Første par</td><td>$\\text{(1)}+\\text{(3)}$: $3x+2y=4$</td></tr>
+        <tr><td>Andre par, med den samme ukjente borte</td><td>$2\\cdot\\text{(3)}+\\text{(2)}$: $5x+y=9$</td></tr>
+        <tr><td>Løs to likninger med to ukjente</td><td>$x=2$, $y=-1$</td></tr>
+        <tr><td>Finn den siste ukjente og kontroller</td><td>$z=3$, sjekk i alle tre</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>En løsning er tre tall som passer i alle tre likningene.</li>
+    <li>Lovlige operasjoner kan gjøres om. Derfor endrer de ikke løsningsmengden.</li>
+    <li>Fjern den samme ukjente fra to ulike par, slik at alle tre likningene blir brukt.</li>
+    <li>$0=0$ gir uendelig mange løsninger, og $0=k$ med $k\\neq 0$ gir ingen.</li>
+  </ul>
+  <p>I eksempel 9 var de ukjente tallene $a$, $b$ og $c$ i en andregradsfunksjon. Det er hovedtemaet i neste delkapittel, <a href="/oppgaver/kap5/5D">5D Andregradsmodeller og polynomer</a>. Der ser vi hvorfor tre punkter bestemmer en parabel, og hvordan nullpunkter og toppunkt gjør regningen kortere.</p>
+</section>
+`;export{e as default};

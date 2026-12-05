@@ -1,0 +1,451 @@
+var e=`<p class="brok-lead">Nesten all algebra i 1T starter med at et uttrykk skal skrives kortere uten at verdien endres. Det gjør du med to grep: å trekke sammen like ledd og å gange ut parenteser. Begge bygger på regnereglene fra 1A, og du trenger dem i kvadratsetningene, i faktorisering og når du løser likninger i kapittel 3.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#fu-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#fu-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#fu-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#fu-setninger" class="brok-nav-card"><span>4</span>Reglene</a>
+  <a href="#fu-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#fu-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#fu-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#fu-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fu-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#fu-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#fu-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="fu-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å skille mellom ledd og faktorer, og å kjenne igjen like ledd</li>
+    <li>å trekke sammen like ledd og forklare hvorfor bare like ledd kan trekkes sammen</li>
+    <li>å gange et tall eller et uttrykk inn i en parentes, også når det står minus foran</li>
+    <li>å gange ut to og tre parenteser og å løse opp parenteser inni parenteser</li>
+    <li>å begrunne reglene med den distributive loven og med areal</li>
+    <li>å kontrollere svaret med et tall, og å vite hvorfor en slik kontroll ikke er et bevis</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fu-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Fortegnsreglene: minus ganger minus gir pluss, og minus ganger pluss gir minus. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Regnerekkefølgen: parenteser først, så potenser, så ganging og deling, til slutt pluss og minus. Se også <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Potensregelen $x\\cdot x=x^2$ og $x^2\\cdot x=x^3$. Se <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fu-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>En bokstav i et algebraisk uttrykk står for et tall. Vi vet ikke hvilket, men vi vet at det følger de vanlige regnereglene. Å <strong>forenkle</strong> et uttrykk betyr å skrive det kortere, slik at det har samme verdi for alle tall du kan sette inn for bokstaven.</p>
+  <h5>Ledd og faktorer</h5>
+  <p>I uttrykket $5x-7+3x+12$ er det fire <strong>ledd</strong>: $5x$, $-7$, $3x$ og $12$. Ledd er de delene som står med pluss eller minus mellom seg, og fortegnet foran hører med til leddet. Inni et ledd står <strong>faktorer</strong> som ganges med hverandre. Leddet $5x$ har faktorene $5$ og $x$. Tallfaktoren foran bokstavene kaller vi <strong>koeffisienten</strong>.</p>
+  <p>Pluss og minus inni en parentes deler ikke opp uttrykket utenfor. I $7-3(x-2)+2x$ er det tre ledd: $7$, $-3(x-2)$ og $2x$. Når det ikke står noe tall foran bokstavene, er koeffisienten $1$ eller $-1$. Leddet $b$ betyr $1\\cdot b$, og $-ab$ betyr $-1\\cdot ab$.</p>
+  <h5>Like ledd</h5>
+  <p><strong>Like ledd</strong> har nøyaktig samme bokstavdel, med de samme potensene. Leddene $5x$ og $3x$ er like, og det er også $4ab$ og $-ba$, fordi $ba=ab$. Leddene $x^2$ og $x$ er ikke like. Like ledd trekker du sammen ved å legge sammen koeffisientene:</p>
+  <div class="brok-math">$5x-7+3x+12=(5x+3x)+(-7+12)=8x+5$</div>
+  <p>Du kan tenke på $x$ som en enhet, omtrent som «kroner». Fem kroner og tre kroner er åtte kroner. Men fem kroner og tre kvadratmeter blir ikke åtte av noe. Slik er det også med $x$ og $x^2$.</p>
+  <h5>Å gange inn i en parentes</h5>
+  <p>Står det en faktor foran en parentes, ganger du faktoren med <em>hvert</em> ledd inni parentesen. Fortegnet foran faktoren følger med:</p>
+  <div class="brok-math">$3(x+4)=3x+12 \\qquad -4(x-2)=-4x+8 \\qquad 3x(2x-1)=6x^2-3x$</div>
+  <p>Et minustegn alene foran en parentes betyr $-1$ ganger parentesen. Da skifter alle leddene inni fortegn: $-(x-5)=-x+5$. Nå kan vi forenkle uttrykket fra i stad:</p>
+  <div class="brok-math">$7-3(x-2)+2x=7-3x+6+2x=13-x$</div>
+  <h5>Å gange to parenteser</h5>
+  <p>Når to parenteser ganges, må hvert ledd i den første ganges med hvert ledd i den andre. Med to ledd i hver parentes blir det fire produkter. Etterpå trekker du sammen like ledd:</p>
+  <div class="brok-math">$(x+2)(x+5)=x\\cdot x+x\\cdot 5+2\\cdot x+2\\cdot 5=x^2+5x+2x+10=x^2+7x+10$</div>
+  <p>Midtleddene $5x$ og $2x$ er like ledd. De trekkes sammen til $7x$. Tenker du på $x+2$ og $x+5$ som sidene i et rektangel, er de fire produktene arealene av fire delrektangler.</p>
+  <figure class="fm-figur" id="fig-2A-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-labelledby="t-2A-2 d-2A-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-2A-2">Arealmodell for (x + 2)(x + 5)</title>
+<desc id="d-2A-2">Et rektangel med høyde x + 2 og bredde x + 5, delt i fire deler. Øverst til venstre et blått kvadrat med areal x². Øverst til høyre et oransje rektangel med areal 5x, nederst til venstre et oransje rektangel med areal 2x, og nederst til høyre et grønt rektangel med areal 10. Under står (x + 2)(x + 5) = x² + 5x + 2x + 10 = x² + 7x + 10. De to oransje delene er like ledd, og 5x + 2x = 7x.</desc>
+<path d="M120 44 L232 44 L232 156 L120 156 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176" y="107" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan font-size="16" dy="-8">2</tspan></text>
+<path d="M232 44 L342 44 L342 156 L232 156 Z" fill="#D55E00" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="287" y="107" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">5<tspan font-style="italic">x</tspan></text>
+<path d="M120 156 L232 156 L232 200 L120 200 Z" fill="#D55E00" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176" y="185" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-style="italic">x</tspan></text>
+<path d="M232 156 L342 156 L342 200 L232 200 Z" fill="#009E73" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="287" y="185" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">10</text>
+<path d="M120 44 L342 44 L342 200 L120 200 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="232" y1="44" x2="232" y2="200" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="120" y1="156" x2="342" y2="156" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="120" y1="30" x2="232" y2="30" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="120" y1="25" x2="120" y2="35" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="232" y1="25" x2="232" y2="35" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="176" y="21" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<line x1="232" y1="30" x2="342" y2="30" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="232" y1="25" x2="232" y2="35" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="342" y1="25" x2="342" y2="35" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="287" y="21" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<line x1="106" y1="44" x2="106" y2="156" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="101" y1="44" x2="111" y2="44" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="101" y1="156" x2="111" y2="156" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="87.72" y="105.4" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<line x1="106" y1="156" x2="106" y2="200" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="101" y1="156" x2="111" y2="156" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="101" y1="200" x2="111" y2="200" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="87" y="183.4" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">2</text>
+<text x="240" y="240" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">(<tspan font-style="italic">x</tspan> + 2)(<tspan font-style="italic">x</tspan> + 5) = <tspan font-style="italic">x</tspan><tspan font-size="16" dy="-7.6">2</tspan><tspan dy="7.6"> + 5</tspan><tspan font-style="italic">x</tspan> + 2<tspan font-style="italic">x</tspan> + 10</text>
+<text x="240" y="268" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">= <tspan font-style="italic">x</tspan><tspan font-size="16" dy="-7.6">2</tspan><tspan dy="7.6"> + 7</tspan><tspan font-style="italic">x</tspan> + 10</text>
+<text x="240" y="298" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">De oransje delene er like ledd: 5<tspan font-style="italic">x</tspan> + 2<tspan font-style="italic">x</tspan> = 7<tspan font-style="italic">x</tspan></text>
+</svg>
+    <figcaption>De fire delene gir fire produkter. De to oransje er like ledd: $5x+2x=7x$.</figcaption>
+  </figure>
+  <h5>Parenteser inni parenteser</h5>
+  <p>Står det en parentes inni en annen, løser du opp den innerste først, slik regnerekkefølgen sier. Trekk sammen før du går videre, så blir hvert nytt uttrykk kortere:</p>
+  <div class="brok-math">$2[x-3(x-1)]=2[x-3x+3]=2[-2x+3]=-4x+6$</div>
+  <p>Har du tre parenteser etter hverandre, ganger du ut to av dem først og ganger resultatet med den tredje. Rekkefølgen spiller ingen rolle for svaret.</p>
+  <h5>Kontroll med et tall</h5>
+  <p>Når du har forenklet, kan du sette inn et tall i både det opprinnelige uttrykket og svaret. Med $x=3$ får du $(3+2)(3+5)=40$ og $3^2+7\\cdot 3+10=40$. Velg gjerne $x=3$ eller et annet tall som ikke er $0$, $1$ eller $2$. For de tre tallene skjuler flere vanlige feil seg, og i «Hvorfor stemmer det?» ser du hvorfor.</p>
+</section>
+
+<section class="brok-section" id="fu-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler og setninger</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Distributiv lov</strong>
+    <div class="brok-math">$a(b+c)=ab+ac$</div>
+    <strong>Like ledd</strong>
+    <div class="brok-math">$px+qx=(p+q)x$</div>
+    <strong>Minus foran parentes</strong>
+    <div class="brok-math">$-(b+c)=-b-c \\qquad -(b-c)=-b+c$</div>
+    <strong>To parenteser</strong>
+    <div class="brok-math">$(a+b)(c+d)=ac+ad+bc+bd$</div>
+    <p>Reglene gjelder for alle reelle tall $a$, $b$, $c$, $d$, $p$, $q$ og $x$.</p>
+  </div>
+  <p>En likhet som er sann for alle verdier av bokstavene, kaller vi en <strong>identitet</strong>. Når du forenkler, skriver du en kjede av identiteter. Derfor har det opprinnelige og det forenklede uttrykket alltid samme verdi. Et forenklet uttrykk er ikke en løsning på en likning. Det er det samme uttrykket, bare skrevet kortere.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Hva ser du?</th><th>Hva gjør du?</th><th>Eksempel</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Flere ledd med samme bokstavdel</td><td>Legg sammen koeffisientene</td><td>$6a+2b-4a-5b=2a-3b$</td></tr>
+        <tr><td>Tall eller uttrykk foran parentes</td><td>Gang med hvert ledd</td><td>$-2(x-4)=-2x+8$</td></tr>
+        <tr><td>Bare minus foran parentes</td><td>Skift fortegn på alle ledd</td><td>$-(x-5)=-x+5$</td></tr>
+        <tr><td>To parenteser</td><td>Fire produkter, så like ledd</td><td>$(x+1)(x+3)=x^2+4x+3$</td></tr>
+        <tr><td>Parentes inni parentes</td><td>Innerste først</td><td>$2[x-3(x-1)]=-4x+6$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Når en parentes ganges med seg selv, som i $(x+4)(x+4)$, kan du bruke kvadratsetningene i <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a> som snarvei. Du kommer også i mål ved å gange ut ledd for ledd.</p>
+</section>
+
+<section class="brok-section" id="fu-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Den distributive loven</h5>
+  <p>Når $a$ er et naturlig tall, betyr $a(b+c)$ at vi legger sammen $b+c$ med seg selv $a$ ganger. Med $a=3$ får vi</p>
+  <div class="brok-math">$3(b+c)=(b+c)+(b+c)+(b+c)=(b+b+b)+(c+c+c)=3b+3c$</div>
+  <p>I midten har vi bare byttet rekkefølgen på leddene, og det er lov i en sum. Når $a$, $b$ og $c$ er positive tall, kan vi også bruke areal. Et rektangel med høyde $a$ og bredde $b+c$ har arealet $a(b+c)$. Deler vi det med en loddrett strek, får vi to rektangler med arealene $ab$ og $ac$. Hele arealet er summen av delene. Derfor er $a(b+c)=ab+ac$.</p>
+  <figure class="fm-figur" id="fig-2A-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 298" role="img" aria-labelledby="t-2A-1 d-2A-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-2A-1">Distributiv lov og to parenteser som areal</title>
+<desc id="d-2A-1">To rektangler. Det venstre har høyde a og bredde b + c. Det er delt i et blått rektangel med areal ab og et oransje med areal ac. Under står a(b + c) = ab + ac. Det høyre har høyde a + b og bredde c + d. Det er delt i fire rektangler med arealene ac, ad, bc og bd. Under står (a + b)(c + d) = ac + ad + bc + bd. I begge er hele arealet lik summen av delene.</desc>
+<text x="116" y="22" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Distributiv lov</text>
+<text x="352" y="22" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">To parenteser</text>
+<path d="M44 76 L144 76 L144 172 L44 172 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M144 76 L220 76 L220 172 L144 172 Z" fill="#D55E00" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44 76 L220 76 L220 172 L44 172 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="144" y1="76" x2="144" y2="172" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="44" y1="62" x2="144" y2="62" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="44" y1="57" x2="44" y2="67" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="144" y1="57" x2="144" y2="67" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="94" y="53" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<line x1="144" y1="62" x2="220" y2="62" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="144" y1="57" x2="144" y2="67" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="220" y1="57" x2="220" y2="67" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="182" y="53" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">c</tspan></text>
+<line x1="30" y1="76" x2="30" y2="172" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="25" y1="76" x2="35" y2="76" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="25" y1="172" x2="35" y2="172" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="10.78" y="129.4" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<text x="94" y="131" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">ab</tspan></text>
+<text x="182" y="131" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">ac</tspan></text>
+<text x="132" y="212" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan>(<tspan font-style="italic">b</tspan> + <tspan font-style="italic">c</tspan>) = <tspan font-style="italic">ab</tspan> + <tspan font-style="italic">ac</tspan></text>
+<path d="M262 76 L366 76 L366 164 L262 164 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="314" y="127" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">ac</tspan></text>
+<path d="M366 76 L438 76 L438 164 L366 164 Z" fill="#D55E00" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="402" y="127" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">ad</tspan></text>
+<path d="M262 164 L366 164 L366 222 L262 222 Z" fill="#009E73" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="314" y="200" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">bc</tspan></text>
+<path d="M366 164 L438 164 L438 222 L366 222 Z" fill="#CC79A7" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="402" y="200" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">bd</tspan></text>
+<path d="M262 76 L438 76 L438 222 L262 222 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="366" y1="76" x2="366" y2="222" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="262" y1="164" x2="438" y2="164" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="262" y1="62" x2="366" y2="62" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="262" y1="57" x2="262" y2="67" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="366" y1="57" x2="366" y2="67" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="314" y="53" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">c</tspan></text>
+<line x1="366" y1="62" x2="438" y2="62" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="366" y1="57" x2="366" y2="67" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="438" y1="57" x2="438" y2="67" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="402" y="53" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">d</tspan></text>
+<line x1="248" y1="76" x2="248" y2="164" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="243" y1="76" x2="253" y2="76" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="243" y1="164" x2="253" y2="164" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="228.78" y="125.4" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<line x1="248" y1="164" x2="248" y2="222" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="243" y1="164" x2="253" y2="164" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="243" y1="222" x2="253" y2="222" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="229.8" y="198.4" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="350" y="254" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">(<tspan font-style="italic">a</tspan> + <tspan font-style="italic">b</tspan>)(<tspan font-style="italic">c</tspan> + <tspan font-style="italic">d</tspan>)</text>
+<text x="350" y="280" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">= <tspan font-style="italic">ac</tspan> + <tspan font-style="italic">ad</tspan> + <tspan font-style="italic">bc</tspan> + <tspan font-style="italic">bd</tspan></text>
+</svg>
+    <figcaption>Hele arealet er lik summen av delene: $a(b+c)=ab+ac$ og $(a+b)(c+d)=ac+ad+bc+bd$.</figcaption>
+  </figure>
+  <p>For negative tall og desimaltall kan vi ikke tegne eller telle på samme måte. I matematikken er den distributive loven derfor en av grunnreglene for de reelle tallene. Opptellingen og figuren viser at det er en rimelig grunnregel. Alt annet på denne siden kan vi utlede fra den.</p>
+  <h5>Hvorfor bare like ledd kan trekkes sammen</h5>
+  <p>Leser vi den distributive loven baklengs, får vi regelen for like ledd: $5x+3x=(5+3)x=8x$. Det virker fordi $x$ er en felles faktor i begge leddene. I $x^2+x$ er det ingen slik felles faktor som gir ett ledd av samme type. Uttrykket kan ikke skrives som $2x$, $2x^2$ eller $x^3$. Med $x=3$ er $x^2+x=12$, mens $2x=6$, $2x^2=18$ og $x^3=27$.</p>
+  <h5>Minus foran parentes</h5>
+  <p>Et minustegn foran en parentes betyr at parentesen ganges med $-1$. Den distributive loven gir</p>
+  <div class="brok-math">$-(b+c)=(-1)\\cdot(b+c)=(-1)\\cdot b+(-1)\\cdot c=-b-c$</div>
+  <p>På samme måte er $-(b-c)=(-1)\\cdot b+(-1)\\cdot(-c)=-b+c$. Det er grunnen til at <em>alle</em> leddene skifter fortegn, ikke bare det første.</p>
+  <h5>To parenteser</h5>
+  <p>Vi bruker den distributive loven to ganger. Først ser vi på $(c+d)$ som ett tall og ganger det inn:</p>
+  <div class="brok-math">$(a+b)(c+d)=a(c+d)+b(c+d)=ac+ad+bc+bd$</div>
+  <p>Den høyre delen av figuren viser det samme. Et rektangel med sidene $a+b$ og $c+d$ deles i fire rektangler, ett for hvert produkt. Har parentesene tre ledd hver, blir det på samme måte $3\\cdot 3=9$ produkter.</p>
+  <h5>Hvorfor kontroll med tall ikke er et bevis</h5>
+  <p>En identitet skal være sann for <em>alle</em> tall. Finner du ett tall der sidene er ulike, har du et <strong>moteksempel</strong>, og da er omformingen gal. Men at sidene er like for ett tall, viser ikke at de er like for alle. Se på den gale påstanden $x\\cdot x=2x$. For $x=2$ står det $4=4$, og for $x=0$ står det $0=0$. Den gale påstanden $(x+1)^2=x^2+3$ ser riktig ut for $x=1$, fordi begge sidene blir $4$. For $x=1$ er dessuten $x^2=x$, så det blir umulig å se forskjell på $x^2$ og $x$. Prøver du $x=3$, avslører du alle disse feilene. Testen er en god kontroll, men beviset er selve omformingen med regnereglene.</p>
+</section>
+
+<section class="brok-section" id="fu-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Forenkle $6a+2b-4a-5b$.</p>
+    <p><em>Tenk slik:</em> Samle $a$-leddene for seg og $b$-leddene for seg. Fortegnet foran hvert ledd følger med.</p>
+    <div class="brok-math">$6a+2b-4a-5b=(6a-4a)+(2b-5b)=2a-3b$</div>
+    <p>Kontroll med $a=3$ og $b=5$: $18+10-12-25=-9$ og $6-15=-9$.</p>
+    <p><strong>Svar:</strong> $2a-3b$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Forenkle $5(x-2)-3(x+4)$.</p>
+    <p><em>Tenk slik:</em> Faktoren foran den andre parentesen er $-3$, ikke $3$. Den ganges med begge leddene.</p>
+    <div class="brok-math">$5(x-2)-3(x+4)=5x-10-3x-12=2x-22$</div>
+    <p>Kontroll med $x=3$: $5\\cdot 1-3\\cdot 7=-16$ og $2\\cdot 3-22=-16$.</p>
+    <p><strong>Svar:</strong> $2x-22$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Forenkle $2x(x-3)-x(x+4)$.</p>
+    <p><em>Tenk slik:</em> Gang $2x$ inn i den første parentesen og $-x$ inn i den andre. Husk at $x\\cdot x=x^2$.</p>
+    <div class="brok-math">$2x(x-3)-x(x+4)=2x^2-6x-x^2-4x=x^2-10x$</div>
+    <p>Kontroll med $x=3$: $6\\cdot 0-3\\cdot 7=-21$ og $9-30=-21$.</p>
+    <p><strong>Svar:</strong> $x^2-10x$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Gang ut og forenkle $(x+3)(2x-5)$.</p>
+    <p><em>Tenk slik:</em> Fire produkter: første ledd ganger begge, andre ledd ganger begge. Leddet $-5$ har minus foran.</p>
+    <div class="brok-math">$(x+3)(2x-5)=x\\cdot 2x+x\\cdot(-5)+3\\cdot 2x+3\\cdot(-5)=2x^2-5x+6x-15=2x^2+x-15$</div>
+    <p>Kontroll med $x=3$: $6\\cdot 1=6$ og $18+3-15=6$.</p>
+    <p><strong>Svar:</strong> $2x^2+x-15$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Forenkle $4-2[3x-(x-5)]$.</p>
+    <p><em>Tenk slik:</em> Innerste parentes først. Minus foran $(x-5)$ skifter fortegn på begge leddene. Trekk sammen inni hakeparentesen før du ganger med $-2$.</p>
+    <div class="brok-math">$4-2[3x-(x-5)]=4-2[3x-x+5]=4-2[2x+5]=4-4x-10=-4x-6$</div>
+    <p>Kontroll med $x=3$: $3\\cdot 3-(3-5)=11$, så venstre side er $4-22=-18$. Høyre side er $-12-6=-18$.</p>
+    <p><strong>Svar:</strong> $-4x-6$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Forenkle $(2x-1)(x+3)-(x-2)(x+2)$.</p>
+    <p><em>Tenk slik:</em> Gang ut hver parentesgruppe for seg, og sett resultatet av den andre i en ny parentes. Da husker du at minustegnet gjelder hele produktet.</p>
+    <div class="brok-math">$(2x-1)(x+3)=2x^2+6x-x-3=2x^2+5x-3$</div>
+    <div class="brok-math">$(x-2)(x+2)=x^2+2x-2x-4=x^2-4$</div>
+    <div class="brok-math">$(2x^2+5x-3)-(x^2-4)=2x^2+5x-3-x^2+4=x^2+5x+1$</div>
+    <p>Kontroll med $x=3$: $5\\cdot 6-1\\cdot 5=25$ og $9+15+1=25$.</p>
+    <p><strong>Svar:</strong> $x^2+5x+1$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Gang ut og forenkle $(x+1)(x-2)(x+3)$.</p>
+    <p><em>Tenk slik:</em> Gang ut de to første parentesene. Resultatet har tre ledd, og hvert av dem ganges med begge leddene i $(x+3)$. Det gir seks produkter.</p>
+    <div class="brok-math">$(x+1)(x-2)=x^2-2x+x-2=x^2-x-2$</div>
+    <div class="brok-math">$(x^2-x-2)(x+3)=x^3+3x^2-x^2-3x-2x-6=x^3+2x^2-5x-6$</div>
+    <p>Kontroll med $x=3$: $4\\cdot 1\\cdot 6=24$ og $27+18-15-6=24$.</p>
+    <p><strong>Svar:</strong> $x^3+2x^2-5x-6$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Et bilde er $2x$ cm bredt og $x+3$ cm høyt. Rundt bildet er det en ramme som er $2$ cm bred på alle kanter.</p>
+    <p>a) Finn et forenklet uttrykk for arealet av rammen. b) Finn arealet når $x=15$. c) For hvilken $x$ er arealet av rammen $100$ cm²?</p>
+    <p><em>Tenk slik:</em> Rammen er det store rektangelet minus bildet. Det store rektangelet er $2+2=4$ cm bredere og $4$ cm høyere enn bildet.</p>
+    <div class="brok-math">$A=(2x+4)(x+7)-2x(x+3)=2x^2+14x+4x+28-2x^2-6x=12x+28$</div>
+    <p>For $x=15$ er $A=12\\cdot 15+28=208$. Kontroll: $34\\cdot 22-30\\cdot 18=748-540=208$. Til slutt gir $12x+28=100$ at $12x=72$, så $x=6$.</p>
+    <p><strong>Svar:</strong> a) $12x+28$ cm² b) $208$ cm² c) $x=6$, altså et bilde på $12$ cm ganger $9$ cm</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Vis at $(n+1)(n+2)-n(n+3)=2$ for alle tall $n$. Bruk resultatet til å regne ut $101\\cdot 102-100\\cdot 103$.</p>
+    <p><em>Tenk slik:</em> «Vis at» betyr at du skal forenkle venstre side helt til det står $2$. Etterpå velger du $n$ slik at uttrykket blir tallregningen.</p>
+    <div class="brok-math">$(n+1)(n+2)-n(n+3)=n^2+2n+n+2-n^2-3n=2$</div>
+    <p>Alle $n$-leddene forsvinner, så uttrykket er $2$ uansett hva $n$ er. Med $n=100$ blir uttrykket nettopp $101\\cdot 102-100\\cdot 103$.</p>
+    <p><strong>Svar:</strong> Uttrykket er lik $2$ for alle $n$, og $101\\cdot 102-100\\cdot 103=2$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fu-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å trekke sammen ledd som ikke er like.</strong></p>
+    <div class="brok-math">$3x+2\\neq 5x \\qquad x^2+x\\neq x^3$</div>
+    <p>Bare ledd med nøyaktig samme bokstavdel kan trekkes sammen. Med $x=3$ er $3x+2=11$, mens $5x=15$. Uttrykkene $3x+2$ og $x^2+x$ kan ikke skrives kortere.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å gange bare med det første leddet.</strong></p>
+    <div class="brok-math">$2(x-4)\\neq 2x-4$</div>
+    <p>Faktoren skal ganges med hvert ledd i parentesen: $2(x-4)=2x-8$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å miste minustegnet foran faktoren.</strong></p>
+    <div class="brok-math">$5-2(x-3)\\neq 5-2x-6$</div>
+    <p>Faktoren er $-2$, og $(-2)\\cdot(-3)=6$. Riktig er $5-2(x-3)=5-2x+6=11-2x$. Det samme gjelder minus alene foran en parentes: $-(x-3)=-x+3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å glemme midtleddene.</strong></p>
+    <div class="brok-math">$(x+3)(x+2)\\neq x^2+6$</div>
+    <p>To parenteser med to ledd gir fire produkter. Riktig er $x^2+2x+3x+6=x^2+5x+6$. Med $x=3$ gir venstre side $30$, mens $x^2+6=15$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å blande sammen pluss og gange.</strong></p>
+    <div class="brok-math">$2x\\cdot 3x\\neq 6x \\qquad x+x\\neq x^2$</div>
+    <p>Når du ganger, ganges både tallene og bokstavene: $2x\\cdot 3x=6x^2$. Når du legger sammen, er det koeffisientene som legges sammen: $x+x=2x$ og $2x+3x=5x$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å kontrollere med $x=0$, $x=1$ eller $x=2$.</strong></p>
+    <p>En elev mener at $(x+1)^2=x^2+3$ og kontrollerer med $x=1$. Begge sidene blir $4$, så eleven tror svaret er riktig. Med $x=3$ blir venstre side $16$ og høyre side $12$. Riktig er $(x+1)^2=x^2+2x+1$. Velg et kontrolltall som $3$, $5$ eller $-3$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fu-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Her må du forenkle for hånd. Skriv ett nytt uttrykk for hvert steg, og vis de fire produktene når du ganger to parenteser. Kontroller til slutt med $x=3$ i hodet eller på kladd.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Forenkling gjør du for hånd ved å gange ut parenteser og trekke sammen like ledd. Kontroller ved å sette inn et tall, for eksempel $x=2$, i både det opprinnelige og det forenklede uttrykket. Får du samme svar, er forenklingen trolig riktig.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong> Bruk CAS til å kontrollere det du har regnet, eller til lange utregninger i modelleringsoppgaver.</p>
+  <ul class="brok-list">
+    <li><code>RegnUt((x+2)(x+5))</code> gir $x^2+7x+10$.</li>
+    <li><code>RegnUt((2x+4)(x+7)-2x(x+3))</code> gir $12x+28$, som i eksempel 8.</li>
+    <li><code>Forenkle(6a+2b-4a-5b)</code> gir $2a-3b$.</li>
+    <li>CAS kan skrive leddene i en annen rekkefølge enn du gjør. Svaret er like riktig. Skriv opp kommandoen og resultatet i besvarelsen.</li>
+  </ul>
+  <p><strong>Del 2: Python.</strong> Med biblioteket SymPy kan Python regne med bokstaver. Funksjonen <code>expand</code> ganger ut. Den siste linjen regner ut uttrykket i eksempel 6 for $x=-2, -1, 0, 1, 2, 3$. Verdiene er de samme som $x^2+5x+1$ gir. Det er en kontroll, ikke et bevis.</p>
+  <pre><code>from sympy import symbols, expand
+
+x = symbols('x')
+print(expand((x + 2)*(x + 5)))                      # x**2 + 7*x + 10
+print(expand((2*x - 1)*(x + 3) - (x - 2)*(x + 2)))  # x**2 + 5*x + 1
+print(expand((x + 1)*(x - 2)*(x + 3)))              # x**3 + 2*x**2 - 5*x - 6
+
+def f(t):
+    return (2*t - 1)*(t + 3) - (t - 2)*(t + 2)
+
+print([f(t) for t in range(-2, 4)])                 # [-5, -3, 1, 7, 15, 25]</code></pre>
+  <p>Python skriver <code>**</code> for potens og <code>*</code> for ganging. Utskriften <code>x**2 + 7*x + 10</code> betyr altså $x^2+7x+10$.</p>
+</section>
+
+<section class="brok-section" id="fu-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvor mange ledd har $4x^2-3(x+1)+x$? Hvilke ledd blir like når parentesen er løst opp?</span></summary>
+    <div class="brok-sjekk-svar">Tre ledd: $4x^2$, $-3(x+1)$ og $x$. Når parentesen er løst opp, står det $4x^2-3x-3+x$. Da er $-3x$ og $x$ like ledd, og uttrykket blir $4x^2-2x-3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Forenkle $3(2x-5)-2(x-4)$.</span></summary>
+    <div class="brok-sjekk-svar">$6x-15-2x+8=4x-7$. Kontroll med $x=3$: $3\\cdot 1-2\\cdot(-1)=5$ og $12-7=5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Gang ut og forenkle $(3x-2)(x+4)$.</span></summary>
+    <div class="brok-sjekk-svar">$3x^2+12x-2x-8=3x^2+10x-8$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev skriver $4-(2x-3)=4-2x-3=1-2x$.</span></summary>
+    <div class="brok-sjekk-svar">Minus foran parentesen skifter fortegn på <em>begge</em> leddene. Riktig er $4-2x+3=7-2x$. Med $x=3$ gir venstre side $4-3=1$, og $7-6=1$, mens elevens svar gir $-5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">En elev kontrollerer $(x+2)^2=x^2+4$ med $x=0$ og får $4=4$. Er påstanden riktig? Hvilket tall burde eleven ha valgt?</span></summary>
+    <div class="brok-sjekk-svar">Påstanden er gal. Med $x=0$ forsvinner alle $x$-leddene, så feilen synes ikke. Med $x=3$ blir venstre side $25$ og høyre side $13$. Riktig er $(x+2)^2=x^2+4x+4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Vis at $(x+4)(x-1)-(x+1)(x+2)$ har samme verdi for alle $x$. Hvilken verdi?</span></summary>
+    <div class="brok-sjekk-svar">$(x^2+3x-4)-(x^2+3x+2)=x^2+3x-4-x^2-3x-2=-6$. Uttrykket er $-6$ for alle $x$.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="fu-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>. Ekstraøvingene står med både tittel og nummer.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap2/2A#oppgave-2.1">Oppgave 2.1</a></td><td>Like ledd og å gange inn i en parentes</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2A#oppgave-2.2">Oppgave 2.2</a></td><td>Minus foran parentes, og å finne en feil</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2A#oppgave-2.3">Oppgave 2.3</a></td><td>To parentesgrupper med minus mellom, som eksempel 6</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2A#oppgave-2.17">Ekstraøving 1 (2.17)</a></td><td>Forenkle trinn for trinn</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2A#oppgave-2.18">Ekstraøving 2 (2.18)</a></td><td>Gange ut to og tre faktorer</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2A#oppgave-2.19">Ekstraøving 3 (2.19)</a></td><td>Areal av en ramme, som eksempel 8</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2A#oppgave-2.38">Ekstraøving 4 (2.38)</a></td><td>Blandede forenklinger</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2A#oppgave-2.39">Ekstraøving 5 (2.39)</a></td><td>Omkrets og areal med bokstavuttrykk</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2A#oppgave-2.40">Ekstraøving 6 (2.40)</a></td><td>Finn feilen og rett den</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2OP#oppgave-2.OP1">Øveprøve 2.OP1</a></td><td>Like ledd, uten hjelpemidler</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2OP#oppgave-2.OP2">Øveprøve 2.OP2</a></td><td>Løse opp parenteser, uten hjelpemidler</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Oppgave 2.3, 2.18 c og 2.38 e inneholder kvadrater av parenteser. Du kan gange dem ut ledd for ledd, eller lese <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a> først.</p>
+</section>
+
+<section class="brok-section" id="fu-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Regel</th><th>Formel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Distributiv lov</td><td>$a(b+c)=ab+ac$</td><td>Gang med alle leddene</td></tr>
+        <tr><td>Like ledd</td><td>$px+qx=(p+q)x$</td><td>Samme bokstavdel</td></tr>
+        <tr><td>Minus foran parentes</td><td>$-(b-c)=-b+c$</td><td>Alle fortegn skifter</td></tr>
+        <tr><td>To parenteser</td><td>$(a+b)(c+d)=ac+ad+bc+bd$</td><td>Fire produkter</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Gang først ut parentesene, innerste først. Trekk så sammen like ledd.</li>
+    <li>Fortegnet foran et ledd hører til leddet, også når leddet er en faktor foran en parentes.</li>
+    <li>Kontroller med $x=3$ eller et annet tall enn $0$, $1$ og $2$. En kontroll kan avsløre feil, men beviset er omformingen.</li>
+  </ul>
+  <p>I 2B ganger du ut $(a+b)^2$, $(a-b)^2$ og $(a+b)(a-b)$ en gang for alle. Resultatene blir tre setninger som sparer deg for mye regning.</p>
+</section>
+`;export{e as default};

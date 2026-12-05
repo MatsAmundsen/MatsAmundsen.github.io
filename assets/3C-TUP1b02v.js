@@ -1,0 +1,409 @@
+var e=`<p class="brok-lead">En andregradslikning har den ukjente i andre potens, og den kan ha to, én eller ingen løsninger. I dette delkapitlet løser vi de typene som ikke trenger abc-formelen: kvadratrot, felles faktor og faktorisering med produktregelen. Vi bruker kvadratsetningene og faktoriseringen fra kapittel 2, og vi ser hvorfor metodene gir alle løsningene.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#al-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#al-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#al-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#al-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
+  <a href="#al-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#al-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#al-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#al-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#al-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#al-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#al-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="al-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å kjenne igjen en andregradslikning og skrive den på formen $ax^2+bx+c=0$</li>
+    <li>å løse $x^2=k$ og $(x-p)^2=k$ med kvadratrot, og vite når det er to, én eller ingen løsninger</li>
+    <li>å bruke produktregelen når et produkt er lik $0$</li>
+    <li>å løse likninger uten konstantledd ved å sette $x$ utenfor parentes, uten å dele på $x$</li>
+    <li>å fullføre kvadratet og forstå hvorfor det virker</li>
+    <li>å forkaste løsninger som ikke passer i en tekstoppgave</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="al-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Å løse førstegradslikninger og sette prøve. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
+    <li>Kvadratsetningene og konjugatsetningen. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetningene</a>.</li>
+    <li>Felles faktor utenfor parentes. Se <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>.</li>
+    <li>Å faktorisere andregradsuttrykk med sum og produkt. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Kvadratrot. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="al-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>En <strong>andregradslikning</strong> er en likning som etter omforming kan skrives som $ax^2+bx+c=0$, der $a\\neq 0$. Tallet $a$ står foran $x^2$, $b$ foran $x$, og $c$ er <strong>konstantleddet</strong>. Eksempler er $x^2=16$, $x^2+6x=0$ og $(x-2)(x+5)=0$. Den siste ser ikke slik ut med en gang, men ganger vi ut, får vi $x^2+3x-10=0$.</p>
+  <p>I 3A så vi at en førstegradslikning med $a\\neq 0$ har nøyaktig én løsning. En andregradslikning kan ha to løsninger, én løsning eller ingen. Derfor må vi passe på at metoden vi velger, finner alle.</p>
+  <h5>Produktregelen</h5>
+  <p>Den viktigste regelen i delkapitlet handler om produkter. Hvis $p\\cdot q=0$, må $p=0$ eller $q=0$. Klarer vi å skrive den ene siden som et produkt og den andre som $0$, blir én andregradslikning til to førstegradslikninger. I $(x-2)(x+5)=0$ må $x-2=0$ eller $x+5=0$, så $x=2$ eller $x=-5$.</p>
+  <p>Regelen gjelder bare for tallet $0$. Fra $p\\cdot q=6$ kan vi ikke slutte noe om hver faktor, for $6$ kan være $2\\cdot 3$, $1\\cdot 6$, $12\\cdot\\dfrac{1}{2}$ og uendelig mange andre produkter. Derfor ordner vi alltid likningen slik at den ene siden er $0$ før vi faktoriserer.</p>
+  <h5>Se på likningen før du regner</h5>
+  <p>Formen på likningen forteller hvilken metode som er raskest. Mangler $x$-leddet, som i $3x^2-12=0$, isolerer vi $x^2$ og tar kvadratroten med både pluss og minus. Mangler konstantleddet, som i $x^2-5x=0$, er $x$ en felles faktor. Vi setter den utenfor parentes, $x(x-5)=0$, og bruker produktregelen. Står et kvadrat av en parentes alene, som i $(x-3)^2=16$, tar vi kvadratroten av begge sider. Er alle tre leddene med og tallene små, prøver vi å faktorisere med sum og produkt som i 2D.</p>
+  <h5>Fullføre kvadratet</h5>
+  <p>Noen ganger går ikke faktoriseringen i hodet. Da kan vi lage et kvadrat selv. I $x^2+6x=16$ ser vi at $x^2+6x$ er starten på $(x+3)^2=x^2+6x+9$. Legger vi til $9$ på begge sider, får vi $(x+3)^2=25$. Nå står et kvadrat alene, og kvadratroten gir $x+3=5$ eller $x+3=-5$. Tallet vi legger til, er alltid kvadratet av halvparten av tallet foran $x$. Denne metoden er grunnlaget for abc-formelen i 3D.</p>
+</section>
+
+<section class="brok-section" id="al-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler og setninger</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Produktregelen</strong>
+    <p>For alle reelle tall $p$ og $q$ gjelder $p\\cdot q=0\\Leftrightarrow p=0\\ \\text{eller}\\ q=0$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Setning: likningen $x^2=k$</strong>
+    <p>Er $k\\gt 0$, har likningen to løsninger, $x=\\sqrt{k}$ og $x=-\\sqrt{k}$. Er $k=0$, er $x=0$ eneste løsning. Er $k\\lt 0$, finnes det ingen reell løsning.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Fullføre kvadratet</strong>
+    <p>For hvert tall $b$ er $x^2+bx+\\left(\\dfrac{b}{2}\\right)^2=\\left(x+\\dfrac{b}{2}\\right)^2$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Type</th><th>Eksempel</th><th>Metode</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Bare $x^2$ og et tall</td><td>$3x^2=48$</td><td>Isoler $x^2$, ta kvadratrot med $\\pm$</td></tr>
+        <tr><td>Ingen konstantledd</td><td>$x^2+6x=0$</td><td>Sett $x$ utenfor, produktregelen</td></tr>
+        <tr><td>Allerede faktorisert</td><td>$(x-2)(x+5)=0$</td><td>Produktregelen direkte</td></tr>
+        <tr><td>Kvadrat lik tall</td><td>$(x-3)^2=16$</td><td>Kvadratrot med $\\pm$, så to førstegradslikninger</td></tr>
+        <tr><td>Tre ledd, små tall</td><td>$x^2+x-12=0$</td><td>Faktoriser med sum og produkt</td></tr>
+        <tr><td>Tre ledd ellers</td><td>$x^2+6x-16=0$</td><td>Fullfør kvadratet, eller bruk abc-formelen i 3D</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Setning: høyst to løsninger</strong>
+    <p>En andregradslikning har aldri mer enn to reelle løsninger.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="al-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Bevis for produktregelen</h5>
+  <p>Anta at $p\\cdot q=0$. Er $p=0$, er påstanden oppfylt. Er $p\\neq 0$, kan vi dele begge sider på $p$, og da får vi $q=\\dfrac{0}{p}=0$. I begge tilfeller er minst én av faktorene $0$. Den andre veien er enkel: er $p=0$ eller $q=0$, blir produktet $0$. Regelen er derfor en ekvivalens.</p>
+  <h5>Hvorfor har $x^2=k$ to løsninger når $k\\gt 0$?</h5>
+  <p>Vi skriver om likningen slik at produktregelen kan brukes. Konjugatsetningen fra 2B gir</p>
+  <div class="brok-math">$x^2-k=\\left(x-\\sqrt{k}\\right)\\left(x+\\sqrt{k}\\right)$</div>
+  <p>Likningen $x^2=k$ er derfor ekvivalent med $\\left(x-\\sqrt{k}\\right)\\left(x+\\sqrt{k}\\right)=0$. Produktregelen gir $x=\\sqrt{k}$ eller $x=-\\sqrt{k}$, og det finnes ingen andre løsninger. Er $k=0$, står det $x\\cdot x=0$, og produktregelen gir bare $x=0$. Er $k\\lt 0$, kan ingen $x$ passe, fordi et reelt tall ganget med seg selv aldri er negativt: produktet av to positive tall er positivt, og produktet av to negative tall er også positivt.</p>
+  <p>Figuren viser det samme grafisk. Løsningene av $x^2=k$ er $x$-verdiene der parabelen $y=x^2$ møter den vannrette linja $y=k$.</p>
+  <figure class="fm-figur" id="fig-3C-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 418" role="img" aria-labelledby="t-3C-1 d-3C-1" style="max-width:100%;height:auto">
+<title id="t-3C-1">Parabelen y = x² og linja y = k: to, én eller ingen skjæringer</title>
+<desc id="d-3C-1">Tre små koordinatsystemer med like enheter på aksene. I alle tre er parabelen y = x² tegnet i blått og den vannrette linja y = k i oransje. Til venstre er k = 16 (k &gt; 0): linja skjærer parabelen i to punkter, x = −4 og x = 4, så x² = 16 har to løsninger. I midten er k = 0: linja er x-aksen og berører parabelen i origo, så x² = 0 har én løsning. Til høyre er k = −9 (k &lt; 0): linja ligger under hele parabelen og skjærer den ikke, så x² = −9 har ingen løsning.</desc>
+<g font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif" style="fill:var(--fig-ink,#222);stroke:var(--fig-ink,#222)" >
+<text stroke="none" x="80" y="28" font-size="19" text-anchor="middle"><tspan>To løsninger</tspan></text>
+<text stroke="none" x="80" y="54" font-size="19" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="-6.84" font-size="16">2</tspan><tspan dy="6.84"> = 16</tspan></text>
+<line x1="30" y1="110" x2="130" y2="110" stroke-width="2.5" stroke="#D55E00"/>
+<line x1="26" y1="270" x2="126" y2="270" stroke-width="1.5"/>
+<path d="M134 270L124 274.5L124 265.5Z" stroke="none"/>
+<text stroke="none" x="131" y="256" font-size="18" text-anchor="middle"><tspan font-style="italic">x</tspan></text>
+<line x1="80" y1="374" x2="80" y2="96" stroke-width="1.5"/>
+<path d="M80 88L84.5 98L75.5 98Z" stroke="none"/>
+<text stroke="none" x="94" y="94" font-size="18" text-anchor="middle"><tspan font-style="italic">y</tspan></text>
+<path d="M38 93.6 L38.28 95.94 L38.56 98.27 L38.84 100.59 L39.12 102.88 L39.4 105.16 L39.68 107.43 L39.96 109.68 L40.24 111.91 L40.52 114.13 L40.8 116.34 L41.08 118.52 L41.36 120.7 L41.64 122.85 L41.92 124.99 L42.2 127.12 L42.48 129.22 L42.76 131.32 L43.04 133.4 L43.32 135.46 L43.6 137.5 L43.88 139.53 L44.16 141.55 L44.44 143.55 L44.72 145.53 L45 147.5 L45.28 149.45 L45.56 151.39 L45.84 153.31 L46.12 155.21 L46.4 157.1 L46.68 158.98 L46.96 160.84 L47.24 162.68 L47.52 164.5 L47.8 166.32 L48.08 168.11 L48.36 169.89 L48.64 171.66 L48.92 173.4 L49.2 175.14 L49.48 176.85 L49.76 178.55 L50.04 180.24 L50.32 181.91 L50.6 183.56 L50.88 185.2 L51.16 186.83 L51.44 188.43 L51.72 190.02 L52 191.6 L52.28 193.16 L52.56 194.7 L52.84 196.23 L53.12 197.75 L53.4 199.24 L53.68 200.73 L53.96 202.19 L54.24 203.64 L54.52 205.08 L54.8 206.5 L55.08 207.9 L55.36 209.29 L55.64 210.66 L55.92 212.02 L56.2 213.36 L56.48 214.68 L56.76 215.99 L57.04 217.28 L57.32 218.56 L57.6 219.82 L57.88 221.07 L58.16 222.3 L58.44 223.52 L58.72 224.72 L59 225.9 L59.28 227.07 L59.56 228.22 L59.84 229.36 L60.12 230.48 L60.4 231.58 L60.68 232.67 L60.96 233.75 L61.24 234.81 L61.52 235.85 L61.8 236.88 L62.08 237.89 L62.36 238.88 L62.64 239.86 L62.92 240.83 L63.2 241.78 L63.48 242.71 L63.76 243.63 L64.04 244.53 L64.32 245.41 L64.6 246.28 L64.88 247.14 L65.16 247.98 L65.44 248.8 L65.72 249.61 L66 250.4 L66.28 251.18 L66.56 251.94 L66.84 252.68 L67.12 253.41 L67.4 254.12 L67.68 254.82 L67.96 255.5 L68.24 256.17 L68.52 256.82 L68.8 257.46 L69.08 258.08 L69.36 258.68 L69.64 259.27 L69.92 259.84 L70.2 260.4 L70.48 260.94 L70.76 261.46 L71.04 261.97 L71.32 262.47 L71.6 262.94 L71.88 263.41 L72.16 263.85 L72.44 264.28 L72.72 264.7 L73 265.1 L73.28 265.48 L73.56 265.85 L73.84 266.21 L74.12 266.54 L74.4 266.86 L74.68 267.17 L74.96 267.46 L75.24 267.73 L75.52 267.99 L75.8 268.24 L76.08 268.46 L76.36 268.68 L76.64 268.87 L76.92 269.05 L77.2 269.22 L77.48 269.36 L77.76 269.5 L78.04 269.62 L78.32 269.72 L78.6 269.8 L78.88 269.87 L79.16 269.93 L79.44 269.97 L79.72 269.99 L80 270 L80.28 269.99 L80.56 269.97 L80.84 269.93 L81.12 269.87 L81.4 269.8 L81.68 269.72 L81.96 269.62 L82.24 269.5 L82.52 269.36 L82.8 269.22 L83.08 269.05 L83.36 268.87 L83.64 268.68 L83.92 268.46 L84.2 268.24 L84.48 267.99 L84.76 267.73 L85.04 267.46 L85.32 267.17 L85.6 266.86 L85.88 266.54 L86.16 266.21 L86.44 265.85 L86.72 265.48 L87 265.1 L87.28 264.7 L87.56 264.28 L87.84 263.85 L88.12 263.41 L88.4 262.94 L88.68 262.47 L88.96 261.97 L89.24 261.46 L89.52 260.94 L89.8 260.4 L90.08 259.84 L90.36 259.27 L90.64 258.68 L90.92 258.08 L91.2 257.46 L91.48 256.82 L91.76 256.17 L92.04 255.5 L92.32 254.82 L92.6 254.12 L92.88 253.41 L93.16 252.68 L93.44 251.94 L93.72 251.18 L94 250.4 L94.28 249.61 L94.56 248.8 L94.84 247.98 L95.12 247.14 L95.4 246.28 L95.68 245.41 L95.96 244.53 L96.24 243.63 L96.52 242.71 L96.8 241.78 L97.08 240.83 L97.36 239.86 L97.64 238.88 L97.92 237.89 L98.2 236.88 L98.48 235.85 L98.76 234.81 L99.04 233.75 L99.32 232.67 L99.6 231.58 L99.88 230.48 L100.16 229.36 L100.44 228.22 L100.72 227.07 L101 225.9 L101.28 224.72 L101.56 223.52 L101.84 222.3 L102.12 221.07 L102.4 219.82 L102.68 218.56 L102.96 217.28 L103.24 215.99 L103.52 214.68 L103.8 213.36 L104.08 212.02 L104.36 210.66 L104.64 209.29 L104.92 207.9 L105.2 206.5 L105.48 205.08 L105.76 203.64 L106.04 202.19 L106.32 200.73 L106.6 199.24 L106.88 197.75 L107.16 196.23 L107.44 194.7 L107.72 193.16 L108 191.6 L108.28 190.02 L108.56 188.43 L108.84 186.83 L109.12 185.2 L109.4 183.56 L109.68 181.91 L109.96 180.24 L110.24 178.55 L110.52 176.85 L110.8 175.14 L111.08 173.4 L111.36 171.66 L111.64 169.89 L111.92 168.11 L112.2 166.32 L112.48 164.5 L112.76 162.68 L113.04 160.84 L113.32 158.98 L113.6 157.1 L113.88 155.21 L114.16 153.31 L114.44 151.39 L114.72 149.45 L115 147.5 L115.28 145.53 L115.56 143.55 L115.84 141.55 L116.12 139.53 L116.4 137.5 L116.68 135.46 L116.96 133.4 L117.24 131.32 L117.52 129.22 L117.8 127.12 L118.08 124.99 L118.36 122.85 L118.64 120.7 L118.92 118.52 L119.2 116.34 L119.48 114.13 L119.76 111.91 L120.04 109.68 L120.32 107.43 L120.6 105.16 L120.88 102.88 L121.16 100.59 L121.44 98.27 L121.72 95.94 L122 93.6" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40" y1="115" x2="40" y2="267" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<circle cx="40" cy="110" r="4.5" fill="#CC79A7" stroke="none"/>
+<text stroke="none" x="40" y="293" font-size="16" text-anchor="middle"><tspan>−4</tspan></text>
+<line x1="120" y1="115" x2="120" y2="267" stroke-width="1.25" stroke="var(--fig-guide,#555)" stroke-dasharray="5 4"/>
+<circle cx="120" cy="110" r="4.5" fill="#CC79A7" stroke="none"/>
+<text stroke="none" x="120" y="293" font-size="16" text-anchor="middle"><tspan>4</tspan></text>
+<line x1="77" y1="110" x2="83" y2="110" stroke-width="1.5"/>
+<text stroke="none" x="72" y="102" font-size="16" text-anchor="end"><tspan>16</tspan></text>
+<text stroke="none" x="240" y="28" font-size="19" text-anchor="middle"><tspan>Én løsning</tspan></text>
+<text stroke="none" x="240" y="54" font-size="19" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="-6.84" font-size="16">2</tspan><tspan dy="6.84"> = 0</tspan></text>
+<line x1="190" y1="270" x2="290" y2="270" stroke-width="2.5" stroke="#D55E00"/>
+<line x1="186" y1="270" x2="286" y2="270" stroke-width="1.5"/>
+<path d="M294 270L284 274.5L284 265.5Z" stroke="none"/>
+<text stroke="none" x="291" y="256" font-size="18" text-anchor="middle"><tspan font-style="italic">x</tspan></text>
+<line x1="240" y1="374" x2="240" y2="96" stroke-width="1.5"/>
+<path d="M240 88L244.5 98L235.5 98Z" stroke="none"/>
+<text stroke="none" x="254" y="94" font-size="18" text-anchor="middle"><tspan font-style="italic">y</tspan></text>
+<path d="M198 93.6 L198.28 95.94 L198.56 98.27 L198.84 100.59 L199.12 102.88 L199.4 105.16 L199.68 107.43 L199.96 109.68 L200.24 111.91 L200.52 114.13 L200.8 116.34 L201.08 118.52 L201.36 120.7 L201.64 122.85 L201.92 124.99 L202.2 127.12 L202.48 129.22 L202.76 131.32 L203.04 133.4 L203.32 135.46 L203.6 137.5 L203.88 139.53 L204.16 141.55 L204.44 143.55 L204.72 145.53 L205 147.5 L205.28 149.45 L205.56 151.39 L205.84 153.31 L206.12 155.21 L206.4 157.1 L206.68 158.98 L206.96 160.84 L207.24 162.68 L207.52 164.5 L207.8 166.32 L208.08 168.11 L208.36 169.89 L208.64 171.66 L208.92 173.4 L209.2 175.14 L209.48 176.85 L209.76 178.55 L210.04 180.24 L210.32 181.91 L210.6 183.56 L210.88 185.2 L211.16 186.83 L211.44 188.43 L211.72 190.02 L212 191.6 L212.28 193.16 L212.56 194.7 L212.84 196.23 L213.12 197.75 L213.4 199.24 L213.68 200.73 L213.96 202.19 L214.24 203.64 L214.52 205.08 L214.8 206.5 L215.08 207.9 L215.36 209.29 L215.64 210.66 L215.92 212.02 L216.2 213.36 L216.48 214.68 L216.76 215.99 L217.04 217.28 L217.32 218.56 L217.6 219.82 L217.88 221.07 L218.16 222.3 L218.44 223.52 L218.72 224.72 L219 225.9 L219.28 227.07 L219.56 228.22 L219.84 229.36 L220.12 230.48 L220.4 231.58 L220.68 232.67 L220.96 233.75 L221.24 234.81 L221.52 235.85 L221.8 236.88 L222.08 237.89 L222.36 238.88 L222.64 239.86 L222.92 240.83 L223.2 241.78 L223.48 242.71 L223.76 243.63 L224.04 244.53 L224.32 245.41 L224.6 246.28 L224.88 247.14 L225.16 247.98 L225.44 248.8 L225.72 249.61 L226 250.4 L226.28 251.18 L226.56 251.94 L226.84 252.68 L227.12 253.41 L227.4 254.12 L227.68 254.82 L227.96 255.5 L228.24 256.17 L228.52 256.82 L228.8 257.46 L229.08 258.08 L229.36 258.68 L229.64 259.27 L229.92 259.84 L230.2 260.4 L230.48 260.94 L230.76 261.46 L231.04 261.97 L231.32 262.47 L231.6 262.94 L231.88 263.41 L232.16 263.85 L232.44 264.28 L232.72 264.7 L233 265.1 L233.28 265.48 L233.56 265.85 L233.84 266.21 L234.12 266.54 L234.4 266.86 L234.68 267.17 L234.96 267.46 L235.24 267.73 L235.52 267.99 L235.8 268.24 L236.08 268.46 L236.36 268.68 L236.64 268.87 L236.92 269.05 L237.2 269.22 L237.48 269.36 L237.76 269.5 L238.04 269.62 L238.32 269.72 L238.6 269.8 L238.88 269.87 L239.16 269.93 L239.44 269.97 L239.72 269.99 L240 270 L240.28 269.99 L240.56 269.97 L240.84 269.93 L241.12 269.87 L241.4 269.8 L241.68 269.72 L241.96 269.62 L242.24 269.5 L242.52 269.36 L242.8 269.22 L243.08 269.05 L243.36 268.87 L243.64 268.68 L243.92 268.46 L244.2 268.24 L244.48 267.99 L244.76 267.73 L245.04 267.46 L245.32 267.17 L245.6 266.86 L245.88 266.54 L246.16 266.21 L246.44 265.85 L246.72 265.48 L247 265.1 L247.28 264.7 L247.56 264.28 L247.84 263.85 L248.12 263.41 L248.4 262.94 L248.68 262.47 L248.96 261.97 L249.24 261.46 L249.52 260.94 L249.8 260.4 L250.08 259.84 L250.36 259.27 L250.64 258.68 L250.92 258.08 L251.2 257.46 L251.48 256.82 L251.76 256.17 L252.04 255.5 L252.32 254.82 L252.6 254.12 L252.88 253.41 L253.16 252.68 L253.44 251.94 L253.72 251.18 L254 250.4 L254.28 249.61 L254.56 248.8 L254.84 247.98 L255.12 247.14 L255.4 246.28 L255.68 245.41 L255.96 244.53 L256.24 243.63 L256.52 242.71 L256.8 241.78 L257.08 240.83 L257.36 239.86 L257.64 238.88 L257.92 237.89 L258.2 236.88 L258.48 235.85 L258.76 234.81 L259.04 233.75 L259.32 232.67 L259.6 231.58 L259.88 230.48 L260.16 229.36 L260.44 228.22 L260.72 227.07 L261 225.9 L261.28 224.72 L261.56 223.52 L261.84 222.3 L262.12 221.07 L262.4 219.82 L262.68 218.56 L262.96 217.28 L263.24 215.99 L263.52 214.68 L263.8 213.36 L264.08 212.02 L264.36 210.66 L264.64 209.29 L264.92 207.9 L265.2 206.5 L265.48 205.08 L265.76 203.64 L266.04 202.19 L266.32 200.73 L266.6 199.24 L266.88 197.75 L267.16 196.23 L267.44 194.7 L267.72 193.16 L268 191.6 L268.28 190.02 L268.56 188.43 L268.84 186.83 L269.12 185.2 L269.4 183.56 L269.68 181.91 L269.96 180.24 L270.24 178.55 L270.52 176.85 L270.8 175.14 L271.08 173.4 L271.36 171.66 L271.64 169.89 L271.92 168.11 L272.2 166.32 L272.48 164.5 L272.76 162.68 L273.04 160.84 L273.32 158.98 L273.6 157.1 L273.88 155.21 L274.16 153.31 L274.44 151.39 L274.72 149.45 L275 147.5 L275.28 145.53 L275.56 143.55 L275.84 141.55 L276.12 139.53 L276.4 137.5 L276.68 135.46 L276.96 133.4 L277.24 131.32 L277.52 129.22 L277.8 127.12 L278.08 124.99 L278.36 122.85 L278.64 120.7 L278.92 118.52 L279.2 116.34 L279.48 114.13 L279.76 111.91 L280.04 109.68 L280.32 107.43 L280.6 105.16 L280.88 102.88 L281.16 100.59 L281.44 98.27 L281.72 95.94 L282 93.6" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="240" cy="270" r="4.5" fill="#CC79A7" stroke="none"/>
+<text stroke="none" x="400" y="28" font-size="19" text-anchor="middle"><tspan>Ingen løsning</tspan></text>
+<text stroke="none" x="400" y="54" font-size="19" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="-6.84" font-size="16">2</tspan><tspan dy="6.84"> = −9</tspan></text>
+<line x1="350" y1="360" x2="450" y2="360" stroke-width="2.5" stroke="#D55E00"/>
+<line x1="346" y1="270" x2="446" y2="270" stroke-width="1.5"/>
+<path d="M454 270L444 274.5L444 265.5Z" stroke="none"/>
+<text stroke="none" x="451" y="256" font-size="18" text-anchor="middle"><tspan font-style="italic">x</tspan></text>
+<line x1="400" y1="374" x2="400" y2="96" stroke-width="1.5"/>
+<path d="M400 88L404.5 98L395.5 98Z" stroke="none"/>
+<text stroke="none" x="414" y="94" font-size="18" text-anchor="middle"><tspan font-style="italic">y</tspan></text>
+<path d="M358 93.6 L358.28 95.94 L358.56 98.27 L358.84 100.59 L359.12 102.88 L359.4 105.16 L359.68 107.43 L359.96 109.68 L360.24 111.91 L360.52 114.13 L360.8 116.34 L361.08 118.52 L361.36 120.7 L361.64 122.85 L361.92 124.99 L362.2 127.12 L362.48 129.22 L362.76 131.32 L363.04 133.4 L363.32 135.46 L363.6 137.5 L363.88 139.53 L364.16 141.55 L364.44 143.55 L364.72 145.53 L365 147.5 L365.28 149.45 L365.56 151.39 L365.84 153.31 L366.12 155.21 L366.4 157.1 L366.68 158.98 L366.96 160.84 L367.24 162.68 L367.52 164.5 L367.8 166.32 L368.08 168.11 L368.36 169.89 L368.64 171.66 L368.92 173.4 L369.2 175.14 L369.48 176.85 L369.76 178.55 L370.04 180.24 L370.32 181.91 L370.6 183.56 L370.88 185.2 L371.16 186.83 L371.44 188.43 L371.72 190.02 L372 191.6 L372.28 193.16 L372.56 194.7 L372.84 196.23 L373.12 197.75 L373.4 199.24 L373.68 200.73 L373.96 202.19 L374.24 203.64 L374.52 205.08 L374.8 206.5 L375.08 207.9 L375.36 209.29 L375.64 210.66 L375.92 212.02 L376.2 213.36 L376.48 214.68 L376.76 215.99 L377.04 217.28 L377.32 218.56 L377.6 219.82 L377.88 221.07 L378.16 222.3 L378.44 223.52 L378.72 224.72 L379 225.9 L379.28 227.07 L379.56 228.22 L379.84 229.36 L380.12 230.48 L380.4 231.58 L380.68 232.67 L380.96 233.75 L381.24 234.81 L381.52 235.85 L381.8 236.88 L382.08 237.89 L382.36 238.88 L382.64 239.86 L382.92 240.83 L383.2 241.78 L383.48 242.71 L383.76 243.63 L384.04 244.53 L384.32 245.41 L384.6 246.28 L384.88 247.14 L385.16 247.98 L385.44 248.8 L385.72 249.61 L386 250.4 L386.28 251.18 L386.56 251.94 L386.84 252.68 L387.12 253.41 L387.4 254.12 L387.68 254.82 L387.96 255.5 L388.24 256.17 L388.52 256.82 L388.8 257.46 L389.08 258.08 L389.36 258.68 L389.64 259.27 L389.92 259.84 L390.2 260.4 L390.48 260.94 L390.76 261.46 L391.04 261.97 L391.32 262.47 L391.6 262.94 L391.88 263.41 L392.16 263.85 L392.44 264.28 L392.72 264.7 L393 265.1 L393.28 265.48 L393.56 265.85 L393.84 266.21 L394.12 266.54 L394.4 266.86 L394.68 267.17 L394.96 267.46 L395.24 267.73 L395.52 267.99 L395.8 268.24 L396.08 268.46 L396.36 268.68 L396.64 268.87 L396.92 269.05 L397.2 269.22 L397.48 269.36 L397.76 269.5 L398.04 269.62 L398.32 269.72 L398.6 269.8 L398.88 269.87 L399.16 269.93 L399.44 269.97 L399.72 269.99 L400 270 L400.28 269.99 L400.56 269.97 L400.84 269.93 L401.12 269.87 L401.4 269.8 L401.68 269.72 L401.96 269.62 L402.24 269.5 L402.52 269.36 L402.8 269.22 L403.08 269.05 L403.36 268.87 L403.64 268.68 L403.92 268.46 L404.2 268.24 L404.48 267.99 L404.76 267.73 L405.04 267.46 L405.32 267.17 L405.6 266.86 L405.88 266.54 L406.16 266.21 L406.44 265.85 L406.72 265.48 L407 265.1 L407.28 264.7 L407.56 264.28 L407.84 263.85 L408.12 263.41 L408.4 262.94 L408.68 262.47 L408.96 261.97 L409.24 261.46 L409.52 260.94 L409.8 260.4 L410.08 259.84 L410.36 259.27 L410.64 258.68 L410.92 258.08 L411.2 257.46 L411.48 256.82 L411.76 256.17 L412.04 255.5 L412.32 254.82 L412.6 254.12 L412.88 253.41 L413.16 252.68 L413.44 251.94 L413.72 251.18 L414 250.4 L414.28 249.61 L414.56 248.8 L414.84 247.98 L415.12 247.14 L415.4 246.28 L415.68 245.41 L415.96 244.53 L416.24 243.63 L416.52 242.71 L416.8 241.78 L417.08 240.83 L417.36 239.86 L417.64 238.88 L417.92 237.89 L418.2 236.88 L418.48 235.85 L418.76 234.81 L419.04 233.75 L419.32 232.67 L419.6 231.58 L419.88 230.48 L420.16 229.36 L420.44 228.22 L420.72 227.07 L421 225.9 L421.28 224.72 L421.56 223.52 L421.84 222.3 L422.12 221.07 L422.4 219.82 L422.68 218.56 L422.96 217.28 L423.24 215.99 L423.52 214.68 L423.8 213.36 L424.08 212.02 L424.36 210.66 L424.64 209.29 L424.92 207.9 L425.2 206.5 L425.48 205.08 L425.76 203.64 L426.04 202.19 L426.32 200.73 L426.6 199.24 L426.88 197.75 L427.16 196.23 L427.44 194.7 L427.72 193.16 L428 191.6 L428.28 190.02 L428.56 188.43 L428.84 186.83 L429.12 185.2 L429.4 183.56 L429.68 181.91 L429.96 180.24 L430.24 178.55 L430.52 176.85 L430.8 175.14 L431.08 173.4 L431.36 171.66 L431.64 169.89 L431.92 168.11 L432.2 166.32 L432.48 164.5 L432.76 162.68 L433.04 160.84 L433.32 158.98 L433.6 157.1 L433.88 155.21 L434.16 153.31 L434.44 151.39 L434.72 149.45 L435 147.5 L435.28 145.53 L435.56 143.55 L435.84 141.55 L436.12 139.53 L436.4 137.5 L436.68 135.46 L436.96 133.4 L437.24 131.32 L437.52 129.22 L437.8 127.12 L438.08 124.99 L438.36 122.85 L438.64 120.7 L438.92 118.52 L439.2 116.34 L439.48 114.13 L439.76 111.91 L440.04 109.68 L440.32 107.43 L440.6 105.16 L440.88 102.88 L441.16 100.59 L441.44 98.27 L441.72 95.94 L442 93.6" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="397" y1="360" x2="403" y2="360" stroke-width="1.5"/>
+<text stroke="none" x="392" y="352" font-size="16" text-anchor="end"><tspan>−9</tspan></text>
+<line x1="30" y1="388" x2="62" y2="388" stroke-width="2.5" stroke="var(--fig-blue,#0072B2)"/>
+<text stroke="none" x="70" y="394" font-size="18"><tspan font-style="italic">y</tspan><tspan> = </tspan><tspan font-style="italic">x</tspan><tspan dy="-6.48" font-size="16">2</tspan><tspan dy="6.48"></tspan></text>
+<line x1="200" y1="388" x2="232" y2="388" stroke-width="2.5" stroke="#D55E00"/>
+<text stroke="none" x="240" y="394" font-size="18"><tspan font-style="italic">y</tspan><tspan> = </tspan><tspan font-style="italic">k</tspan></text>
+</g>
+</svg>
+    <figcaption>Parabelen y = x² og linja y = k for k > 0, k = 0 og k < 0.</figcaption>
+  </figure>
+  <p>Når $k=16$, skjærer linja parabelen i $x=-4$ og $x=4$. Når $k=0$, berører linja parabelen bare i origo. Når $k=-9$, ligger linja under hele parabelen, og da finnes det ingen løsning.</p>
+  <h5>Hvorfor mister vi en løsning når vi deler på $x$?</h5>
+  <p>I $x^2=5x$ er det fristende å dele på $x$ og få $x=5$. Men å dele på $x$ er bare lov når $x\\neq 0$, så vi har stilltiende antatt at $x=0$ ikke er en løsning. Det er feil, for $0^2=5\\cdot 0$. Den sikre veien er å trekke fra $5x$: $x^2-5x=0$, altså $x(x-5)=0$. Produktregelen gir både $x=0$ og $x=5$.</p>
+  <h5>Fullføre kvadratet som et areal</h5>
+  <p>Tenk på $x^2+6x$ som et areal når $x\\gt 0$. Leddet $x^2$ er et kvadrat med side $x$. Leddet $6x$ deler vi i to rektangler på $3\\cdot x$ og legger dem langs to av sidene i kvadratet. Da mangler det bare et lite hjørne for at figuren skal bli et stort kvadrat med side $x+3$. Hjørnet er et kvadrat med side $3$ og areal $9$. Derfor er $x^2+6x+9=(x+3)^2$. Det er den første kvadratsetningen lest baklengs, og den samme tegningen med bokstaver ser du i 3D.</p>
+  <p>For $x^2+6x=16$ legger vi hjørnet til på begge sider: $(x+3)^2=25$. Da er $x+3=5$ eller $x+3=-5$, altså $x=2$ eller $x=-8$. Arealtegningen gjelder bare for positive lengder, men regningen gjelder for alle reelle $x$, fordi den bygger på kvadratsetningen.</p>
+  <h5>Hvorfor høyst to løsninger?</h5>
+  <p>Vi deler likningen på $a$ og kaller de nye tallene $p$ og $q$, slik at den blir $x^2+px+q=0$. Anta at $r$ er en løsning, altså $r^2+pr+q=0$. Vi trekker denne likheten fra venstre side:</p>
+  <div class="brok-math">$x^2+px+q=\\left(x^2+px+q\\right)-\\left(r^2+pr+q\\right)=\\left(x^2-r^2\\right)+p(x-r)$</div>
+  <div class="brok-math">$=(x-r)(x+r)+p(x-r)=(x-r)(x+r+p)$</div>
+  <p>Likningen er altså $(x-r)(x+r+p)=0$. Produktregelen gir $x=r$ eller $x=-r-p$. Hver løsning er ett av disse to tallene. Dermed kan det ikke finnes mer enn to løsninger. Er de to tallene like, har likningen bare én løsning.</p>
+</section>
+
+<section class="brok-section" id="al-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $3x^2=48$.</p>
+    <p><em>Tenk slik:</em> Det finnes ingen $x$-ledd. Del på $3$ for å få $x^2$ alene, og ta kvadratroten med både pluss og minus.</p>
+    <div class="brok-math">$3x^2=48\\ \\Rightarrow\\ x^2=16\\ \\Rightarrow\\ x=4\\ \\text{eller}\\ x=-4$</div>
+    <p>Prøve: $3\\cdot 4^2=3\\cdot(-4)^2=48$.</p>
+    <p><strong>Svar:</strong> $x=4$ eller $x=-4$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $x^2+9=0$.</p>
+    <p><em>Tenk slik:</em> Isoler $x^2$, og se på fortegnet til tallet på den andre siden.</p>
+    <div class="brok-math">$x^2+9=0\\ \\Rightarrow\\ x^2=-9$</div>
+    <p>Et reelt tall i andre potens kan ikke være negativt.</p>
+    <p><strong>Svar:</strong> Ingen løsning, $L=\\emptyset$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $4x^2+12x=0$.</p>
+    <p><em>Tenk slik:</em> Konstantleddet mangler. Begge ledd har den felles faktoren $4x$.</p>
+    <div class="brok-math">$4x(x+3)=0\\ \\Rightarrow\\ 4x=0\\ \\text{eller}\\ x+3=0\\ \\Rightarrow\\ x=0\\ \\text{eller}\\ x=-3$</div>
+    <p>Prøve for $x=-3$: $4\\cdot 9+12\\cdot(-3)=36-36=0$.</p>
+    <p><strong>Svar:</strong> $x=0$ eller $x=-3$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Løs $(x-3)^2=16$.</p>
+    <p><em>Tenk slik:</em> Kvadratet står alene. Ta kvadratroten med begge fortegn, og løs to førstegradslikninger. Ikke gang ut.</p>
+    <div class="brok-math">$x-3=4\\ \\text{eller}\\ x-3=-4\\ \\Rightarrow\\ x=7\\ \\text{eller}\\ x=-1$</div>
+    <p>Prøve: $(7-3)^2=4^2=16$ og $(-1-3)^2=(-4)^2=16$.</p>
+    <p><strong>Svar:</strong> $x=7$ eller $x=-1$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2+x=12$.</p>
+    <p><em>Tenk slik:</em> Høyre side er ikke $0$, så produktregelen kan ikke brukes ennå. Flytt $12$ over, og finn to tall med produkt $-12$ og sum $1$, som i 2D. Det er $4$ og $-3$.</p>
+    <div class="brok-math">$x^2+x-12=0\\ \\Rightarrow\\ (x+4)(x-3)=0\\ \\Rightarrow\\ x=-4\\ \\text{eller}\\ x=3$</div>
+    <p>Prøve: $(-4)^2+(-4)=12$ og $3^2+3=12$.</p>
+    <p><strong>Svar:</strong> $x=-4$ eller $x=3$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $5x^2=20x$.</p>
+    <p><em>Tenk slik:</em> Ikke del på $x$. Samle alt på én side og sett den felles faktoren $5x$ utenfor.</p>
+    <div class="brok-math">$5x^2-20x=0\\ \\Rightarrow\\ 5x(x-4)=0\\ \\Rightarrow\\ x=0\\ \\text{eller}\\ x=4$</div>
+    <p>Hadde vi delt på $5x$, ville vi bare funnet $x=4$.</p>
+    <p><strong>Svar:</strong> $x=0$ eller $x=4$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2+6x=16$ ved å fullføre kvadratet.</p>
+    <p><em>Tenk slik:</em> Halvparten av $6$ er $3$, og $3^2=9$. Legg til $9$ på begge sider, så blir venstre side et fullstendig kvadrat.</p>
+    <div class="brok-math">$x^2+6x+9=16+9\\ \\Rightarrow\\ (x+3)^2=25\\ \\Rightarrow\\ x+3=\\pm 5$</div>
+    <div class="brok-math">$x=-3+5=2\\ \\text{eller}\\ x=-3-5=-8$</div>
+    <p>Kontroll ved faktorisering: $x^2+6x-16=(x+8)(x-2)$.</p>
+    <p><strong>Svar:</strong> $x=2$ eller $x=-8$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Et rektangel har areal $60\\ \\text{cm}^2$. Lengden er $4$ cm mer enn bredden. Finn sidene.</p>
+    <p><em>Tenk slik:</em> La bredden være $x$ cm. Da er lengden $x+4$ cm. Sett opp arealet, flytt alt til én side og faktoriser.</p>
+    <div class="brok-math">$x(x+4)=60\\ \\Rightarrow\\ x^2+4x-60=0\\ \\Rightarrow\\ (x+10)(x-6)=0$</div>
+    <p>Likningen gir $x=-10$ eller $x=6$. En bredde kan ikke være negativ, så vi forkaster $x=-10$. Prøve: $6\\cdot 10=60$.</p>
+    <p><strong>Svar:</strong> Bredden er $6$ cm og lengden $10$ cm.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $(2x-1)^2=(x+4)^2$.</p>
+    <p><em>Tenk slik:</em> To kvadrater er like når grunntallene er like, eller når de er motsatte tall. Det følger av $u^2=v^2\\Leftrightarrow u^2-v^2=0\\Leftrightarrow(u-v)(u+v)=0$.</p>
+    <div class="brok-math">$2x-1=x+4\\ \\text{eller}\\ 2x-1=-(x+4)$</div>
+    <div class="brok-math">$x=5\\ \\text{eller}\\ 3x=-3\\ \\Rightarrow\\ x=5\\ \\text{eller}\\ x=-1$</div>
+    <p>Prøve: $x=5$ gir $9^2=9^2$, og $x=-1$ gir $(-3)^2=3^2$.</p>
+    <p><strong>Svar:</strong> $x=5$ eller $x=-1$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Sidene i ett kvadrat er $3$ cm lengre enn sidene i et annet. Til sammen har kvadratene areal $117\\ \\text{cm}^2$. Finn sidene, og sett prøve.</p>
+    <p><em>Tenk slik:</em> La sidene i det lille kvadratet være $x$ cm. Det store har da sider $x+3$. Sett opp summen av arealene, ordne likningen og del på $2$ før du faktoriserer.</p>
+    <div class="brok-math">$x^2+(x+3)^2=117\\ \\Rightarrow\\ 2x^2+6x+9=117\\ \\Rightarrow\\ 2x^2+6x-108=0$</div>
+    <div class="brok-math">$x^2+3x-54=0\\ \\Rightarrow\\ (x+9)(x-6)=0\\ \\Rightarrow\\ x=-9\\ \\text{eller}\\ x=6$</div>
+    <p>En side kan ikke være negativ, så $x=6$. Prøve: $36+81=117$.</p>
+    <p><strong>Svar:</strong> Sidene er $6$ cm og $9$ cm.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="al-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å glemme den negative roten.</strong></p>
+    <p>Fra $x^2=9$ skriver mange bare $x=3$. Men $(-3)^2=9$, så $x=-3$ er også en løsning. Skriv $x=\\pm 3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å dele på $x$.</strong></p>
+    <p>Fra $x^2=5x$ gir deling på $x$ bare $x=5$. Men $0^2=5\\cdot 0$, så $x=0$ er også en løsning. Skriv $x(x-5)=0$ i stedet.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å bruke produktregelen når produktet ikke er $0$.</strong></p>
+    <p>Fra $(x+1)(x+3)=8$ skriver noen $x+1=8$ eller $x+3=8$. Prøv med $x=7$: $(7+1)(7+3)=80$, ikke $8$. Gang ut og flytt: $x^2+4x-5=0$, altså $(x+5)(x-1)=0$ og $x=-5$ eller $x=1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å ta kvadratroten av hvert ledd.</strong></p>
+    <p>Fra $x^2+16=25$ skriver noen $x+4=5$ og får $x=1$. Men $1^2+16=17$. Isoler kvadratet først: $x^2=9$, så $x=\\pm 3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å blande kvadratsetningen med konjugatsetningen.</strong></p>
+    <p>Noen skriver $(x-3)^2$ som $x^2-9$. Med $x=5$ er $(5-3)^2=4$, men $5^2-9=16$. Riktig er $(x-3)^2=x^2-6x+9$, men ved $(x-3)^2=16$ er det enklest ikke å gange ut i det hele tatt.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å beholde en løsning som ikke passer i teksten.</strong></p>
+    <p>I eksempel 8 gir likningen også $x=-10$. En bredde på $-10$ cm gir ingen mening, så den forkastes. Les alltid svaret opp mot oppgaven.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="al-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Likningene i 3C er laget for å løses for hånd. Vis omformingen til et produkt lik $0$ eller til et kvadrat lik et tall, og skriv begge løsningene. Prøven viser at løsningene du har funnet, stemmer, men ikke at du har funnet alle. Derfor er det metoden som må være riktig.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Andregradslikninger uten konstantledd eller uten førstegradsledd løser du med produktregelen eller ved å ta kvadratroten. Husk løsningen med minus. Sett prøve.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra CAS kan du kontrollere svar og faktorer.</p>
+  <ul class="brok-list">
+    <li><code>Løs(x^2+x=12)</code> gir løsningene $x=-4$ og $x=3$, som i eksempel 5.</li>
+    <li><code>Faktoriser(x^2+x-12)</code> gir de samme faktorene, kanskje i en annen rekkefølge: $(x+4)(x-3)$.</li>
+    <li><code>Løs(x^2+9=0)</code> gir en tom liste, som i eksempel 2.</li>
+    <li><code>Løs(x^2+(x+3)^2=117)</code> gir $x=-9$ og $x=6$, som i eksempel 10.</li>
+  </ul>
+  <p><strong>Python.</strong> Det første programmet går gjennom heltallene fra $-10$ til $10$ og skriver ut dem som passer i $x^2+x-12=0$. Det finner bare heltallsløsninger i dette intervallet, men her vet vi fra setningen om høyst to løsninger at det ikke finnes flere.</p>
+  <pre><code>for x in range(-10, 11):
+    if x**2 + x - 12 == 0:
+        print(x)
+# -4
+# 3</code></pre>
+  <p>Det andre programmet følger setningen om $x^2=k$ og skriver ut løsningene for tre verdier av $k$.</p>
+  <pre><code>from math import sqrt
+
+for k in (16, 0, -9):
+    if k &gt; 0:
+        print(k, sqrt(k), -sqrt(k))
+    elif k == 0:
+        print(k, 0)
+    else:
+        print(k, "ingen reell løsning")
+# 16 4.0 -4.0
+# 0 0
+# -9 ingen reell løsning</code></pre>
+</section>
+
+<section class="brok-section" id="al-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Løs $x^2=49$.</span></summary>
+    <div class="brok-sjekk-svar">$x=7$ eller $x=-7$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $x(x+3)=0$.</span></summary>
+    <div class="brok-sjekk-svar">Produktregelen gir $x=0$ eller $x+3=0$, altså $x=0$ eller $x=-3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor har $x^2=-4$ ingen reell løsning?</span></summary>
+    <div class="brok-sjekk-svar">Et reelt tall ganget med seg selv er aldri negativt. Grafisk ligger linja $y=-4$ under hele parabelen $y=x^2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev løser $(x-1)(x+2)=4$ med $x-1=4$ eller $x+2=4$ og får $x=5$ eller $x=2$.</span></summary>
+    <div class="brok-sjekk-svar">Produktregelen gjelder bare når produktet er $0$. Riktig: $x^2+x-2=4$, altså $x^2+x-6=0$ og $(x+3)(x-2)=0$. Løsningene er $x=-3$ og $x=2$. At $x=2$ ble riktig, var tilfeldig, og $x=5$ gir $4\\cdot 7=28$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Velg metode og løs: a) $2x^2-18=0$, b) $x^2-7x=0$, c) $x^2-7x+12=0$.</span></summary>
+    <div class="brok-sjekk-svar">a) Kvadratrot: $x^2=9$, så $x=\\pm 3$. b) Felles faktor: $x(x-7)=0$, så $x=0$ eller $x=7$. c) Sum og produkt: $(x-3)(x-4)=0$, så $x=3$ eller $x=4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvilket tall må du legge til på begge sider av $x^2+10x=11$ for å fullføre kvadratet, og hva blir løsningene?</span></summary>
+    <div class="brok-sjekk-svar">$\\left(\\dfrac{10}{2}\\right)^2=25$. Da er $(x+5)^2=36$, så $x+5=\\pm 6$, og $x=1$ eller $x=-11$.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="al-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.7">Oppgave 3.7</a></td><td>Forklare andregradslikninger og produktregelen med eksempel</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.8">Oppgave 3.8</a></td><td>Likninger av typen $x^2=k$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.9">Oppgave 3.9</a></td><td>Produktregelen og felles faktor</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.28">Oppgave 3.28</a></td><td>Kvadratrot, produktregelen og felles faktor</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.29">Oppgave 3.29</a></td><td>Rektangel med gitt areal</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.44">Oppgave 3.44</a></td><td>Kvadratrot og produktregelen, også fullstendig kvadrat</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.45">Oppgave 3.45</a></td><td>Flytt alt til venstre og faktoriser</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.46">Oppgave 3.46</a></td><td>Tekstoppgaver som gir andregradslikninger</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>I oppgave 3.7 b) kan du bruke beviset for produktregelen fra Hvorfor stemmer det. Oppgave 3.29 og 3.46 ligner eksempel 8 og 10, så husk å forkaste løsninger som ikke passer i teksten.</p>
+</section>
+
+<section class="brok-section" id="al-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Bare $x^2$ og tall</td><td>$x^2=16\\Rightarrow x=\\pm 4$</td><td>Både pluss og minus</td></tr>
+        <tr><td>Negativt kvadrat</td><td>$x^2=-9$</td><td>$L=\\emptyset$</td></tr>
+        <tr><td>Ingen konstantledd</td><td>$x^2+6x=0\\Rightarrow x(x+6)=0$</td><td>Aldri del på $x$</td></tr>
+        <tr><td>Produkt lik $0$</td><td>$(x-2)(x+5)=0$</td><td>Hver faktor lik $0$</td></tr>
+        <tr><td>Tre ledd</td><td>$x^2+6x=16\\Rightarrow(x+3)^2=25$</td><td>Faktoriser eller fullfør kvadratet</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Produktregelen gjør en andregradslikning om til to førstegradslikninger, men bare når den ene siden er $0$.</li>
+    <li>En andregradslikning har høyst to løsninger.</li>
+    <li>Sett prøve for hver løsning, og forkast løsninger som ikke passer i teksten.</li>
+  </ul>
+  <p>Fullføring av kvadratet virker på alle andregradslikninger. Gjør vi det én gang med bokstavene $a$, $b$ og $c$, får vi en formel som løser hver andregradslikning direkte. Det er abc-formelen i <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</p>
+</section>
+`;export{e as default};
