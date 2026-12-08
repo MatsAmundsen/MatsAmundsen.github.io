@@ -1,0 +1,547 @@
+var e=`<p class="brok-lead">En formel er en sammenheng mellom størrelser, for eksempel $A=\\dfrac{g\\cdot h}{2}$ for arealet av en trekant. Ofte kjenner vi arealet og trenger høyden, og da må formelen snus. Det gjør vi med de samme omformingene som i 3A, men nå blir svaret en ny formel i stedet for et tall.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#fo-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#fo-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#fo-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#fo-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
+  <a href="#fo-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#fo-slik" class="brok-nav-card"><span>▶</span>Slik gjør du</a>
+  <a href="#fo-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#fo-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#fo-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fo-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#fo-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#fo-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="fo-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å sette tall inn i en formel og regne ut en ukjent størrelse</li>
+    <li>å snu en formel slik at en valgt bokstav står alene</li>
+    <li>å håndtere brøk, kvadrat og kvadratrot når du snur en formel</li>
+    <li>å sette en bokstav utenfor parentes når den står i flere ledd</li>
+    <li>å skrive opp hvilke verdier formelen gjelder for, og å kontrollere den med tall</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fo-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Ekvivalente omforminger av likninger og prøve. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
+    <li>Formler og innsetting. Se <a href="/oppgaver/kap2/2F">2F Formler og figurtall</a>.</li>
+    <li>Felles faktor utenfor parentes. Se <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>.</li>
+    <li>Algebraiske brøker og fellesnevner. Se <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
+    <li>Potenser og kvadratrot. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a> og <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fo-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>En formel som $A=\\dfrac{g\\cdot h}{2}$ kan brukes på to måter. Vi kan sette inn tall for $g$ og $h$ og regne ut $A$. Eller vi kan snu formelen slik at den viser $h$ uttrykt ved $A$ og $g$: $h=\\dfrac{2A}{g}$. Å snu formelen kalles å <strong>isolere</strong> $h$, eller å <strong>løse formelen med hensyn på</strong> $h$.</p>
+  <p>Når vi isolerer $h$, later vi som om de andre bokstavene er kjente tall. Formelen blir da en likning med $h$ som ukjent, og alle reglene fra 3A gjelder. Den eneste forskjellen er at vi ikke kan regne ut svaret til ett tall.</p>
+  <h5>Pakk ut i motsatt rekkefølge</h5>
+  <p>I $y=ax+b$ er $x$ først ganget med $a$, og så er $b$ lagt til. For å få $x$ alene gjør vi det motsatte, i motsatt rekkefølge: først trekker vi fra $b$, og så deler vi på $a$. Figuren viser de to veiene.</p>
+  <figure class="fm-figur" id="fig-3B-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 316" role="img" aria-labelledby="t-3B-1 d-3B-1" style="max-width:100%;height:auto">
+<title id="t-3B-1">Pakk ut i motsatt rekkefølge</title>
+<desc id="d-3B-1">To rader med bokser og piler. Øverst går x først ganget med a, så pluss b, og gir y = ax + b. Under går y tilbake til x i motsatt rekkefølge: først minus b, så delt på a, med a ≠ 0. Resultatet er x = (y − b) / a.</desc>
+<g font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif" style="fill:var(--fig-ink,#222);stroke:var(--fig-ink,#222)" >
+<text stroke="none" x="24" y="44" font-size="18"><tspan>Fra </tspan><tspan font-style="italic">x</tspan><tspan> til </tspan><tspan font-style="italic">y</tspan><tspan>: </tspan><tspan font-style="italic">y</tspan><tspan> = </tspan><tspan font-style="italic">ax</tspan><tspan> + </tspan><tspan font-style="italic">b</tspan></text>
+<rect x="30" y="66" width="84" height="48" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="8"/>
+<text stroke="none" x="72" y="97" font-size="22" text-anchor="middle"><tspan font-style="italic">x</tspan></text>
+<rect x="198" y="66" width="84" height="48" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="8"/>
+<text stroke="none" x="240" y="97" font-size="22" text-anchor="middle"><tspan font-style="italic">ax</tspan></text>
+<rect x="366" y="66" width="84" height="48" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="8"/>
+<text stroke="none" x="408" y="97" font-size="22" text-anchor="middle"><tspan font-style="italic">y</tspan></text>
+<line x1="122" y1="90" x2="180" y2="90" stroke-width="3" stroke="var(--fig-blue,#0072B2)"/>
+<path d="M190 90L179 95L179 85Z" stroke="none" fill="var(--fig-blue,#0072B2)"/>
+<text stroke="none" x="156" y="78" font-size="21" text-anchor="middle"><tspan>· </tspan><tspan font-style="italic">a</tspan></text>
+<line x1="290" y1="90" x2="348" y2="90" stroke-width="3" stroke="var(--fig-blue,#0072B2)"/>
+<path d="M358 90L347 95L347 85Z" stroke="none" fill="var(--fig-blue,#0072B2)"/>
+<text stroke="none" x="324" y="78" font-size="21" text-anchor="middle"><tspan>+ </tspan><tspan font-style="italic">b</tspan></text>
+<text stroke="none" x="24" y="154" font-size="18"><tspan>Tilbake, i motsatt rekkefølge</tspan></text>
+<rect x="30" y="176" width="84" height="48" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="8"/>
+<text stroke="none" x="72" y="207" font-size="22" text-anchor="middle"><tspan font-style="italic">y</tspan></text>
+<rect x="198" y="176" width="84" height="48" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="8"/>
+<text stroke="none" x="240" y="207" font-size="22" text-anchor="middle"><tspan font-style="italic">y</tspan><tspan> − </tspan><tspan font-style="italic">b</tspan></text>
+<rect x="366" y="176" width="84" height="48" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" rx="8"/>
+<text stroke="none" x="408" y="207" font-size="22" text-anchor="middle"><tspan font-style="italic">x</tspan></text>
+<line x1="122" y1="200" x2="180" y2="200" stroke-width="3" stroke="#D55E00"/>
+<path d="M190 200L179 205L179 195Z" stroke="none" fill="#D55E00"/>
+<text stroke="none" x="156" y="188" font-size="21" text-anchor="middle"><tspan>− </tspan><tspan font-style="italic">b</tspan></text>
+<line x1="290" y1="200" x2="348" y2="200" stroke-width="3" stroke="#D55E00"/>
+<path d="M358 200L347 205L347 195Z" stroke="none" fill="#D55E00"/>
+<text stroke="none" x="324" y="188" font-size="21" text-anchor="middle"><tspan>÷ </tspan><tspan font-style="italic">a</tspan></text>
+<text stroke="none" x="130" y="290" font-size="22" text-anchor="end"><tspan font-style="italic">x</tspan><tspan> =</tspan></text>
+<line x1="143" y1="284" x2="201" y2="284" stroke-width="1.5"/>
+<text stroke="none" x="172" y="277" font-size="22" text-anchor="middle"><tspan font-style="italic">y</tspan><tspan> − </tspan><tspan font-style="italic">b</tspan></text>
+<text stroke="none" x="172" y="305" font-size="22" text-anchor="middle"><tspan font-style="italic">a</tspan></text>
+<text stroke="none" x="214" y="292" font-size="18"><tspan>, med </tspan><tspan font-style="italic">a</tspan><tspan> ≠ 0</tspan></text>
+</g>
+</svg>
+    <figcaption>Pildiagram: gang med a, legg til b, og så de motsatte operasjonene i motsatt rekkefølge.</figcaption>
+  </figure>
+  <p>Vi får $y-b=ax$ og så $x=\\dfrac{y-b}{a}$. Brøkstreken står under hele $y-b$, fordi vi deler hele den ene siden på $a$. Formelen gjelder bare når $a\\neq 0$.</p>
+  <h5>Kvadrat, kvadratrot og brøk</h5>
+  <p>Står bokstaven i andre potens, isolerer vi først kvadratet og tar så kvadratroten. Er størrelsen en lengde, en fart eller noe annet som ikke kan være negativt, bruker vi bare den positive roten. Står bokstaven under en kvadratrot, isolerer vi roten og kvadrerer begge sider. Står bokstaven i en nevner, ganger vi med nevneren, eller vi samler alt på felles brøkstrek og snur begge brøkene.</p>
+  <h5>Når bokstaven står i flere ledd</h5>
+  <p>I $y=ax+bx+c$ står $x$ i to ledd. Da samler vi leddene med $x$ på én side og setter $x$ utenfor parentes: $ax+bx=(a+b)x$. Etter det står $x$ bare ett sted, og vi kan dele på $a+b$.</p>
+  <h5>Kontroller med tall</h5>
+  <p>En omskrevet formel kan kontrolleres uten CAS. Vi velger tall som passer i den opprinnelige formelen, regner ut den størrelsen vi isolerte, og ser om den nye formelen gir tilbake det samme tallet. Velg gjerne ulike tall, og unngå $0$ og $1$. Da avsløres flere feil.</p>
+</section>
+
+<section class="brok-section" id="fo-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler og setninger</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Det som står rundt bokstaven</th><th>Det motsatte, på begge sider</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Pluss $c$</td><td>Trekk fra $c$</td></tr>
+        <tr><td>Minus $c$</td><td>Legg til $c$</td></tr>
+        <tr><td>Ganget med $c$</td><td>Del på $c$, når $c\\neq 0$</td></tr>
+        <tr><td>Delt på $c$</td><td>Gang med $c$</td></tr>
+        <tr><td>Opphøyd i andre</td><td>Ta kvadratroten, med $\\pm$ hvis størrelsen kan være negativ</td></tr>
+        <tr><td>Under en kvadratrot</td><td>Kvadrer, når den andre siden ikke er negativ</td></tr>
+        <tr><td>I flere ledd</td><td>Sett bokstaven utenfor parentes</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Kvadratrot i en formel</strong>
+    <p>Hvis $v^2=k$ og $k\\geq 0$, er $v=\\sqrt{k}$ eller $v=-\\sqrt{k}$. Kan $v$ ikke være negativ, er $v=\\sqrt{k}$. Kan $v$ være negativ, for eksempel en koordinat, skriver vi $v=\\pm\\sqrt{k}$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Kvadrere begge sider</strong>
+    <p>Hvis $y\\geq 0$, er $\\sqrt{x}=y$ ekvivalent med $x=y^2$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Snu begge brøkene</strong>
+    <p>Hvis $\\dfrac{p}{q}=\\dfrac{r}{s}$ og ingen av tallene er $0$, er $\\dfrac{q}{p}=\\dfrac{s}{r}$. Spesielt gir $\\dfrac{1}{R}=\\dfrac{p}{q}$ at $R=\\dfrac{q}{p}$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fo-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor gjelder reglene fra 3A for formler?</h5>
+  <p>Når vi isolerer $h$ i $A=\\dfrac{g\\cdot h}{2}$, tenker vi oss at $A$ og $g$ er bestemte tall. Da er formelen en førstegradslikning i $h$, og hvert steg vi gjør, er en ekvivalent omforming. Ganger vi med $2$, får vi $2A=g\\cdot h$. Deler vi på $g$, får vi $h=\\dfrac{2A}{g}$. Det siste steget er bare lov når $g\\neq 0$. Derfor følger det alltid en betingelse med når vi deler på en bokstav. I en trekant er $g\\gt 0$, så her er betingelsen oppfylt.</p>
+  <h5>Hvorfor motsatt rekkefølge?</h5>
+  <p>Tenk på en maskin som først ganger med $a$ og så legger til $b$. Den gjør $x$ om til $y=ax+b$. Skal vi finne $x$ når vi kjenner $y$, må vi gjøre de siste stegene om først, slik vi tar av skoene før sokkene. Trekker vi først fra $b$, får vi $ax$. Deler vi så på $a$, får vi $x$. Gjør vi det i feil rekkefølge, må vi dele $b$ på $a$ også:</p>
+  <div class="brok-math">$\\dfrac{y}{a}=x+\\dfrac{b}{a}\\ \\Rightarrow\\ x=\\dfrac{y}{a}-\\dfrac{b}{a}=\\dfrac{y-b}{a}$</div>
+  <p>Begge veier gir altså samme formel. Den første er bare kortere og gir færre feil.</p>
+  <h5>Hvorfor kan vi snu begge brøkene?</h5>
+  <p>Anta at $\\dfrac{p}{q}=\\dfrac{r}{s}$, der ingen av tallene er $0$. Vi ganger begge sider med $\\dfrac{qs}{pr}$, som er et tall forskjellig fra $0$. Det er en ekvivalent omforming.</p>
+  <div class="brok-math">$\\dfrac{p}{q}\\cdot\\dfrac{qs}{pr}=\\dfrac{s}{r}\\quad\\text{og}\\quad\\dfrac{r}{s}\\cdot\\dfrac{qs}{pr}=\\dfrac{q}{p}$</div>
+  <p>Altså er $\\dfrac{s}{r}=\\dfrac{q}{p}$. Regelen gjelder bare når hver side er én brøk. Står det en sum av brøker, må vi først samle summen på felles brøkstrek.</p>
+  <h5>Hvorfor gir $v^2=k$ to muligheter?</h5>
+  <p>La $k\\geq 0$. Fra konjugatsetningen i 2B har vi $v^2-k=(v-\\sqrt{k})(v+\\sqrt{k})$. Likningen $v^2=k$ er derfor det samme som $(v-\\sqrt{k})(v+\\sqrt{k})=0$. Et produkt er $0$ bare når en av faktorene er $0$, så $v=\\sqrt{k}$ eller $v=-\\sqrt{k}$. Denne produktregelen begrunner vi nøye i 3C. I en formel for en størrelse som ikke kan være negativ, forkaster vi den negative løsningen.</p>
+  <h5>Hvorfor må den andre siden være positiv når vi kvadrerer?</h5>
+  <p>Kvadrering er ingen ekvivalent omforming i seg selv. Likningen $\\sqrt{x}=-3$ har ingen løsning, fordi en kvadratrot aldri er negativ. Kvadrerer vi likevel, får vi $x=9$, og $\\sqrt{9}=3$, ikke $-3$. Når $y\\geq 0$, går det derimot begge veier: $x=y^2$ gir $\\sqrt{x}=\\sqrt{y^2}=y$. Derfor er betingelsen $y\\geq 0$ med i regelen.</p>
+  <h5>Hvorfor sette bokstaven utenfor parentes?</h5>
+  <p>Den distributive loven gir $ax+bx=(a+b)x$. Etter omskrivingen er $x$ ganget med ett tall, $a+b$, og da kan vi dele på det tallet når $a+b\\neq 0$. Uten dette steget står $x$ fortsatt i to ledd, og vi kommer ikke videre.</p>
+  <h5>Hvorfor velge «stygge» tall i kontrollen?</h5>
+  <p>En tallkontroll kan avsløre en feil, men den kan ikke bevise at formelen er riktig. Med $a=b=1$ gir både den riktige formelen $\\dfrac{ab}{a+b}$ og den gale formelen $\\dfrac{a+b}{4}$ svaret $\\dfrac{1}{2}$. Med $a=3$ og $b=6$ gir den første $2$ og den andre $2{,}25$. Ulike tall, gjerne ikke $0$ eller $1$, gjør det lite sannsynlig at en feil formel treffer tilfeldig.</p>
+</section>
+
+<!-- slik-gjor-du:start -->
+<div class="slik-gruppe" id="fo-slik">
+  <p class="slik-gruppe-meny"><strong>Slik gjør du</strong> på denne siden: <a href="#fo-slik-sirkel">Sirkel og skalering</a> · <a href="#fo-slik-konstant">Finn en konstant</a></p>
+  <aside class="slik-gjor-du" id="fo-slik-sirkel" aria-labelledby="fo-slik-sirkel-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="fo-slik-sirkel-tittel">Fra omkrets til radius, og hva som skjer med arealet når radien endres</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«En sirkel har omkretsen $5\\pi$. En annen sirkel har fire ganger så stort areal. Bestem radien.»</li>
+        <li>«Radien dobles. Hvor mange ganger større blir arealet?»</li>
+        <li>«Finn radien når arealet er $49\\pi$.»</li>
+      </ul>
+      <p class="slik-notat">Oppgaven gir én størrelse ved sirkelen (omkrets eller areal) og spør etter en annen. Ofte blir $\\pi$ borte underveis.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Skriv formlene.</strong> Omkrets: $O=2\\pi r$. Areal: $A=\\pi r^2$.</li>
+        <li><strong>Finn radien fra omkretsen.</strong> Sett $2\\pi r$ lik omkretsen og del begge sider på $2\\pi$.</li>
+        <li><strong>Regn ut arealet.</strong> $A=\\pi r^2$. La $\\pi$ stå i svaret når oppgaven vil ha eksakt svar.</li>
+        <li><strong>Endre arealet.</strong> Gang (eller del) arealet med tallet i oppgaven.</li>
+        <li><strong>Finn den nye radien.</strong> Sett $\\pi r^2$ lik det nye arealet, del på $\\pi$ og ta kvadratroten. Radien er positiv.</li>
+        <li><strong>Kontroller med regelen.</strong> Blir radien $k$ ganger så stor, blir arealet $k^2$ ganger så stort. Ni ganger så stort areal gir tre ganger så stor radius.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> En sirkel har omkrets $6\\pi$ cm. En annen sirkel har et areal som er $25$ ganger så stort. Finn radien i den andre sirkelen.</p>
+      <p><strong>Steg 1.</strong> $O=2\\pi r$ og $A=\\pi r^2$.</p>
+      <p><strong>Steg 2.</strong> $2\\pi r=6\\pi$ gir $r=\\dfrac{6\\pi}{2\\pi}=3$. Den første sirkelen har radius $3$ cm.</p>
+      <p><strong>Steg 3.</strong> Arealet er $A=\\pi\\cdot 3^2=9\\pi\\ \\text{cm}^2$.</p>
+      <p><strong>Steg 4.</strong> Det nye arealet er $25\\cdot 9\\pi=225\\pi\\ \\text{cm}^2$.</p>
+      <p><strong>Steg 5.</strong> Vi løser for den nye radien $R$:</p>
+      <div class="brok-math">$\\pi R^2=225\\pi$</div>
+      <div class="brok-math">$R^2=225$</div>
+      <div class="brok-math">$R=15$</div>
+      <p><strong>Svar:</strong> Radien i den andre sirkelen er $15$ cm.</p>
+      <p><strong>Steg 6.</strong> <em>Kontroll:</em> Arealet ble $25=5^2$ ganger så stort, og radien ble $\\dfrac{15}{3}=5$ ganger så stor.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å gange radien med $25$, som arealet. Radien blir bare $\\sqrt{25}=5$ ganger så stor.</li>
+        <li>Å blande formlene og skrive $A=2\\pi r^2$ eller $O=\\pi r^2$.</li>
+        <li>Å glemme kvadratroten til slutt og svare $R=225$.</li>
+        <li>Å regne med $\\pi\\approx 3{,}14$ på Del 1 når eksakt svar er enklere. $\\pi$ forkortes bort.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Brukte du $O=2\\pi r$ for omkrets og $A=\\pi r^2$ for areal?</li>
+        <li>Er radien positiv, og har du tatt kvadratroten?</li>
+        <li>Passer svaret med regelen om $k$ og $k^2$?</li>
+        <li>Står enheten riktig: cm for radius og $\\text{cm}^2$ for areal?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Radien i en sirkel tredobles. Hvor mange ganger større blir arealet?</span></summary>
+        <div class="brok-sjekk-svar">$\\pi(3r)^2=9\\pi r^2$. Arealet blir $9$ ganger så stort.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra nivå 1 til nivå 4 (prøvenivå)</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3B#oppgave-3B-G1">Oppgave 3B-G1</a> <span>Omkrets og areal med $\\pi$ i svaret</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3B#oppgave-3.41">Oppgave 3.41</a> <span>Løs $C=2\\pi r$ for $r$ (b), og flere enkle formler</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3B#oppgave-3B-S1">Oppgave 3B-S1</a> <span>Omkrets, areal og skalering av sirkler</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap3/3B#oppgave-3B-G2">Oppgave 3B-G2</a> <span>Dobbelt areal, prosentvis økning og skalering</span></li>
+        <li><span class="brok-niva brok-niva-4">Nivå 4</span><a href="/oppgaver/kap3/3B#oppgave-3B-G3">Oppgave 3B-G3</a> <span>Fra omkrets til radius, ring og ny sirkel med eksakte svar</span></li>
+      </ul>
+    </div>
+  </aside>
+  <aside class="slik-gjor-du" id="fo-slik-konstant" aria-labelledby="fo-slik-konstant-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="fo-slik-konstant-tittel">Sett inn i en formel og finn en ukjent konstant, også under kvadratrot</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Bremselengden er $s=\\dfrac{v^2}{2bg}$. En bil med farten $20$ m/s bremser på $80$ m. Bestem $b$.»</li>
+        <li>«Største fart i en sving er $v=\\sqrt{\\mu g r}$. Bestem friksjonstallet $\\mu$.»</li>
+        <li>«Finn konstanten $k$ i formelen.»</li>
+      </ul>
+      <p class="slik-notat">Formelen har én bokstav du ikke kjenner. Alle de andre er gitt som tall. Da blir det en likning med én ukjent.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Skriv opp det som er gitt.</strong> List opp tallene med bokstav og enhet, og skriv hva du skal finne.</li>
+        <li><strong>Sett inn.</strong> Bytt ut alle kjente bokstaver med tall. La den ukjente stå.</li>
+        <li><strong>Fjern rot eller brøk.</strong> Står den ukjente under en kvadratrot, kvadrerer du begge sider. Står den i nevneren, ganger du begge sider med nevneren.</li>
+        <li><strong>Regn ut tallene.</strong> Regn ut alt du kan, så du får en enkel likning som $4g=40$.</li>
+        <li><strong>Løs.</strong> Del på tallet foran den ukjente.</li>
+        <li><strong>Kontroller.</strong> Sett svaret inn i den opprinnelige formelen, og sjekk at det stemmer.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Tiden $t$ (i sekunder) en stein bruker på å falle $h$ meter, er $t=\\sqrt{\\dfrac{2h}{g}}$. En stein bruker $2$ s på å falle $20$ m. Bestem $g$.</p>
+      <p><strong>Steg 1.</strong> Gitt: $t=2$ og $h=20$. Vi skal finne $g$.</p>
+      <p><strong>Steg 2.</strong> Vi setter inn:</p>
+      <div class="brok-math">$2=\\sqrt{\\dfrac{2\\cdot 20}{g}}$</div>
+      <p><strong>Steg 3.</strong> $g$ står under rota og i nevneren. Vi kvadrerer begge sider og ganger så med $g$:</p>
+      <div class="brok-math">$4=\\dfrac{40}{g}\\ \\Rightarrow\\ 4g=40$</div>
+      <p><strong>Steg 4.</strong> Tallene er regnet ut.</p>
+      <p><strong>Steg 5.</strong> $g=\\dfrac{40}{4}=10$.</p>
+      <p><strong>Svar:</strong> $g=10\\ \\text{m/s}^2$</p>
+      <p><strong>Steg 6.</strong> <em>Kontroll:</em> $\\sqrt{\\dfrac{2\\cdot 20}{10}}=\\sqrt{4}=2$. Det stemmer.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å glemme å kvadrere venstre side, slik at det blir $2=\\dfrac{40}{g}$.</li>
+        <li>Å kvadrere bare noe av høyre side. Hele rota forsvinner når du kvadrerer begge sider.</li>
+        <li>Å dele feil vei: $4g=40$ gir $g=\\dfrac{40}{4}$, ikke $\\dfrac{4}{40}$.</li>
+        <li>Å glemme å kontrollere. En konstant som friksjonstall er som regel mellom $0$ og $1$.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Er bare én bokstav ukjent etter innsetting?</li>
+        <li>Har du kvadrert hele venstre side og hele høyre side?</li>
+        <li>Er svaret rimelig for situasjonen?</li>
+        <li>Stemmer det når du setter svaret inn i formelen?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: $v=\\sqrt{\\mu g r}$ med $v=12$ m/s, $g=10\\ \\text{m/s}^2$ og $r=36$ m. Finn $\\mu$.</span></summary>
+        <div class="brok-sjekk-svar">$144=\\mu\\cdot 10\\cdot 36=360\\mu$, så $\\mu=\\dfrac{144}{360}=0{,}4$. Kontroll: $\\sqrt{0{,}4\\cdot 360}=\\sqrt{144}=12$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra nivå 1 til nivå 4 (prøvenivå)</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3B#oppgave-3B-G4">Oppgave 3B-G4</a> <span>Sett inn i fire enkle formler</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3B#oppgave-3.26">Oppgave 3.26</a> <span>Finn akselerasjonen $a$ når de andre størrelsene er gitt</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap3/3B#oppgave-3.43">Oppgave 3.43</a> <span>Sett inn og løs i formelen for Celsius og Fahrenheit</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap3/3B#oppgave-3.42">Oppgave 3.42</a> <span>Fysikkformler med kvadrat og kvadratrot</span></li>
+        <li><span class="brok-niva brok-niva-4">Nivå 4</span><a href="/oppgaver/kap3/3B#oppgave-3B-G5">Oppgave 3B-G5</a> <span>Bremselengde: finn $k$, bruk formelen og forklar hva dobbel fart gir</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<!-- slik-gjor-du:slutt -->
+
+<section class="brok-section" id="fo-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Strekningen ved konstant akselerasjon er $s=v_0t+\\dfrac{1}{2}at^2$, der $v_0$ er startfarten, $a$ akselerasjonen og $t$ tiden. Finn $s$ når $v_0=3$, $t=5$ og $a=2$ (enheter m/s, m/s² og s).</p>
+    <p><em>Tenk slik:</em> Sett inn tallene, og regn ut potensen før du ganger.</p>
+    <div class="brok-math">$s=3\\cdot 5+\\dfrac{1}{2}\\cdot 2\\cdot 5^2=15+25=40$</div>
+    <p><strong>Svar:</strong> Strekningen er $40$ m.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Omkretsen av et rektangel er $O=2l+2b$. Isoler $l$, og finn lengden når $O=20$ cm og $b=3$ cm.</p>
+    <p><em>Tenk slik:</em> $l$ er ganget med $2$, og så er $2b$ lagt til. Trekk fra $2b$ først, og del så på $2$.</p>
+    <div class="brok-math">$O-2b=2l\\ \\Rightarrow\\ l=\\dfrac{O-2b}{2}=\\dfrac{20-2\\cdot 3}{2}=\\dfrac{14}{2}=7$</div>
+    <p>Kontroll: $2\\cdot 7+2\\cdot 3=20$.</p>
+    <p><strong>Svar:</strong> $l=\\dfrac{O-2b}{2}$, og lengden er $7$ cm.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Isoler $a$ i formelen fra eksempel 1.</p>
+    <p><em>Tenk slik:</em> Leddet med $a$ er $\\dfrac{1}{2}at^2$. Trekk fra $v_0t$, gang med $2$ og del på $t^2$. Vi kan dele på $t^2$ fordi tiden $t\\gt 0$.</p>
+    <div class="brok-math">$s-v_0t=\\dfrac{1}{2}at^2\\ \\Rightarrow\\ 2(s-v_0t)=at^2\\ \\Rightarrow\\ a=\\dfrac{2(s-v_0t)}{t^2}$</div>
+    <p>Kontroll med tallene fra eksempel 1: $a=\\dfrac{2(40-3\\cdot 5)}{5^2}=\\dfrac{50}{25}=2$.</p>
+    <p><strong>Svar:</strong> $a=\\dfrac{2(s-v_0t)}{t^2}$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Volumet av en sylinder er $V=\\pi r^2h$. Isoler radien $r$.</p>
+    <p><em>Tenk slik:</em> Del på alt som ganges med $r^2$, og ta så kvadratroten. Radien er en lengde, så vi bruker bare den positive roten.</p>
+    <div class="brok-math">$r^2=\\dfrac{V}{\\pi h}\\ \\Rightarrow\\ r=\\sqrt{\\dfrac{V}{\\pi h}}$</div>
+    <p>Kontroll: $r=3$ og $h=5$ gir $V=45\\pi$, og $\\sqrt{\\dfrac{45\\pi}{5\\pi}}=\\sqrt{9}=3$.</p>
+    <p><strong>Svar:</strong> $r=\\sqrt{\\dfrac{V}{\\pi h}}$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> I en rettvinklet trekant er $a^2+b^2=c^2$, der $c$ er hypotenusen. Finn kateten $b$ når $a=5$ og $c=13$.</p>
+    <p><em>Tenk slik:</em> Isoler $b^2$ før du tar roten. Roten skal tas av hele $c^2-a^2$, ikke av hvert ledd.</p>
+    <div class="brok-math">$b^2=c^2-a^2\\ \\Rightarrow\\ b=\\sqrt{c^2-a^2}=\\sqrt{169-25}=\\sqrt{144}=12$</div>
+    <p><strong>Svar:</strong> $b=12$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> For en linse er $\\dfrac{1}{f}=\\dfrac{1}{a}+\\dfrac{1}{b}$, der $f$ er brennvidden, $a$ avstanden til gjenstanden og $b$ avstanden til bildet. Isoler $f$.</p>
+    <p><em>Tenk slik:</em> Vi kan ikke snu hver brøk for seg. Sett først høyre side på felles brøkstrek, og snu så begge sider.</p>
+    <div class="brok-math">$\\dfrac{1}{f}=\\dfrac{b}{ab}+\\dfrac{a}{ab}=\\dfrac{a+b}{ab}\\ \\Rightarrow\\ f=\\dfrac{ab}{a+b}$</div>
+    <p>Kontroll med $a=3$ og $b=6$: $\\dfrac{1}{3}+\\dfrac{1}{6}=\\dfrac{1}{2}$, så $f=2$. Formelen gir $\\dfrac{18}{9}=2$.</p>
+    <p><strong>Svar:</strong> $f=\\dfrac{ab}{a+b}$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Isoler $x$ i $y=ax+bx+c$.</p>
+    <p><em>Tenk slik:</em> $x$ står i to ledd. Flytt $c$, og sett $x$ utenfor parentes.</p>
+    <div class="brok-math">$y-c=ax+bx\\ \\Rightarrow\\ y-c=(a+b)x\\ \\Rightarrow\\ x=\\dfrac{y-c}{a+b}$</div>
+    <p>Formelen krever $a+b\\neq 0$. Kontroll: $a=2$, $b=3$, $c=1$ og $x=4$ gir $y=21$, og $\\dfrac{21-1}{2+3}=4$.</p>
+    <p><strong>Svar:</strong> $x=\\dfrac{y-c}{a+b}$ når $a+b\\neq 0$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Med enkel rente $r$ per år vokser et beløp $K_0$ til $K=K_0(1+rt)$ etter $t$ år. Renten regnes da hvert år av startbeløpet. Hvor mange år tar det å gå fra $1000$ kr til $1200$ kr når $r=0{,}04$?</p>
+    <p><em>Tenk slik:</em> Isoler $t$ først, og sett deretter inn tallene. Kontroller med den opprinnelige formelen.</p>
+    <div class="brok-math">$\\dfrac{K}{K_0}=1+rt\\ \\Rightarrow\\ \\dfrac{K}{K_0}-1=rt\\ \\Rightarrow\\ t=\\dfrac{K-K_0}{K_0r}$</div>
+    <div class="brok-math">$t=\\dfrac{1200-1000}{1000\\cdot 0{,}04}=\\dfrac{200}{40}=5$</div>
+    <p>Kontroll: $1000\\cdot(1+0{,}04\\cdot 5)=1000\\cdot 1{,}2=1200$.</p>
+    <p><strong>Svar:</strong> Det tar $5$ år.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Isoler $x$ i $\\dfrac{a}{x}+b=c$, og skriv opp når formelen gjelder.</p>
+    <p><em>Tenk slik:</em> Få brøken alene først. Gang så med $x$, som ikke kan være $0$ fordi den står i en nevner.</p>
+    <div class="brok-math">$\\dfrac{a}{x}=c-b\\ \\Rightarrow\\ a=x(c-b)\\ \\Rightarrow\\ x=\\dfrac{a}{c-b}$</div>
+    <p>Vi deler på $c-b$, så $c\\neq b$. Siden $x\\neq 0$, må også $a\\neq 0$. Kontroll: $a=6$, $b=1$ og $c=3$ gir $x=3$, og $\\dfrac{6}{3}+1=3$.</p>
+    <p><strong>Svar:</strong> $x=\\dfrac{a}{c-b}$, når $a\\neq 0$ og $c\\neq b$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Isoler $x$ i $y=\\dfrac{2x+1}{x-3}$, der $x\\neq 3$.</p>
+    <p><em>Tenk slik:</em> Gang med nevneren. Da står $x$ i to ledd, så vi samler dem og setter $x$ utenfor parentes.</p>
+    <div class="brok-math">$y(x-3)=2x+1\\ \\Rightarrow\\ xy-3y=2x+1\\ \\Rightarrow\\ xy-2x=3y+1$</div>
+    <div class="brok-math">$x(y-2)=3y+1\\ \\Rightarrow\\ x=\\dfrac{3y+1}{y-2}$</div>
+    <p>Vi deler på $y-2$, så formelen gjelder for $y\\neq 2$. Kontroll: $x=4$ gir $y=\\dfrac{9}{1}=9$, og $\\dfrac{3\\cdot 9+1}{9-2}=\\dfrac{28}{7}=4$.</p>
+    <p><strong>Svar:</strong> $x=\\dfrac{3y+1}{y-2}$, når $y\\neq 2$</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fo-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å dele bare ett ledd.</strong></p>
+    <p>Fra $y=ax+b$ skriver noen $x=\\dfrac{y}{a}-b$. Prøv med $a=2$, $b=3$ og $x=4$, altså $y=11$. Riktig formel gir $\\dfrac{11-3}{2}=4$, men den gale gir $\\dfrac{11}{2}-3=2{,}5$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å ta kvadratroten av hvert ledd.</strong></p>
+    <p>Fra $c^2=a^2+b^2$ skriver noen $c=a+b$. Med $a=3$ og $b=4$ er riktig svar $\\sqrt{9+16}=5$, men $a+b=7$. Roten skal tas av hele summen.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å snu hver brøk for seg i en sum.</strong></p>
+    <p>For to motstander i parallell er $\\dfrac{1}{R}=\\dfrac{1}{R_1}+\\dfrac{1}{R_2}$. Det gir ikke $R=R_1+R_2$. Med $R_1=3$ og $R_2=6$ er riktig svar $R=\\dfrac{3\\cdot 6}{3+6}=2$, mens $R_1+R_2=9$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å overse at bokstaven står i flere ledd.</strong></p>
+    <p>I $y=ax+bx+c$ skriver noen $x=\\dfrac{y-c}{a}-b$. Med $a=2$, $b=3$, $c=1$ og $x=4$ er $y=21$. Riktig formel gir $\\dfrac{20}{5}=4$, men den gale gir $\\dfrac{20}{2}-3=7$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å ta roten av bare en del av brøken.</strong></p>
+    <p>Fra $E=\\dfrac{1}{2}mv^2$ får vi $v^2=\\dfrac{2E}{m}$ og $v=\\sqrt{\\dfrac{2E}{m}}$. Noen skriver $v=\\dfrac{\\sqrt{2E}}{m}$. Med $m=4$ og $v=3$ er $E=18$. Riktig formel gir $\\sqrt{9}=3$, men den gale gir $\\dfrac{\\sqrt{36}}{4}=1{,}5$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å glemme parentesen på kalkulatoren.</strong></p>
+    <p>Formelen $x=\\dfrac{y-b}{a}$ med $y=11$, $b=3$ og $a=2$ skal gi $4$. Taster du <code>11-3/2</code>, regner kalkulatoren $3/2$ først og gir $9{,}5$. Brøkstreken virker som en parentes rundt telleren, så du må taste <code>(11-3)/2</code>.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fo-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Du snur formelen for hånd og viser hvert steg. Skriv opp betingelser som $g\\neq 0$ når du deler på en bokstav, og avslutt gjerne med en tallkontroll, som i eksempel 3 og 10.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Formler løser du med hensyn på en bokstav for hånd. Kontroller ved å sette inn tall i både den opprinnelige og den omskrevne formelen.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra CAS skriver du formelen og hvilken bokstav du vil isolere.</p>
+  <ul class="brok-list">
+    <li><code>Løs(s=v_0 t+1/2 a t^2, a)</code> gir et uttrykk som er lik $a=\\dfrac{2(s-v_0t)}{t^2}$, som i eksempel 3.</li>
+    <li><code>Løs(1/f=1/a+1/b, f)</code> gir et uttrykk som er lik $f=\\dfrac{ab}{a+b}$, som i eksempel 6.</li>
+    <li><code>Løs(y=(2x+1)/(x-3), x)</code> gir et uttrykk som er lik $x=\\dfrac{3y+1}{y-2}$, som i eksempel 10.</li>
+  </ul>
+  <p>CAS kan skrive svaret på en annen form enn du gjør, for eksempel $\\dfrac{2s-2tv_0}{t^2}$. Begge formene er riktige. Du kan sjekke det med <code>Forenkle</code> på differansen, som skal bli $0$.</p>
+  <p><strong>Python.</strong> En formel er en funksjon. Programmet regner ut $s$ med formelen fra eksempel 1 og setter resultatet inn i den omskrevne formelen fra eksempel 3. Får vi tilbake akselerasjonen vi startet med, er omskrivingen trolig riktig.</p>
+  <pre><code>def strekning(v0, a, t):
+    return v0*t + a*t**2/2
+
+def akselerasjon(s, v0, t):
+    return 2*(s - v0*t)/t**2
+
+s = strekning(3, 2, 5)
+print(s)
+print(akselerasjon(s, 3, 5))
+print(akselerasjon(strekning(2, 3, 4), 2, 4))
+# 40.0
+# 2.0
+# 3.0</code></pre>
+  <p>Den siste linjen er en ekstra kontroll med nye tall, $v_0=2$, $a=3$ og $t=4$.</p>
+</section>
+
+<section class="brok-section" id="fo-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Isoler $h$ i $A=\\dfrac{g\\cdot h}{2}$. Hvilken betingelse må gjelde?</span></summary>
+    <div class="brok-sjekk-svar">$2A=gh$, så $h=\\dfrac{2A}{g}$. Vi deler på $g$, så $g\\neq 0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Isoler $x$ i $y=x^2$ når a) $x$ er en koordinat og b) $x$ er en lengde.</span></summary>
+    <div class="brok-sjekk-svar">a) $x=\\pm\\sqrt{y}$, fordi en koordinat kan være negativ. b) $x=\\sqrt{y}$. I begge tilfeller må $y\\geq 0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: En elev isolerer $x$ i $y=3x-6$ og får $x=\\dfrac{y}{3}-6$.</span></summary>
+    <div class="brok-sjekk-svar">Bare $y$ er delt på $3$. Riktig er $y+6=3x$, så $x=\\dfrac{y+6}{3}=\\dfrac{y}{3}+2$. Kontroll: $x=2$ gir $y=0$, og den riktige formelen gir $2$, mens elevens gir $-6$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Isoler $t$ i $s=v\\cdot t+s_0$.</span></summary>
+    <div class="brok-sjekk-svar">$s-s_0=vt$, så $t=\\dfrac{s-s_0}{v}$ når $v\\neq 0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Isoler $x$ i $ax=c-bx$. Hvilket grep trenger du?</span></summary>
+    <div class="brok-sjekk-svar">Samle leddene med $x$: $ax+bx=c$. Sett $x$ utenfor parentes: $(a+b)x=c$. Da er $x=\\dfrac{c}{a+b}$ når $a+b\\neq 0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">En elev mener at $\\dfrac{1}{f}=\\dfrac{1}{a}+\\dfrac{1}{b}$ gir $f=\\dfrac{a+b}{4}$, og kontrollerer med $a=b=1$. Begge formlene gir da $\\dfrac{1}{2}$. Er elevens formel riktig?</span></summary>
+    <div class="brok-sjekk-svar">Nei. Med $a=3$ og $b=6$ er riktig svar $f=\\dfrac{ab}{a+b}=2$, men elevens formel gir $\\dfrac{9}{4}=2{,}25$. Kontroller med ulike tall, ikke med $1$.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="fo-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3B">3B Formler</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap3/3B#oppgave-3.4">Oppgave 3.4</a></td><td>Kinetisk energi: isoler farten</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3B#oppgave-3.5">Oppgave 3.5</a></td><td>Sette inn tall og isolere en størrelse</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3B#oppgave-3.6">Oppgave 3.6</a></td><td>Formel med brøker: isoler $T$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3B#oppgave-3.26">Oppgave 3.26</a></td><td>Strekning ved konstant akselerasjon</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3B#oppgave-3.27">Oppgave 3.27</a></td><td>Parallellkobling: isoler $R$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3B#oppgave-3.41">Oppgave 3.41</a></td><td>Fem formler: isoler den oppgitte bokstaven</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3B#oppgave-3.42">Oppgave 3.42</a></td><td>Formler fra naturfag, med kvadratrot og brøk</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3B#oppgave-3.43">Oppgave 3.43</a></td><td>Celsius og Fahrenheit</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Oppgave 3.6 og 3.27 løses som eksempel 6: først felles brøkstrek, så snur du. I oppgave 3.42 får du bruk for regelen om kvadrering fra Regler og setninger.</p>
+</section>
+
+<section class="brok-section" id="fo-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Sum og faktor</td><td>$y=ax+b\\Rightarrow x=\\dfrac{y-b}{a}$</td><td>Del hele den andre siden, $a\\neq 0$</td></tr>
+        <tr><td>Kvadrat</td><td>$V=\\pi r^2h\\Rightarrow r=\\sqrt{\\dfrac{V}{\\pi h}}$</td><td>Positiv rot for lengder og farter</td></tr>
+        <tr><td>Sum av brøker</td><td>$\\dfrac{1}{f}=\\dfrac{1}{a}+\\dfrac{1}{b}\\Rightarrow f=\\dfrac{ab}{a+b}$</td><td>Felles brøkstrek før du snur</td></tr>
+        <tr><td>Bokstaven i flere ledd</td><td>$y=ax+bx+c\\Rightarrow x=\\dfrac{y-c}{a+b}$</td><td>Sett utenfor parentes</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Å isolere en bokstav er å løse en likning der de andre bokstavene regnes som kjente tall.</li>
+    <li>Gjør det motsatte i motsatt rekkefølge, og skriv opp betingelser når du deler på en bokstav.</li>
+    <li>Kontroller med ulike tall som passer i den opprinnelige formelen.</li>
+  </ul>
+  <p>I <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a> står den ukjente i andre potens. Da trenger vi kvadratroten med $\\pm$ og produktregelen, som vi så vidt brukte her.</p>
+</section>
+`;export{e as default};
